@@ -1,0 +1,24 @@
+import { networkInterfaces } from "node:os";
+import type { NextConfig } from "next";
+
+// Let phones on the same Wi-Fi load dev assets/HMR from this machine's LAN IP.
+const lanHosts = Object.values(networkInterfaces())
+  .flat()
+  .filter((n) => n && n.family === "IPv4" && !n.internal)
+  .map((n) => n!.address);
+
+const nextConfig: NextConfig = {
+  cacheComponents: true,
+  partialPrefetching: true,
+  allowedDevOrigins: lanHosts,
+  turbopack: {
+    rules: {
+      "*.css": {
+        loaders: ["@tailwindcss/turbopack"],
+        as: "*.css",
+      },
+    },
+  },
+};
+
+export default nextConfig;
