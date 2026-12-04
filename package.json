@@ -11,7 +11,10 @@
     "test:watch": "vitest",
     "typecheck": "next typegen && tsc --noEmit",
     "e2e": "playwright test",
-    "deploy:preview": "vercel deploy"
+    "deploy:preview": "vercel deploy",
+    "seed:validate": "tsx scripts/validate-seed.ts",
+    "seed": "tsx scripts/seed.ts",
+    "seed:schema": "tsx scripts/seed-schema.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -21,7 +24,8 @@
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "server-only": "^0.0.1"
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.2",

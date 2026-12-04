@@ -1,0 +1,97 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "pokemon",
+      "text": "Name a Pokémon",
+      "difficulty": 1,
+      "gem": "Wailord",
+      "redHerrings": ["Magikarp", "Psyduck"],
+      "tiers": {
+        "plankton": ["Pikachu", "Charizard", "Bulbasaur", "Squirtle", "Charmander", "Mewtwo"],
+        "shoal": ["Eevee", "Jigglypuff", "Snorlax", "Mew", "Gengar", "Meowth", "Lucario", "Gyarados", "Blastoise", "Venusaur", "Onix", "Togepi", "Vaporeon", "Umbreon", "Ditto", "Lapras", "Dragonite", "Arcanine", "Machamp", "Greninja"],
+        "rare_catch": ["Geodude", "Abra", "Alakazam", "Golbat", "Zubat", "Pidgey", "Rattata", "Caterpie", "Butterfree", "Weedle", "Ekans", "Arbok", "Vulpix", "Ninetales", "Growlithe", "Cubone", "Marowak", "Scyther", "Magmar", "Electabuzz", "Jynx", "Lickitung", "Slowpoke", "Rayquaza", "Lugia", "Ho-Oh", "Celebi", "Blaziken", "Gardevoir", "Sylveon", "Flareon", "Jolteon", "Espeon", "Mimikyu", "Garchomp", "Tyranitar", "Mudkip", "Torchic"],
+        "deep_cut": ["Shuckle", "Spinda", "Luvdisc", "Feebas", "Milotic", "Corsola", "Mantine", "Relicanth", "Kyogre", "Clamperl", "Huntail", "Gorebyss", "Chinchou", "Lanturn", "Qwilfish", "Remoraid", "Octillery", "Wishiwashi", "Dhelmise", "Pyukumuku", "Bruxish", "Wooper", "Quagsire", "Sableye", "Bidoof", "Klefki", "Trubbish", "Garbodor", "Vanillite", "Stunfisk", "Wobbuffet", "Unown", "Smeargle", "Delibird", "Kecleon", "Tropius", "Chatot", "Spiritomb", "Dondozo", "Tatsugiri"]
+      }
+    },
+    {
+      "slug": "mario-character",
+      "text": "Name a Super Mario character",
+      "difficulty": 1,
+      "gem": "Cheep Cheep",
+      "redHerrings": ["Waluigi"],
+      "tiers": {
+        "plankton": ["Mario", "Luigi", "Princess Peach", "Bowser", "Yoshi"],
+        "shoal": ["Toad", "Donkey Kong", "Wario", "Princess Daisy", "Rosalina", "Koopa Troopa", "Goomba", "Boo", "Bowser Jr.", "Diddy Kong", "Shy Guy"],
+        "rare_catch": ["Toadette", "Birdo", "King Boo", "Kamek", "Lakitu", "Bob-omb", "Chain Chomp", "Piranha Plant", "Dry Bones", "Hammer Bro", "Pauline", "Toadsworth", "Petey Piranha", "Blooper", "Thwomp", "Bullet Bill", "Monty Mole", "Nabbit", "Cappy", "Luma", "Funky Kong"],
+        "deep_cut": ["Larry Koopa", "Morton Koopa Jr.", "Wendy O. Koopa", "Iggy Koopa", "Roy Koopa", "Lemmy Koopa", "Ludwig von Koopa", "Tatanga", "Foreman Spike", "Wiggler", "Spiny", "Buzzy Beetle", "Pokey", "Boom Boom", "Pom Pom", "Fawful", "Dimentio", "Count Bleck", "Professor E. Gadd", "Captain Toad", "Lubba", "Prince Peasley", "Geno", "Mallow", "Smithy", "Lord Crump", "Cackletta", "Vivian", "Goombella", "Koops", "Bombette", "Kammy Koopa", "Unagi"]
+      },
+      "aliases": {
+        "Princess Peach": ["Peach"],
+        "Princess Daisy": ["Daisy"],
+        "Bowser": ["King Koopa"],
+        "Donkey Kong": ["DK"],
+        "Bowser Jr.": ["Bowser Junior"],
+        "Professor E. Gadd": ["E. Gadd", "Elvin Gadd"],
+        "Hammer Bro": ["Hammer Brothers"],
+        "Koopa Troopa": ["Koopa"],
+        "Wendy O. Koopa": ["Wendy Koopa", "Wendy"],
+        "Ludwig von Koopa": ["Ludwig"],
+        "Morton Koopa Jr.": ["Morton"],
+        "Larry Koopa": ["Larry"],
+        "Iggy Koopa": ["Iggy"],
+        "Lemmy Koopa": ["Lemmy"]
+      }
+    },
+    {
+      "slug": "game-console",
+      "text": "Name a video game console",
+      "difficulty": 2,
+      "gem": "Virtual Boy",
+      "redHerrings": ["Dreamcast"],
+      "tiers": {
+        "plankton": ["PlayStation", "Xbox", "Nintendo Switch", "Wii", "Game Boy"],
+        "shoal": ["PlayStation 2", "PlayStation 5", "Xbox 360", "Nintendo 64", "Nintendo DS", "Super Nintendo", "NES", "GameCube", "PlayStation 4", "Xbox One", "Atari 2600", "Nintendo Switch 2", "PlayStation 3"],
+        "rare_catch": ["Sega Genesis", "PSP", "Game Boy Advance", "Nintendo 3DS", "Wii U", "Xbox Series X", "Game Boy Color", "PS Vita", "Sega Saturn", "Steam Deck", "Sega Master System", "Game Gear", "Neo Geo", "Xbox Series S", "Atari Jaguar", "Ouya", "Nintendo DSi"],
+        "deep_cut": ["Magnavox Odyssey", "ColecoVision", "Intellivision", "Atari 7800", "Atari 5200", "Atari Lynx", "TurboGrafx-16", "3DO", "Philips CD-i", "Sega CD", "Sega 32X", "N-Gage", "Pippin", "Vectrex", "Fairchild Channel F", "Neo Geo Pocket", "WonderSwan", "Game & Watch", "Sega Nomad", "Game.com", "Amiga CD32", "Playdate", "Evercade", "Analogue Pocket", "Atari VCS", "Nintendo 64DD", "Famicom Disk System", "Stadia"]
+      },
+      "aliases": {
+        "PlayStation": ["PS1", "PSX", "PlayStation 1", "PS One"],
+        "PlayStation 2": ["PS2"],
+        "PlayStation 3": ["PS3"],
+        "PlayStation 4": ["PS4"],
+        "PlayStation 5": ["PS5"],
+        "Xbox": ["Original Xbox"],
+        "Nintendo Switch": ["Switch"],
+        "Nintendo Switch 2": ["Switch 2"],
+        "Super Nintendo": ["SNES", "Super NES", "Super Famicom"],
+        "NES": ["Nintendo Entertainment System", "Famicom"],
+        "Nintendo 64": ["N64"],
+        "Nintendo DS": ["DS"],
+        "Nintendo 3DS": ["3DS"],
+        "Game Boy Advance": ["GBA"],
+        "Game Boy Color": ["GBC"],
+        "PSP": ["PlayStation Portable"],
+        "PS Vita": ["PlayStation Vita", "Vita"],
+        "Sega Genesis": ["Mega Drive", "Genesis", "Sega Mega Drive"],
+        "Sega Saturn": ["Saturn"],
+        "Dreamcast": ["Sega Dreamcast"],
+        "Atari 2600": ["Atari"],
+        "Xbox Series X": ["Series X"],
+        "GameCube": ["Nintendo GameCube"],
+        "Sega Master System": ["Master System"],
+        "Game Gear": ["Sega Game Gear"],
+        "TurboGrafx-16": ["PC Engine", "TurboGrafx"],
+        "N-Gage": ["Nokia N-Gage"],
+        "Pippin": ["Apple Pippin"],
+        "Game & Watch": ["Nintendo Game & Watch"],
+        "Game.com": ["Tiger Game.com"],
+        "Fairchild Channel F": ["Channel F"],
+        "Magnavox Odyssey": ["Odyssey"],
+        "Stadia": ["Google Stadia"],
+        "Virtual Boy": ["Nintendo Virtual Boy"]
+      }
+    }
+  ]
+}

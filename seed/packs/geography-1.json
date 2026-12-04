@@ -1,0 +1,74 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "africa-country",
+      "text": "Name a country in Africa",
+      "difficulty": 1,
+      "gem": "São Tomé and Príncipe",
+      "redHerrings": ["Djibouti", "Burkina Faso"],
+      "tiers": {
+        "plankton": ["Egypt", "Nigeria", "South Africa", "Kenya", "Morocco"],
+        "shoal": ["Ethiopia", "Ghana", "Madagascar", "Tanzania", "Uganda", "Somalia", "Algeria", "Zimbabwe", "Sudan", "Libya", "Rwanda"],
+        "rare_catch": ["Tunisia", "Senegal", "Cameroon", "Angola", "Mozambique", "Zambia", "Namibia", "Botswana", "Ivory Coast", "Mali", "Niger", "Democratic Republic of the Congo", "Republic of the Congo", "Chad", "Liberia", "Sierra Leone", "South Sudan", "Eritrea", "Malawi"],
+        "deep_cut": ["Benin", "Togo", "Gabon", "Guinea", "Guinea-Bissau", "Equatorial Guinea", "Gambia", "Mauritania", "Cape Verde", "Burundi", "Lesotho", "Eswatini", "Comoros", "Mauritius", "Seychelles", "Central African Republic"]
+      },
+      "aliases": {
+        "São Tomé and Príncipe": ["Sao Tome"],
+        "Ivory Coast": ["Côte d'Ivoire"],
+        "Democratic Republic of the Congo": ["DRC", "DR Congo", "Congo-Kinshasa", "Zaire"],
+        "Republic of the Congo": ["Congo", "Congo-Brazzaville"],
+        "Eswatini": ["Swaziland"],
+        "Cape Verde": ["Cabo Verde"],
+        "Central African Republic": ["CAR"],
+        "Burkina Faso": ["Upper Volta"],
+        "Benin": ["Dahomey"]
+      }
+    },
+    {
+      "slug": "us-state",
+      "text": "Name a US state",
+      "difficulty": 1,
+      "gem": "North Dakota",
+      "redHerrings": ["Rhode Island"],
+      "tiers": {
+        "plankton": ["California", "Texas", "Florida", "New York", "Hawaii"],
+        "shoal": ["Alaska", "Washington", "Ohio", "Georgia", "Arizona", "Colorado", "Nevada", "Michigan", "Illinois", "Massachusetts"],
+        "rare_catch": ["Oregon", "Utah", "Tennessee", "Pennsylvania", "New Jersey", "Virginia", "North Carolina", "Louisiana", "Kentucky", "Minnesota", "Wisconsin", "Maine", "Montana", "Idaho", "Oklahoma", "Kansas", "Missouri"],
+        "deep_cut": ["Delaware", "Vermont", "New Hampshire", "Connecticut", "Maryland", "West Virginia", "South Carolina", "Alabama", "Mississippi", "Arkansas", "Iowa", "Nebraska", "South Dakota", "Wyoming", "New Mexico", "Indiana"]
+      },
+      "aliases": {
+        "California": ["Cali"],
+        "Washington": ["Washington State"],
+        "Massachusetts": ["Mass"],
+        "Pennsylvania": ["Penn"],
+        "New Jersey": ["Jersey"]
+      }
+    },
+    {
+      "slug": "capital-city",
+      "text": "Name a country's capital city",
+      "difficulty": 1,
+      "gem": "Ouagadougou",
+      "redHerrings": ["Canberra", "Ottawa"],
+      "tiers": {
+        "plankton": ["London", "Paris", "Tokyo", "Washington, D.C.", "Rome"],
+        "shoal": ["Berlin", "Madrid", "Moscow", "Beijing", "Cairo", "Athens", "Dublin", "Mexico City", "Amsterdam", "Lisbon", "Vienna", "Seoul", "Bangkok", "New Delhi", "Buenos Aires", "Brasília", "Oslo", "Stockholm"],
+        "rare_catch": ["Copenhagen", "Helsinki", "Warsaw", "Prague", "Budapest", "Brussels", "Bern", "Reykjavik", "Ankara", "Tehran", "Baghdad", "Nairobi", "Lima", "Santiago", "Bogotá", "Havana", "Manila", "Hanoi", "Jakarta", "Kuala Lumpur", "Singapore", "Wellington", "Islamabad", "Riyadh", "Kyiv", "Doha", "Abu Dhabi", "Caracas", "Kabul", "Damascus", "Beirut", "Pretoria"],
+        "deep_cut": ["Ulaanbaatar", "Thimphu", "Kathmandu", "Dhaka", "Colombo", "Naypyidaw", "Phnom Penh", "Vientiane", "Tashkent", "Astana", "Bishkek", "Dushanbe", "Ashgabat", "Baku", "Tbilisi", "Yerevan", "Chișinău", "Vilnius", "Riga", "Tallinn", "Ljubljana", "Zagreb", "Sarajevo", "Skopje", "Tirana", "Podgorica", "Bratislava", "Valletta", "Andorra la Vella", "Vaduz", "Montevideo", "Asunción", "La Paz", "Sucre", "Quito", "Paramaribo", "Georgetown", "Tegucigalpa", "Managua", "Addis Ababa", "Accra", "Dakar", "Bamako", "Windhoek", "Antananarivo", "Port Moresby", "Nuku'alofa", "Funafuti", "Ngerulmud", "Muscat", "Sana'a", "Cape Town", "Edinburgh", "Cardiff", "Belfast"]
+      },
+      "aliases": {
+        "Washington, D.C.": ["Washington", "DC"],
+        "Beijing": ["Peking"],
+        "New Delhi": ["Delhi"],
+        "Kyiv": ["Kiev"],
+        "Ulaanbaatar": ["Ulan Bator"],
+        "Astana": ["Nur-Sultan"],
+        "Naypyidaw": ["Nay Pyi Taw"],
+        "Mexico City": ["Ciudad de Mexico", "CDMX"],
+        "Kuala Lumpur": ["KL"]
+      }
+    }
+  ]
+}

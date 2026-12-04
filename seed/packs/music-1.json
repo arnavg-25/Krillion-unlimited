@@ -1,0 +1,76 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "musical-instrument",
+      "text": "Name a musical instrument",
+      "difficulty": 1,
+      "gem": "Theremin",
+      "redHerrings": ["Triangle", "Kazoo"],
+      "tiers": {
+        "plankton": ["Piano", "Guitar", "Drums", "Violin", "Flute"],
+        "shoal": ["Trumpet", "Saxophone", "Cello", "Bass guitar", "Clarinet", "Harp", "Ukulele", "Trombone", "Harmonica", "Keyboard", "Xylophone", "Tuba"],
+        "rare_catch": ["Banjo", "Oboe", "Viola", "French horn", "Accordion", "Bagpipes", "Tambourine", "Double bass", "Mandolin", "Bassoon", "Piccolo", "Organ", "Recorder", "Cymbals", "Glockenspiel", "Bongos", "Harpsichord", "Sitar", "Marimba", "Synthesizer", "Maracas", "Timpani", "Cowbell", "Didgeridoo"],
+        "deep_cut": ["Hurdy-gurdy", "Sousaphone", "Euphonium", "Celesta", "Lute", "Zither", "Dulcimer", "Bouzouki", "Balalaika", "Shamisen", "Koto", "Erhu", "Oud", "Tabla", "Djembe", "Cajón", "Steelpan", "Ocarina", "Vibraphone", "Kalimba", "Contrabassoon", "Cor anglais", "Flugelhorn", "Bodhrán", "Washboard", "Melodica", "Glass harmonica", "Ondes Martenot", "Hang drum", "Sackbut", "Crumhorn", "Shakuhachi", "Pipa", "Guzheng"]
+      },
+      "aliases": {
+        "Drums": ["Drum kit", "Drum set"],
+        "Piano": ["Grand piano"],
+        "Violin": ["Fiddle"],
+        "Saxophone": ["Sax"],
+        "Bass guitar": ["Bass", "Electric bass"],
+        "Double bass": ["Upright bass", "Contrabass"],
+        "Synthesizer": ["Synth"],
+        "Steelpan": ["Steel drum", "Steel drums"],
+        "Cor anglais": ["English horn"],
+        "Kalimba": ["Mbira", "Thumb piano"],
+        "Hang drum": ["Handpan", "Hang"],
+        "Timpani": ["Kettle drum"],
+        "Glass harmonica": ["Armonica"]
+      }
+    },
+    {
+      "slug": "beatles-song",
+      "text": "Name a Beatles song",
+      "difficulty": 2,
+      "gem": "Octopus's Garden",
+      "redHerrings": ["Helter Skelter", "Revolution 9"],
+      "tiers": {
+        "plankton": ["Hey Jude", "Let It Be", "Yesterday", "Here Comes the Sun", "Yellow Submarine"],
+        "shoal": ["Come Together", "Help!", "Twist and Shout", "I Want to Hold Your Hand", "All You Need Is Love", "Strawberry Fields Forever", "A Hard Day's Night", "Love Me Do", "Eleanor Rigby", "Penny Lane", "She Loves You", "Blackbird", "In My Life"],
+        "rare_catch": ["Something", "Hello, Goodbye", "Get Back", "Can't Buy Me Love", "Lucy in the Sky with Diamonds", "Ob-La-Di, Ob-La-Da", "With a Little Help from My Friends", "Across the Universe", "Day Tripper", "Drive My Car", "Norwegian Wood", "While My Guitar Gently Weeps", "Paperback Writer", "Michelle", "Ticket to Ride", "I Saw Her Standing There", "The Long and Winding Road", "Back in the U.S.S.R.", "A Day in the Life", "Girl", "Nowhere Man", "Revolution", "Sgt. Pepper's Lonely Hearts Club Band", "Eight Days a Week", "Taxman", "Golden Slumbers"],
+        "deep_cut": ["Dear Prudence", "Rain", "Tomorrow Never Knows", "I Am the Walrus", "Happiness Is a Warm Gun", "Rocky Raccoon", "Martha My Dear", "Mother Nature's Son", "Julia", "I've Just Seen a Face", "For No One", "Here, There and Everywhere", "And Your Bird Can Sing", "She Said She Said", "Doctor Robert", "Got to Get You into My Life", "Good Day Sunshine", "Lady Madonna", "Hey Bulldog", "Old Brown Shoe", "The Ballad of John and Yoko", "Dig a Pony", "I've Got a Feeling", "Two of Us", "Don't Let Me Down", "Polythene Pam", "Mean Mr. Mustard", "Sun King", "Because", "Carry That Weight", "The End", "Her Majesty", "I Me Mine", "Glass Onion", "Savoy Truffle", "Birthday", "Sexy Sadie", "Piggies", "Cry Baby Cry", "Now and Then", "Free as a Bird", "Real Love"]
+      },
+      "aliases": {
+        "Sgt. Pepper's Lonely Hearts Club Band": ["Sgt. Pepper", "Sergeant Pepper"],
+        "Lucy in the Sky with Diamonds": ["Lucy in the Sky"],
+        "With a Little Help from My Friends": ["A Little Help from My Friends"],
+        "I Want to Hold Your Hand": ["Hold Your Hand"]
+      }
+    },
+    {
+      "slug": "music-genre",
+      "text": "Name a music genre",
+      "difficulty": 1,
+      "gem": "Sea shanty",
+      "redHerrings": ["Polka", "Death metal"],
+      "tiers": {
+        "plankton": ["Pop", "Rock", "Hip hop", "Country", "Jazz"],
+        "shoal": ["Rap", "R&B", "Classical", "EDM", "Blues", "Metal", "Reggae", "Punk", "Folk", "Indie", "K-pop", "Techno"],
+        "rare_catch": ["House", "Disco", "Soul", "Funk", "Gospel", "Reggaeton", "Grunge", "Alternative", "Emo", "Dubstep", "Ska", "Latin", "Opera", "Trap", "Lo-fi", "Bluegrass", "Salsa", "Afrobeats", "Hard rock", "Electronic", "Synthwave", "Drill", "Grime"],
+        "deep_cut": ["Shoegaze", "Vaporwave", "Zydeco", "Bossa nova", "Krautrock", "Math rock", "Post-rock", "Drum and bass", "Trance", "Ambient", "Chiptune", "Bachata", "Cumbia", "Fado", "Flamenco", "Highlife", "Calypso", "Dancehall", "Psychedelic rock", "Prog rock", "New wave", "Hyperpop", "Jungle", "UK garage", "Doo-wop", "Motown", "Swing", "Bebop", "Klezmer", "Tango", "Merengue", "Mariachi", "Qawwali", "Afrobeat", "Industrial", "Nu metal"]
+      },
+      "aliases": {
+        "R&B": ["Rhythm and blues", "RnB"],
+        "Metal": ["Heavy metal"],
+        "EDM": ["Electronic dance music"],
+        "Drum and bass": ["DnB", "D&B"],
+        "Prog rock": ["Progressive rock"],
+        "Sea shanty": ["Shanty", "Sea shanties"],
+        "Alternative": ["Alt rock", "Alternative rock"],
+        "Indie": ["Indie rock"]
+      }
+    }
+  ]
+}

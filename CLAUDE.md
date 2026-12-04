@@ -16,6 +16,8 @@ Next.js 16 (App Router, Cache Components on) + TypeScript strict + Tailwind v4 �
 - `npm run lint` · `npm run typecheck`
 - `npm run e2e`: Playwright
 - `npm run deploy:preview`: Vercel preview deploy (after a one-time `npx vercel login`)
+- `npm run seed:validate` (add `--verbose` to list near-duplicate pairs) · `npm run seed` (`--dry-run`, `--prune`) · `npm run seed:schema`
+- Seed data: `seed/packs/<pack>-<n>.json`, max 10 prompts per file, answers grouped by tier
 - Migrations live in `supabase/migrations/` (apply in the Supabase SQL editor or with the Supabase CLI)
 - `GET /api/health`: shows whether env vars are set and the schema exists (never prints keys)
 

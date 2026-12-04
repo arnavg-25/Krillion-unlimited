@@ -1,0 +1,106 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "board-game",
+      "text": "Name a board game",
+      "difficulty": 1,
+      "gem": "Mancala",
+      "redHerrings": ["Catan", "Ticket to Ride"],
+      "tiers": {
+        "plankton": ["Monopoly", "Chess", "Scrabble", "Clue", "Checkers"],
+        "shoal": ["Sorry!", "Candy Land", "Risk", "Battleship", "Trouble", "Connect Four", "Chutes and Ladders", "Operation", "Guess Who?", "The Game of Life", "Backgammon", "Pictionary", "Trivial Pursuit"],
+        "rare_catch": ["Mouse Trap", "Hungry Hungry Hippos", "Stratego", "Othello", "Go", "Parcheesi", "Carcassonne", "Pandemic", "Codenames", "Cranium", "Mastermind", "Chinese checkers", "Ludo", "Azul", "Splendor", "Wingspan", "Axis & Allies", "Terraforming Mars", "Gloomhaven", "Diplomacy", "Mahjong"],
+        "deep_cut": ["Senet", "Nine Men's Morris", "Hnefatafl", "Shogi", "Xiangqi", "Janggi", "Fanorona", "Agricola", "Puerto Rico", "Power Grid", "Twilight Struggle", "Brass", "Root", "Scythe", "Everdell", "Cascadia", "Patchwork", "Blokus", "Quoridor", "Abalone", "Hive", "Tsuro", "Labyrinth", "Kingdomino", "Small World", "Dixit", "Arkham Horror", "HeroQuest", "Talisman", "Fireball Island", "Royal Game of Ur"]
+      },
+      "aliases": {
+        "Clue": ["Cluedo"],
+        "Checkers": ["Draughts"],
+        "Chutes and Ladders": ["Snakes and Ladders"],
+        "The Game of Life": ["Life"],
+        "Catan": ["Settlers of Catan"],
+        "Connect Four": ["Connect 4"],
+        "Parcheesi": ["Pachisi"],
+        "Othello": ["Reversi"],
+        "Xiangqi": ["Chinese chess"],
+        "Shogi": ["Japanese chess"],
+        "Janggi": ["Korean chess"],
+        "Hnefatafl": ["Tafl"],
+        "Mahjong": ["Mah-jongg"],
+        "Go": ["Weiqi", "Baduk"],
+        "Royal Game of Ur": ["Game of Ur"],
+        "Mancala": ["Oware"]
+      }
+    },
+    {
+      "slug": "card-game",
+      "text": "Name a card game",
+      "difficulty": 2,
+      "gem": "Egyptian Ratscrew",
+      "redHerrings": ["Magic: The Gathering", "Exploding Kittens"],
+      "tiers": {
+        "plankton": ["Poker", "Blackjack", "Uno", "Solitaire", "Go Fish"],
+        "shoal": ["Rummy", "Crazy Eights", "War", "Hearts", "Spades", "Bridge", "Gin Rummy", "Old Maid", "Euchre", "Cribbage", "Baccarat", "Texas Hold'em"],
+        "rare_catch": ["Spoons", "Speed", "Canasta", "President", "Snap", "Cheat", "Pinochle", "Pokémon TCG", "Yu-Gi-Oh!", "Skip-Bo", "Phase 10", "Cards Against Humanity", "Spider Solitaire", "FreeCell", "Whist", "Kings Cup", "Nertz", "Durak", "Mao", "Hand and Foot", "Sushi Go!", "Dutch Blitz"],
+        "deep_cut": ["Bezique", "Piquet", "Skat", "Sheepshead", "Belote", "Briscola", "Scopa", "French Tarot", "Oh Hell", "Bid Whist", "Spite and Malice", "Kemps", "Golf", "Concentration", "Beggar-my-neighbour", "Hanafuda", "Tiến lên", "Big Two", "Sevens", "Faro", "Écarté", "Klaberjass", "Cassino", "Truco", "Mus", "Jass", "Doppelkopf", "Bourré", "Pitch", "Rook"]
+      },
+      "aliases": {
+        "Solitaire": ["Klondike", "Patience"],
+        "Blackjack": ["21", "Twenty-one", "Pontoon"],
+        "Cheat": ["BS", "I Doubt It"],
+        "Crazy Eights": ["Crazy 8s"],
+        "Texas Hold'em": ["Hold'em"],
+        "Gin Rummy": ["Gin"],
+        "Sheepshead": ["Schafkopf"],
+        "Big Two": ["Pusoy Dos", "Deuces"],
+        "Beggar-my-neighbour": ["Beggar my neighbor", "Strip Jack Naked"],
+        "Concentration": ["Memory", "Pairs"],
+        "Magic: The Gathering": ["Magic", "MTG"],
+        "Pokémon TCG": ["Pokemon cards", "Pokemon Trading Card Game"],
+        "Nertz": ["Pounce"],
+        "Kings Cup": ["Kings", "Ring of Fire"],
+        "Egyptian Ratscrew": ["ERS", "Egyptian Ratslap"],
+        "Speed": ["Spit"],
+        "Bridge": ["Contract bridge"]
+      }
+    },
+    {
+      "slug": "dance-style",
+      "text": "Name a style of dance",
+      "difficulty": 1,
+      "gem": "Hornpipe",
+      "redHerrings": ["Breakdancing", "Twerking"],
+      "tiers": {
+        "plankton": ["Ballet", "Salsa", "Hip hop", "Tap dance", "Tango"],
+        "shoal": ["Jazz", "Contemporary", "Waltz", "Swing", "Ballroom", "Line dancing", "Belly dancing", "Square dance", "Cha-cha", "Disco", "Irish dance", "Modern"],
+        "rare_catch": ["Foxtrot", "Bachata", "Samba", "Rumba", "Flamenco", "Merengue", "Zumba", "Polka", "Lindy Hop", "Jive", "Paso doble", "Quickstep", "Charleston", "Krumping", "Voguing", "Pole dancing", "Hula", "Bollywood", "Kathak", "Bharatanatyam", "Capoeira", "Clogging", "Popping", "Locking", "Twist", "Kizomba"],
+        "deep_cut": ["Bhangra", "Haka", "Odissi", "Kuchipudi", "Mazurka", "Polonaise", "Quadrille", "Minuet", "Gavotte", "Morris dance", "Ceilidh", "Highland dance", "Sean-nós", "Fandango", "Sevillanas", "Jota", "Kathakali", "Butoh", "Lambada", "Forró", "Cumbia", "Mambo", "Hustle", "Shag", "Balboa", "Jitterbug", "Turfing", "House dance", "Waacking", "Dabke", "Hora", "Kolo", "Sirtaki", "Tarantella", "Viennese waltz", "Gumboot dance", "Pantsula", "Azonto"]
+      },
+      "aliases": {
+        "Tap dance": ["Tap", "Tap dancing"],
+        "Hip hop": ["Hip-hop dance", "Street dance"],
+        "Belly dancing": ["Belly dance"],
+        "Line dancing": ["Line dance"],
+        "Square dance": ["Square dancing"],
+        "Irish dance": ["Irish dancing", "Riverdance"],
+        "Cha-cha": ["Cha-cha-cha"],
+        "Breakdancing": ["Breaking", "B-boying", "Breakdance"],
+        "Twerking": ["Twerk"],
+        "Pole dancing": ["Pole dance"],
+        "Highland dance": ["Highland dancing", "Highland fling"],
+        "Morris dance": ["Morris dancing"],
+        "Krumping": ["Krump"],
+        "Voguing": ["Vogue"],
+        "Clogging": ["Clog dancing"],
+        "Modern": ["Modern dance"],
+        "Jazz": ["Jazz dance"],
+        "Contemporary": ["Contemporary dance"],
+        "Dabke": ["Dabka"],
+        "Sirtaki": ["Zorba"],
+        "Hornpipe": ["Sailor's hornpipe"],
+        "Bollywood": ["Bollywood dance"]
+      }
+    }
+  ]
+}

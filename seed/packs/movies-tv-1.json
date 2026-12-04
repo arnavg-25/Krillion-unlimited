@@ -1,0 +1,80 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "disney-animated-movie",
+      "text": "Name a Disney animated movie (Pixar counts)",
+      "difficulty": 1,
+      "gem": "The Black Cauldron",
+      "redHerrings": ["Fantasia", "Atlantis: The Lost Empire"],
+      "tiers": {
+        "plankton": ["The Lion King", "Frozen", "Toy Story", "Aladdin", "Moana", "Finding Nemo"],
+        "shoal": ["Beauty and the Beast", "The Little Mermaid", "Snow White and the Seven Dwarfs", "Cinderella", "Tangled", "Encanto", "Zootopia", "Mulan", "Up", "Coco", "Monsters, Inc.", "The Incredibles", "Cars"],
+        "rare_catch": ["Bambi", "Pinocchio", "Dumbo", "Peter Pan", "Sleeping Beauty", "Lady and the Tramp", "101 Dalmatians", "The Jungle Book", "Pocahontas", "Hercules", "Tarzan", "Lilo & Stitch", "Big Hero 6", "Wreck-It Ralph", "Inside Out", "Ratatouille", "WALL-E", "Frozen II", "Toy Story 2", "Toy Story 3", "Brave", "The Princess and the Frog", "Bolt", "Wish", "Moana 2", "Raya and the Last Dragon", "Luca", "Soul"],
+        "deep_cut": ["The Rescuers", "The Aristocats", "Robin Hood", "The Fox and the Hound", "The Great Mouse Detective", "Oliver & Company", "The Emperor's New Groove", "Treasure Planet", "Brother Bear", "Home on the Range", "Chicken Little", "Meet the Robinsons", "Dinosaur", "The Hunchback of Notre Dame", "The Sword in the Stone", "Alice in Wonderland", "Saludos Amigos", "The Three Caballeros", "Make Mine Music", "Melody Time", "Fun and Fancy Free", "The Adventures of Ichabod and Mr. Toad", "The Many Adventures of Winnie the Pooh", "The Rescuers Down Under", "Fantasia 2000", "Strange World", "A Bug's Life", "The Good Dinosaur", "Onward", "Elemental", "Lightyear", "Elio", "Turning Red", "Monsters University", "Finding Dory", "Incredibles 2", "Toy Story 4", "Toy Story 5", "Cars 2", "Cars 3", "Ralph Breaks the Internet", "Inside Out 2", "Zootopia 2", "Hoppers"]
+      },
+      "aliases": {
+        "Snow White and the Seven Dwarfs": ["Snow White"],
+        "101 Dalmatians": ["One Hundred and One Dalmatians"],
+        "The Many Adventures of Winnie the Pooh": ["Winnie the Pooh"],
+        "Ralph Breaks the Internet": ["Wreck-It Ralph 2"],
+        "Frozen II": ["Frozen 2"],
+        "The Adventures of Ichabod and Mr. Toad": ["Ichabod and Mr. Toad"],
+        "Atlantis: The Lost Empire": ["Atlantis"]
+      }
+    },
+    {
+      "slug": "sitcom",
+      "text": "Name a TV sitcom",
+      "difficulty": 1,
+      "gem": "Fawlty Towers",
+      "redHerrings": ["Arrested Development", "It's Always Sunny in Philadelphia"],
+      "tiers": {
+        "plankton": ["Friends", "The Office", "Seinfeld", "Brooklyn Nine-Nine", "How I Met Your Mother"],
+        "shoal": ["The Big Bang Theory", "Parks and Recreation", "Modern Family", "Two and a Half Men", "That '70s Show", "New Girl", "Community", "Schitt's Creek", "The Simpsons", "Full House", "Everybody Loves Raymond", "Scrubs"],
+        "rare_catch": ["Curb Your Enthusiasm", "30 Rock", "Frasier", "Cheers", "The Fresh Prince of Bel-Air", "Abbott Elementary", "Ted Lasso", "Malcolm in the Middle", "Superstore", "The Good Place", "What We Do in the Shadows", "Veep", "Silicon Valley", "Family Guy", "I Love Lucy", "The Golden Girls", "Married... with Children", "Black-ish", "Fresh Off the Boat", "Young Sheldon", "Mom", "Workaholics", "The King of Queens", "Home Improvement"],
+        "deep_cut": ["Peep Show", "The IT Crowd", "Father Ted", "Blackadder", "Only Fools and Horses", "Spaced", "Party Down", "Taxi", "M*A*S*H", "The Mary Tyler Moore Show", "The Honeymooners", "Newhart", "Night Court", "Wings", "NewsRadio", "Corner Gas", "Kim's Convenience", "Letterkenny", "Derry Girls", "Fleabag", "Detroiters", "Reno 911!", "The Dick Van Dyke Show", "Sanford and Son", "All in the Family", "Happy Days", "Laverne & Shirley", "Gavin & Stacey", "The Inbetweeners"]
+      },
+      "aliases": {
+        "Brooklyn Nine-Nine": ["Brooklyn 99", "B99"],
+        "How I Met Your Mother": ["HIMYM"],
+        "It's Always Sunny in Philadelphia": ["Always Sunny", "It's Always Sunny"],
+        "Parks and Recreation": ["Parks and Rec"],
+        "The Fresh Prince of Bel-Air": ["Fresh Prince"],
+        "Curb Your Enthusiasm": ["Curb"],
+        "30 Rock": ["Thirty Rock"],
+        "The Big Bang Theory": ["Big Bang"]
+      }
+    },
+    {
+      "slug": "superhero",
+      "text": "Name a superhero",
+      "difficulty": 1,
+      "gem": "Squirrel Girl",
+      "redHerrings": ["Ant-Man", "Aquaman"],
+      "tiers": {
+        "plankton": ["Spider-Man", "Batman", "Superman", "Iron Man", "Wonder Woman"],
+        "shoal": ["Captain America", "Thor", "Hulk", "Black Panther", "The Flash", "Wolverine", "Deadpool", "Black Widow", "Doctor Strange", "Green Lantern", "Captain Marvel", "Hawkeye"],
+        "rare_catch": ["Daredevil", "Green Arrow", "Cyclops", "Storm", "Shazam", "Robin", "Batgirl", "Supergirl", "Silver Surfer", "Scarlet Witch", "Vision", "Star-Lord", "Rocket Raccoon", "Groot", "Falcon", "Nightwing", "Cyborg", "Martian Manhunter", "Ghost Rider", "Moon Knight", "Blade", "Punisher", "Ms. Marvel", "Hellboy", "Invincible", "Professor X", "Jean Grey", "Gambit"],
+        "deep_cut": ["Booster Gold", "Blue Beetle", "Static", "Mister Fantastic", "Invisible Woman", "Human Torch", "The Thing", "Iron Fist", "Luke Cage", "Jessica Jones", "She-Hulk", "Kitty Pryde", "Nightcrawler", "Colossus", "Rogue", "Beast", "Iceman", "Zatanna", "Hawkgirl", "Plastic Man", "The Atom", "Firestorm", "Swamp Thing", "Spawn", "The Tick", "Spider-Gwen", "Miles Morales", "Captain Britain", "Black Canary", "Raven", "Starfire", "Beast Boy", "Doctor Fate"]
+      },
+      "aliases": {
+        "Spider-Man": ["Peter Parker"],
+        "Batman": ["Bruce Wayne"],
+        "Superman": ["Clark Kent"],
+        "Iron Man": ["Tony Stark"],
+        "Hulk": ["Incredible Hulk", "Bruce Banner"],
+        "Rocket Raccoon": ["Rocket"],
+        "Static": ["Static Shock"],
+        "Mister Fantastic": ["Mr. Fantastic", "Reed Richards"],
+        "Spider-Gwen": ["Ghost-Spider", "Gwen Stacy"],
+        "Ms. Marvel": ["Kamala Khan"],
+        "Captain Marvel": ["Carol Danvers"],
+        "Black Widow": ["Natasha Romanoff"],
+        "Professor X": ["Professor Xavier", "Charles Xavier"],
+        "Punisher": ["Frank Castle"]
+      }
+    }
+  ]
+}

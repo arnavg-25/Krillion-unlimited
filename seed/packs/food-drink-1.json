@@ -1,0 +1,79 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "pasta-shape",
+      "text": "Name a pasta shape",
+      "difficulty": 1,
+      "gem": "Strozzapreti",
+      "redHerrings": ["Orzo", "Gnocchi"],
+      "tiers": {
+        "plankton": ["Spaghetti", "Penne", "Macaroni", "Fettuccine", "Lasagna"],
+        "shoal": ["Linguine", "Rigatoni", "Fusilli", "Farfalle", "Ravioli", "Tortellini", "Rotini", "Angel hair", "Ziti", "Tagliatelle"],
+        "rare_catch": ["Pappardelle", "Orecchiette", "Cavatappi", "Bucatini", "Conchiglie", "Ditalini", "Manicotti", "Cannelloni", "Gemelli", "Campanelle", "Vermicelli", "Radiatori", "Paccheri", "Rotelle", "Capellini", "Mafaldine", "Agnolotti"],
+        "deep_cut": ["Casarecce", "Trofie", "Cavatelli", "Garganelli", "Fregola", "Lumache", "Calamarata", "Bigoli", "Pici", "Corzetti", "Anelletti", "Busiate", "Sagnarelli", "Lorighittas", "Malloreddus", "Cappelletti", "Tortelloni", "Stelline", "Acini di pepe", "Mezzelune"]
+      },
+      "aliases": {
+        "Lasagna": ["Lasagne"],
+        "Macaroni": ["Elbow macaroni", "Elbows"],
+        "Farfalle": ["Bow tie", "Bowtie pasta"],
+        "Conchiglie": ["Shells", "Pasta shells"],
+        "Angel hair": ["Capelli d'angelo"],
+        "Fregola": ["Fregula"],
+        "Malloreddus": ["Gnocchetti sardi"],
+        "Rotelle": ["Wagon wheels"]
+      }
+    },
+    {
+      "slug": "cheese",
+      "text": "Name a cheese",
+      "difficulty": 1,
+      "gem": "Stinking Bishop",
+      "redHerrings": ["Halloumi", "Burrata"],
+      "tiers": {
+        "plankton": ["Cheddar", "Mozzarella", "Parmesan", "Swiss", "Brie"],
+        "shoal": ["Gouda", "Feta", "Provolone", "Camembert", "Monterey Jack", "Pepper Jack", "Ricotta", "Blue cheese", "Gorgonzola", "Colby", "American", "Cream cheese"],
+        "rare_catch": ["Gruyère", "Manchego", "Havarti", "Muenster", "Emmental", "Roquefort", "Stilton", "Pecorino Romano", "Asiago", "Mascarpone", "Cottage cheese", "Paneer", "Fontina", "Edam", "Queso fresco", "Wensleydale", "Jarlsberg", "Cotija", "Raclette"],
+        "deep_cut": ["Taleggio", "Comté", "Époisses", "Reblochon", "Limburger", "Red Leicester", "Double Gloucester", "Caerphilly", "Lancashire", "Morbier", "Gjetost", "Oaxaca", "Scamorza", "Mimolette", "Cashel Blue", "Port Salut", "Saint-Nectaire", "Tête de Moine", "Ossau-Iraty", "Casu marzu"]
+      },
+      "aliases": {
+        "Parmesan": ["Parmigiano Reggiano", "Parmigiano"],
+        "Swiss": ["Swiss cheese"],
+        "Blue cheese": ["Bleu cheese", "Blue"],
+        "Monterey Jack": ["Jack cheese"],
+        "American": ["American cheese"],
+        "Cream cheese": ["Philadelphia"],
+        "Gjetost": ["Brunost"],
+        "Emmental": ["Emmentaler"],
+        "Pecorino Romano": ["Pecorino"],
+        "Oaxaca": ["Quesillo"],
+        "Cottage cheese": ["Cottage"]
+      }
+    },
+    {
+      "slug": "cocktail",
+      "text": "Name a cocktail",
+      "difficulty": 2,
+      "gem": "Corpse Reviver No. 2",
+      "redHerrings": ["Negroni", "Aperol Spritz"],
+      "tiers": {
+        "plankton": ["Margarita", "Mojito", "Martini", "Piña Colada", "Old Fashioned"],
+        "shoal": ["Cosmopolitan", "Daiquiri", "Manhattan", "Bloody Mary", "Long Island Iced Tea", "Moscow Mule", "Mai Tai", "Whiskey Sour", "Mimosa", "Tequila Sunrise", "Sex on the Beach"],
+        "rare_catch": ["Espresso Martini", "Gin and Tonic", "Paloma", "Caipirinha", "White Russian", "Sidecar", "Tom Collins", "Gimlet", "Dark 'n' Stormy", "Mint Julep", "Sazerac", "Bellini", "Hurricane", "Zombie", "Pisco Sour", "French 75", "Black Russian", "Screwdriver", "Cuba Libre"],
+        "deep_cut": ["Aviation", "Last Word", "Paper Plane", "Penicillin", "Boulevardier", "Vieux Carré", "Ramos Gin Fizz", "Bramble", "Hanky Panky", "Clover Club", "Jungle Bird", "Bee's Knees", "Painkiller", "Singapore Sling", "Gin Rickey", "Grasshopper", "Brandy Alexander", "Rusty Nail", "Hemingway Daiquiri", "Pornstar Martini"]
+      },
+      "aliases": {
+        "Corpse Reviver No. 2": ["Corpse Reviver", "Corpse Reviver #2"],
+        "Long Island Iced Tea": ["Long Island"],
+        "Cosmopolitan": ["Cosmo"],
+        "Cuba Libre": ["Rum and Coke"],
+        "Gin and Tonic": ["G&T", "Gin tonic"],
+        "Dark 'n' Stormy": ["Dark and Stormy"],
+        "Pornstar Martini": ["Passion fruit martini"],
+        "Hemingway Daiquiri": ["Papa Doble"],
+        "Aperol Spritz": ["Spritz"]
+      }
+    }
+  ]
+}

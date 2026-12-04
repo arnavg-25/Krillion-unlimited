@@ -1,0 +1,103 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "chemical-element",
+      "text": "Name an element on the periodic table",
+      "difficulty": 2,
+      "gem": "Ytterbium",
+      "redHerrings": ["Einsteinium"],
+      "tiers": {
+        "plankton": ["Oxygen", "Hydrogen", "Carbon", "Gold", "Iron"],
+        "shoal": ["Nitrogen", "Helium", "Silver", "Copper", "Sodium", "Calcium", "Uranium", "Lead", "Neon", "Aluminum", "Zinc", "Chlorine", "Potassium", "Platinum", "Lithium", "Mercury", "Plutonium", "Titanium"],
+        "rare_catch": ["Magnesium", "Sulfur", "Phosphorus", "Silicon", "Argon", "Tin", "Nickel", "Cobalt", "Chromium", "Fluorine", "Iodine", "Radon", "Radium", "Tungsten", "Krypton", "Xenon", "Boron", "Arsenic", "Manganese", "Bromine", "Cesium", "Beryllium", "Barium", "Strontium", "Palladium", "Bismuth", "Cadmium", "Polonium", "Selenium", "Thorium", "Francium", "Gallium", "Germanium", "Osmium", "Iridium", "Tantalum", "Vanadium"],
+        "deep_cut": ["Scandium", "Rubidium", "Yttrium", "Zirconium", "Niobium", "Molybdenum", "Technetium", "Ruthenium", "Rhodium", "Indium", "Antimony", "Tellurium", "Lanthanum", "Cerium", "Praseodymium", "Neodymium", "Promethium", "Samarium", "Europium", "Gadolinium", "Terbium", "Dysprosium", "Holmium", "Erbium", "Thulium", "Lutetium", "Hafnium", "Rhenium", "Thallium", "Astatine", "Actinium", "Protactinium", "Neptunium", "Americium", "Curium", "Berkelium", "Californium", "Fermium", "Mendelevium", "Nobelium", "Lawrencium", "Rutherfordium", "Dubnium", "Seaborgium", "Bohrium", "Hassium", "Meitnerium", "Darmstadtium", "Roentgenium", "Copernicium", "Nihonium", "Flerovium", "Moscovium", "Livermorium", "Tennessine", "Oganesson"]
+      },
+      "aliases": {
+        "Aluminum": ["Aluminium"],
+        "Sulfur": ["Sulphur"],
+        "Cesium": ["Caesium"]
+      }
+    },
+    {
+      "slug": "dog-breed",
+      "text": "Name a dog breed",
+      "difficulty": 1,
+      "gem": "Xoloitzcuintli",
+      "redHerrings": ["Labradoodle", "Shiba Inu"],
+      "tiers": {
+        "plankton": ["Labrador Retriever", "German Shepherd", "Golden Retriever", "Poodle", "Bulldog"],
+        "shoal": ["Beagle", "Chihuahua", "Pug", "Husky", "Dachshund", "Rottweiler", "Boxer", "Corgi", "Pit bull", "Great Dane", "Border Collie", "French Bulldog", "Shih Tzu", "Yorkshire Terrier"],
+        "rare_catch": ["Dalmatian", "Doberman", "Australian Shepherd", "Bernese Mountain Dog", "Saint Bernard", "Cocker Spaniel", "Maltese", "Pomeranian", "Greyhound", "Bichon Frise", "Cavalier King Charles Spaniel", "Jack Russell Terrier", "Boston Terrier", "Akita", "Samoyed", "Malamute", "Newfoundland", "Basset Hound", "Bloodhound", "Weimaraner", "Shar Pei", "Chow Chow", "Mastiff", "Whippet", "Schnauzer", "Collie", "Bull Terrier", "Pekingese", "Papillon"],
+        "deep_cut": ["Basenji", "Borzoi", "Komondor", "Puli", "Vizsla", "Rhodesian Ridgeback", "Afghan Hound", "Irish Wolfhound", "Saluki", "Pharaoh Hound", "Lagotto Romagnolo", "Bergamasco", "Leonberger", "Kooikerhondje", "Otterhound", "Sloughi", "Azawakh", "Catahoula Leopard Dog", "Bedlington Terrier", "Dandie Dinmont Terrier", "Norwegian Lundehund", "Peruvian Inca Orchid", "Thai Ridgeback", "Cane Corso", "Dogo Argentino", "Tibetan Mastiff", "Finnish Spitz", "Schipperke", "Affenpinscher", "Brussels Griffon", "Chinese Crested", "Portuguese Water Dog"]
+      },
+      "aliases": {
+        "Labrador Retriever": ["Labrador", "Lab"],
+        "German Shepherd": ["Alsatian"],
+        "Golden Retriever": ["Golden"],
+        "Bulldog": ["English Bulldog"],
+        "Husky": ["Siberian Husky"],
+        "Corgi": ["Welsh Corgi", "Pembroke Welsh Corgi"],
+        "Pit bull": ["American Pit Bull Terrier"],
+        "Yorkshire Terrier": ["Yorkie"],
+        "French Bulldog": ["Frenchie"],
+        "Doberman": ["Doberman Pinscher", "Dobermann"],
+        "Malamute": ["Alaskan Malamute"],
+        "Saint Bernard": ["St. Bernard"],
+        "Australian Shepherd": ["Aussie"],
+        "Bernese Mountain Dog": ["Bernese", "Berner"],
+        "Cavalier King Charles Spaniel": ["Cavalier", "King Charles Spaniel"],
+        "Jack Russell Terrier": ["Jack Russell"],
+        "Xoloitzcuintli": ["Xolo", "Mexican Hairless"],
+        "Shiba Inu": ["Shiba"],
+        "Dachshund": ["Sausage dog", "Wiener dog"],
+        "Schnauzer": ["Miniature Schnauzer"],
+        "Bichon Frise": ["Bichon"],
+        "Brussels Griffon": ["Griffon"],
+        "Kooikerhondje": ["Kooiker"]
+      }
+    },
+    {
+      "slug": "human-bone",
+      "text": "Name a bone in the human body",
+      "difficulty": 2,
+      "gem": "Stapes",
+      "redHerrings": ["Coccyx"],
+      "tiers": {
+        "plankton": ["Femur", "Skull", "Rib", "Tibia", "Vertebra"],
+        "shoal": ["Humerus", "Fibula", "Pelvis", "Patella", "Clavicle", "Radius", "Ulna", "Sternum", "Mandible", "Scapula"],
+        "rare_catch": ["Sacrum", "Phalanx", "Metacarpal", "Metatarsal", "Carpal", "Tarsal", "Hyoid", "Maxilla", "Ilium", "Calcaneus", "Talus", "Atlas", "Axis", "Occipital bone", "Frontal bone", "Parietal bone", "Temporal bone", "Zygomatic bone"],
+        "deep_cut": ["Malleus", "Incus", "Ischium", "Pubis", "Nasal bone", "Sphenoid", "Ethmoid", "Vomer", "Lacrimal bone", "Palatine bone", "Inferior nasal concha", "Scaphoid", "Lunate", "Triquetrum", "Pisiform", "Trapezium", "Trapezoid", "Capitate", "Hamate", "Cuboid", "Navicular", "Cuneiform", "Sesamoid bone"]
+      },
+      "aliases": {
+        "Skull": ["Cranium"],
+        "Rib": ["Rib cage"],
+        "Vertebra": ["Vertebrae", "Spine", "Backbone", "Spinal column"],
+        "Femur": ["Thigh bone"],
+        "Tibia": ["Shin bone"],
+        "Patella": ["Kneecap"],
+        "Clavicle": ["Collarbone"],
+        "Sternum": ["Breastbone"],
+        "Mandible": ["Jaw", "Jawbone"],
+        "Scapula": ["Shoulder blade"],
+        "Pelvis": ["Hip bone", "Hip"],
+        "Coccyx": ["Tailbone"],
+        "Phalanx": ["Phalanges", "Finger bone", "Toe bone"],
+        "Calcaneus": ["Heel bone"],
+        "Talus": ["Ankle bone"],
+        "Stapes": ["Stirrup"],
+        "Malleus": ["Hammer"],
+        "Incus": ["Anvil"],
+        "Zygomatic bone": ["Cheekbone", "Zygomatic"],
+        "Occipital bone": ["Occipital"],
+        "Frontal bone": ["Frontal"],
+        "Parietal bone": ["Parietal"],
+        "Temporal bone": ["Temporal"],
+        "Sesamoid bone": ["Sesamoid"],
+        "Lacrimal bone": ["Lacrimal"],
+        "Palatine bone": ["Palatine"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "car-brand",
+      "text": "Name a car brand",
+      "difficulty": 1,
+      "gem": "DeLorean",
+      "redHerrings": ["Bugatti", "Lamborghini"],
+      "tiers": {
+        "plankton": ["Toyota", "Ford", "Honda", "Chevrolet", "BMW"],
+        "shoal": ["Tesla", "Mercedes-Benz", "Audi", "Nissan", "Volkswagen", "Hyundai", "Ferrari", "Kia", "Subaru", "Jeep", "Porsche", "Mazda", "Dodge", "Lexus"],
+        "rare_catch": ["Volvo", "Jaguar", "Land Rover", "Cadillac", "Buick", "GMC", "Chrysler", "Mitsubishi", "Fiat", "Maserati", "Bentley", "Rolls-Royce", "Aston Martin", "Mini", "Acura", "Infiniti", "Lincoln", "Genesis", "Peugeot", "Renault", "Alfa Romeo", "McLaren", "Rivian", "Ram", "Polestar", "Lucid", "Suzuki", "Citroën", "Škoda", "BYD"],
+        "deep_cut": ["Koenigsegg", "Pagani", "Lotus", "Saab", "Pontiac", "Oldsmobile", "Plymouth", "Saturn", "Hummer", "Mercury", "Studebaker", "Packard", "Tata", "Mahindra", "Proton", "Dacia", "SEAT", "Lada", "Trabant", "Morgan", "Rimac", "Lancia", "Opel", "Vauxhall", "Holden", "Geely", "Nio", "Xpeng", "Daewoo", "Smart", "Scion", "AMC", "Isuzu", "Spyker", "Hispano-Suiza", "Datsun"]
+      },
+      "aliases": {
+        "Chevrolet": ["Chevy"],
+        "Mercedes-Benz": ["Mercedes", "Benz"],
+        "Volkswagen": ["VW"],
+        "Land Rover": ["Range Rover"],
+        "Alfa Romeo": ["Alfa"],
+        "Ram": ["Ram Trucks"],
+        "AMC": ["American Motors"],
+        "Mini": ["Mini Cooper"]
+      }
+    },
+    {
+      "slug": "fast-food-chain",
+      "text": "Name a fast-food chain",
+      "difficulty": 1,
+      "gem": "Bojangles",
+      "redHerrings": ["In-N-Out", "Five Guys"],
+      "tiers": {
+        "plankton": ["McDonald's", "Burger King", "Wendy's", "Taco Bell", "KFC"],
+        "shoal": ["Subway", "Chick-fil-A", "Popeyes", "Domino's", "Pizza Hut", "Chipotle", "Arby's", "Sonic", "Dairy Queen", "Jack in the Box", "Starbucks"],
+        "rare_catch": ["Panda Express", "Papa John's", "Little Caesars", "Dunkin'", "Wingstop", "Shake Shack", "Carl's Jr.", "Hardee's", "Culver's", "Whataburger", "Jimmy John's", "Raising Cane's", "Del Taco", "White Castle", "Long John Silver's", "Panera Bread", "Zaxby's", "Church's Chicken", "Checkers", "Tim Hortons", "Krispy Kreme", "Steak 'n Shake", "Qdoba"],
+        "deep_cut": ["Krystal", "Wienerschnitzel", "Jollibee", "Nando's", "Greggs", "Pret A Manger", "El Pollo Loco", "Taco Cabana", "Cook Out", "Freddy's", "Smashburger", "A&W", "Fatburger", "Portillo's", "Runza", "Captain D's", "Moe's Southwest Grill", "Baja Fresh", "Blimpie", "Quiznos", "Firehouse Subs", "Jersey Mike's", "Potbelly", "Auntie Anne's", "Cinnabon", "Hungry Jack's", "Mos Burger", "Lotteria", "Pollo Campero"]
+      },
+      "aliases": {
+        "McDonald's": ["McD's", "Mickey D's", "Maccas"],
+        "KFC": ["Kentucky Fried Chicken"],
+        "Dunkin'": ["Dunkin' Donuts"],
+        "Carl's Jr.": ["Carl's Junior"],
+        "Raising Cane's": ["Cane's"],
+        "Dairy Queen": ["DQ"],
+        "In-N-Out": ["In and Out", "In-N-Out Burger"],
+        "Panera Bread": ["Panera"],
+        "Moe's Southwest Grill": ["Moe's"],
+        "Pret A Manger": ["Pret"],
+        "Steak 'n Shake": ["Steak and Shake"],
+        "Church's Chicken": ["Church's"]
+      }
+    },
+    {
+      "slug": "candy-bar",
+      "text": "Name a candy bar or chocolate bar",
+      "difficulty": 1,
+      "gem": "Zagnut",
+      "redHerrings": ["Toblerone", "100 Grand"],
+      "tiers": {
+        "plankton": ["Snickers", "Kit Kat", "Twix", "Hershey's", "Reese's"],
+        "shoal": ["Milky Way", "3 Musketeers", "Butterfinger", "Mars", "Baby Ruth", "Crunch", "Almond Joy", "Mounds", "Cadbury Dairy Milk", "Payday", "Heath", "Milka"],
+        "rare_catch": ["Aero", "Bounty", "Crunchie", "Flake", "Twirl", "Wispa", "Double Decker", "Lion", "Yorkie", "Picnic", "Boost", "Caramilk", "Coffee Crisp", "Oh Henry!", "Mr. Goodbar", "Whatchamacallit", "Take 5", "Skor", "Krackel", "Ritter Sport", "Lindt", "Ghirardelli", "Galaxy", "Wonka Bar", "Toffee Crisp", "Starbar"],
+        "deep_cut": ["Zero", "Clark Bar", "Charleston Chew", "Abba-Zaba", "Big Hunk", "Idaho Spud", "Goo Goo Cluster", "Valomilk", "Cherry Mash", "Chunky", "Fast Break", "Kinder Bueno", "Fry's Chocolate Cream", "Fry's Turkish Delight", "Topic", "Curly Wurly", "Freddo", "Cherry Ripe", "Violet Crumble", "Kvikk Lunsj", "Marabou", "Sky Bar", "Cookies 'n' Creme"]
+      },
+      "aliases": {
+        "Reese's": ["Reese's Cups", "Peanut butter cups"],
+        "Hershey's": ["Hershey bar"],
+        "3 Musketeers": ["Three Musketeers"],
+        "Cadbury Dairy Milk": ["Dairy Milk", "Cadbury"],
+        "Crunch": ["Nestle Crunch"],
+        "Mr. Goodbar": ["Mister Goodbar"],
+        "Mars": ["Mars bar"],
+        "Take 5": ["Take Five"],
+        "100 Grand": ["Hundred Grand"],
+        "Goo Goo Cluster": ["Goo Goo"],
+        "Wonka Bar": ["Wonka"],
+        "Ritter Sport": ["Ritter"],
+        "Cookies 'n' Creme": ["Cookies and Cream"],
+        "Fry's Chocolate Cream": ["Chocolate Cream"],
+        "Fry's Turkish Delight": ["Turkish Delight"]
+      }
+    }
+  ]
+}
