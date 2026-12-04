@@ -15,6 +15,7 @@ Next.js 16 (App Router, Cache Components on) + TypeScript strict + Tailwind v4 �
 - `npm test`: Vitest once · `npm run test:watch`
 - `npm run lint` · `npm run typecheck`
 - `npm run e2e`: Playwright
+- `npm run deploy:preview`: Vercel preview deploy (after a one-time `npx vercel login`)
 - Migrations live in `supabase/migrations/` (apply in the Supabase SQL editor or with the Supabase CLI)
 - `GET /api/health`: shows whether env vars are set and the schema exists (never prints keys)
 
