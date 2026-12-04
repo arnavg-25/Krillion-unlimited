@@ -1,0 +1,1141 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "europe-country",
+      "text": "Name a country in Europe",
+      "difficulty": 1,
+      "gem": "Liechtenstein",
+      "redHerrings": [
+        "Monaco"
+      ],
+      "tiers": {
+        "plankton": [
+          "France",
+          "Germany",
+          "Italy",
+          "Spain",
+          "United Kingdom"
+        ],
+        "shoal": [
+          "Portugal",
+          "Greece",
+          "Ireland",
+          "Netherlands",
+          "Switzerland",
+          "Sweden",
+          "Norway",
+          "Poland",
+          "Belgium",
+          "Russia",
+          "Ukraine"
+        ],
+        "rare_catch": [
+          "Austria",
+          "Denmark",
+          "Finland",
+          "Iceland",
+          "Czech Republic",
+          "Hungary",
+          "Croatia",
+          "Romania",
+          "Turkey",
+          "Scotland",
+          "England",
+          "Bulgaria",
+          "Serbia",
+          "Vatican City",
+          "Luxembourg",
+          "Belarus"
+        ],
+        "deep_cut": [
+          "Albania",
+          "Andorra",
+          "Bosnia and Herzegovina",
+          "Cyprus",
+          "Estonia",
+          "Kosovo",
+          "Latvia",
+          "Lithuania",
+          "Malta",
+          "Moldova",
+          "Montenegro",
+          "North Macedonia",
+          "San Marino",
+          "Slovakia",
+          "Slovenia",
+          "Wales",
+          "Georgia",
+          "Armenia",
+          "Azerbaijan"
+        ]
+      },
+      "aliases": {
+        "United Kingdom": [
+          "UK",
+          "Britain",
+          "Great Britain"
+        ],
+        "Czech Republic": [
+          "Czechia"
+        ],
+        "Netherlands": [
+          "Holland"
+        ],
+        "North Macedonia": [
+          "Macedonia"
+        ],
+        "Vatican City": [
+          "Vatican",
+          "Holy See"
+        ],
+        "Bosnia and Herzegovina": [
+          "Bosnia"
+        ],
+        "Turkey": [
+          "Türkiye"
+        ],
+        "Ireland": [
+          "Republic of Ireland"
+        ]
+      }
+    },
+    {
+      "slug": "asia-country",
+      "text": "Name a country in Asia",
+      "difficulty": 1,
+      "gem": "Bhutan",
+      "redHerrings": [
+        "Mongolia"
+      ],
+      "tiers": {
+        "plankton": [
+          "China",
+          "Japan",
+          "India",
+          "South Korea",
+          "Thailand"
+        ],
+        "shoal": [
+          "Vietnam",
+          "Philippines",
+          "Indonesia",
+          "Pakistan",
+          "Singapore",
+          "Malaysia",
+          "North Korea",
+          "Saudi Arabia",
+          "Israel",
+          "Iran",
+          "Taiwan"
+        ],
+        "rare_catch": [
+          "Nepal",
+          "Sri Lanka",
+          "Bangladesh",
+          "Cambodia",
+          "United Arab Emirates",
+          "Iraq",
+          "Afghanistan",
+          "Qatar",
+          "Russia",
+          "Turkey",
+          "Myanmar",
+          "Laos",
+          "Jordan",
+          "Lebanon",
+          "Syria",
+          "Kazakhstan",
+          "Maldives"
+        ],
+        "deep_cut": [
+          "Bahrain",
+          "Brunei",
+          "Kuwait",
+          "Kyrgyzstan",
+          "Oman",
+          "Palestine",
+          "Tajikistan",
+          "Timor-Leste",
+          "Turkmenistan",
+          "Uzbekistan",
+          "Yemen",
+          "Armenia",
+          "Azerbaijan",
+          "Georgia",
+          "Cyprus"
+        ]
+      },
+      "aliases": {
+        "United Arab Emirates": [
+          "UAE"
+        ],
+        "Myanmar": [
+          "Burma"
+        ],
+        "Timor-Leste": [
+          "East Timor"
+        ],
+        "Turkey": [
+          "Türkiye"
+        ],
+        "South Korea": [
+          "Republic of Korea"
+        ]
+      }
+    },
+    {
+      "slug": "island",
+      "text": "Name an island",
+      "difficulty": 2,
+      "gem": "Surtsey",
+      "redHerrings": [
+        "Easter Island"
+      ],
+      "tiers": {
+        "plankton": [
+          "Hawaii",
+          "Greenland",
+          "Madagascar",
+          "Iceland",
+          "Jamaica"
+        ],
+        "shoal": [
+          "Cuba",
+          "Bali",
+          "Ireland",
+          "Great Britain",
+          "Puerto Rico",
+          "Sicily",
+          "Tasmania",
+          "Fiji",
+          "Japan",
+          "New Zealand"
+        ],
+        "rare_catch": [
+          "Borneo",
+          "Sumatra",
+          "Java",
+          "Sri Lanka",
+          "Crete",
+          "Cyprus",
+          "Sardinia",
+          "Corsica",
+          "Maui",
+          "Oahu",
+          "Manhattan",
+          "Long Island",
+          "Galápagos Islands",
+          "Bermuda",
+          "Malta",
+          "Taiwan",
+          "Santorini",
+          "Ibiza",
+          "Mallorca",
+          "Australia"
+        ],
+        "deep_cut": [
+          "New Guinea",
+          "Honshu",
+          "Hokkaido",
+          "Baffin Island",
+          "Newfoundland",
+          "Vancouver Island",
+          "Prince Edward Island",
+          "Martha's Vineyard",
+          "Nantucket",
+          "Alcatraz",
+          "Ellis Island",
+          "Zanzibar",
+          "Mauritius",
+          "Svalbard",
+          "Faroe Islands",
+          "Isle of Man",
+          "Isle of Skye",
+          "Tenerife",
+          "Tahiti",
+          "Bora Bora",
+          "Christmas Island",
+          "Socotra",
+          "Sakhalin",
+          "Phuket",
+          "Jeju",
+          "Capri",
+          "Mykonos"
+        ]
+      },
+      "aliases": {
+        "Great Britain": [
+          "Britain"
+        ],
+        "Galápagos Islands": [
+          "Galápagos"
+        ],
+        "Mallorca": [
+          "Majorca"
+        ],
+        "Easter Island": [
+          "Rapa Nui"
+        ],
+        "Hawaii": [
+          "Big Island"
+        ],
+        "Faroe Islands": [
+          "Faroes"
+        ],
+        "Sri Lanka": [
+          "Ceylon"
+        ],
+        "Taiwan": [
+          "Formosa"
+        ]
+      }
+    },
+    {
+      "slug": "river",
+      "text": "Name a river",
+      "difficulty": 2,
+      "gem": "Okavango",
+      "redHerrings": [
+        "Danube"
+      ],
+      "tiers": {
+        "plankton": [
+          "Nile",
+          "Amazon",
+          "Mississippi",
+          "Thames",
+          "Colorado"
+        ],
+        "shoal": [
+          "Seine",
+          "Ganges",
+          "Yangtze",
+          "Rhine",
+          "Missouri",
+          "Hudson",
+          "Rio Grande",
+          "Ohio",
+          "Volga",
+          "Mekong"
+        ],
+        "rare_catch": [
+          "Tigris",
+          "Euphrates",
+          "Jordan",
+          "Congo",
+          "Niger",
+          "Zambezi",
+          "Yellow River",
+          "Indus",
+          "Tiber",
+          "Potomac",
+          "St. Lawrence",
+          "Columbia",
+          "Delaware",
+          "Charles",
+          "Arkansas",
+          "Snake",
+          "Yukon",
+          "Mackenzie"
+        ],
+        "deep_cut": [
+          "Orinoco",
+          "Paraná",
+          "Rhône",
+          "Loire",
+          "Elbe",
+          "Oder",
+          "Vistula",
+          "Po",
+          "Arno",
+          "Douro",
+          "Tagus",
+          "Shannon",
+          "Liffey",
+          "Severn",
+          "Dnieper",
+          "Ob",
+          "Yenisei",
+          "Lena",
+          "Amur",
+          "Irrawaddy",
+          "Brahmaputra",
+          "Murray",
+          "Limpopo",
+          "Tennessee",
+          "Susquehanna",
+          "Chicago"
+        ]
+      },
+      "aliases": {
+        "Nile": [
+          "Nile River",
+          "River Nile"
+        ],
+        "Amazon": [
+          "Amazon River"
+        ],
+        "Mississippi": [
+          "Mississippi River"
+        ],
+        "Thames": [
+          "River Thames",
+          "Thames River"
+        ],
+        "Colorado": [
+          "Colorado River"
+        ],
+        "Seine": [
+          "Seine River"
+        ],
+        "Ganges": [
+          "Ganga",
+          "Ganges River"
+        ],
+        "Yangtze": [
+          "Yangtze River",
+          "Chang Jiang"
+        ],
+        "Rhine": [
+          "Rhine River"
+        ],
+        "Missouri": [
+          "Missouri River"
+        ],
+        "Hudson": [
+          "Hudson River"
+        ],
+        "Ohio": [
+          "Ohio River"
+        ],
+        "Volga": [
+          "Volga River"
+        ],
+        "Mekong": [
+          "Mekong River"
+        ],
+        "Danube": [
+          "Danube River"
+        ],
+        "Yellow River": [
+          "Huang He"
+        ],
+        "St. Lawrence": [
+          "Saint Lawrence"
+        ]
+      }
+    },
+    {
+      "slug": "mountain",
+      "text": "Name a mountain or mountain range",
+      "difficulty": 2,
+      "gem": "Mauna Kea",
+      "redHerrings": [
+        "K2"
+      ],
+      "tiers": {
+        "plankton": [
+          "Mount Everest",
+          "Mount Kilimanjaro",
+          "Rocky Mountains",
+          "Alps",
+          "Himalayas"
+        ],
+        "shoal": [
+          "Mount Fuji",
+          "Andes",
+          "Appalachian Mountains",
+          "Mount Rushmore",
+          "Matterhorn",
+          "Mount Olympus",
+          "Mont Blanc",
+          "Mount St. Helens",
+          "Mount Vesuvius",
+          "Denali"
+        ],
+        "rare_catch": [
+          "Mount Rainier",
+          "Pikes Peak",
+          "Mount Whitney",
+          "Mount Etna",
+          "Mount Sinai",
+          "Ben Nevis",
+          "Snowdon",
+          "Mount Elbrus",
+          "Aconcagua",
+          "Pyrenees",
+          "Ural Mountains",
+          "Sierra Nevada",
+          "Great Smoky Mountains",
+          "Atlas Mountains",
+          "Carpathian Mountains",
+          "Mount Kosciuszko",
+          "Mount Hood",
+          "Table Mountain",
+          "Half Dome",
+          "Annapurna"
+        ],
+        "deep_cut": [
+          "Kangchenjunga",
+          "Lhotse",
+          "Makalu",
+          "Nanga Parbat",
+          "Eiger",
+          "Dolomites",
+          "Mount Kenya",
+          "Aoraki / Mount Cook",
+          "Mount Vinson",
+          "Puncak Jaya",
+          "Mount Logan",
+          "Grand Teton",
+          "Mount Shasta",
+          "Mount Washington",
+          "Mauna Loa",
+          "Kilauea",
+          "Krakatoa",
+          "Popocatépetl",
+          "Chimborazo",
+          "Cotopaxi",
+          "Hindu Kush",
+          "Caucasus Mountains",
+          "Tian Shan",
+          "Zagros Mountains",
+          "Mount Ararat",
+          "Cascade Range",
+          "Adirondacks",
+          "Ozarks"
+        ]
+      },
+      "aliases": {
+        "Mount Everest": [
+          "Everest"
+        ],
+        "Mount Kilimanjaro": [
+          "Kilimanjaro"
+        ],
+        "Rocky Mountains": [
+          "Rockies"
+        ],
+        "Mount Fuji": [
+          "Fuji"
+        ],
+        "Appalachian Mountains": [
+          "Appalachians"
+        ],
+        "Mount Olympus": [
+          "Olympus"
+        ],
+        "Mount Vesuvius": [
+          "Vesuvius"
+        ],
+        "Denali": [
+          "Mount McKinley"
+        ],
+        "Mount Etna": [
+          "Etna"
+        ],
+        "Mount Elbrus": [
+          "Elbrus"
+        ],
+        "Great Smoky Mountains": [
+          "Smoky Mountains",
+          "Smokies"
+        ],
+        "Ural Mountains": [
+          "Urals"
+        ],
+        "Aoraki / Mount Cook": [
+          "Mount Cook",
+          "Aoraki"
+        ],
+        "Alps": [
+          "Swiss Alps"
+        ],
+        "Mount St. Helens": [
+          "Mount Saint Helens"
+        ],
+        "Snowdon": [
+          "Yr Wyddfa"
+        ]
+      }
+    },
+    {
+      "slug": "us-city",
+      "text": "Name a US city",
+      "difficulty": 1,
+      "gem": "Key West",
+      "redHerrings": [
+        "Springfield"
+      ],
+      "tiers": {
+        "plankton": [
+          "New York City",
+          "Los Angeles",
+          "Chicago",
+          "Houston",
+          "Miami"
+        ],
+        "shoal": [
+          "San Francisco",
+          "Seattle",
+          "Boston",
+          "Las Vegas",
+          "Dallas",
+          "Philadelphia",
+          "Atlanta",
+          "Denver",
+          "Austin",
+          "Phoenix",
+          "Washington, D.C."
+        ],
+        "rare_catch": [
+          "San Diego",
+          "Nashville",
+          "New Orleans",
+          "Detroit",
+          "Orlando",
+          "Portland",
+          "San Antonio",
+          "Minneapolis",
+          "Charlotte",
+          "Baltimore",
+          "Pittsburgh",
+          "St. Louis",
+          "Kansas City",
+          "Cleveland",
+          "Salt Lake City",
+          "Honolulu",
+          "Memphis",
+          "Indianapolis",
+          "Columbus",
+          "Sacramento",
+          "Tampa"
+        ],
+        "deep_cut": [
+          "Boise",
+          "Albuquerque",
+          "Tucson",
+          "El Paso",
+          "Omaha",
+          "Tulsa",
+          "Milwaukee",
+          "Cincinnati",
+          "Buffalo",
+          "Raleigh",
+          "Richmond",
+          "Savannah",
+          "Charleston",
+          "Anchorage",
+          "Fargo",
+          "Des Moines",
+          "Little Rock",
+          "Birmingham",
+          "Louisville",
+          "Spokane",
+          "Reno",
+          "Santa Fe",
+          "Burlington",
+          "Providence",
+          "Hartford",
+          "Madison",
+          "Ann Arbor",
+          "Chattanooga"
+        ]
+      },
+      "aliases": {
+        "New York City": [
+          "New York",
+          "NYC"
+        ],
+        "Los Angeles": [
+          "LA"
+        ],
+        "Washington, D.C.": [
+          "DC",
+          "Washington"
+        ],
+        "San Francisco": [
+          "SF",
+          "San Fran"
+        ],
+        "Las Vegas": [
+          "Vegas"
+        ],
+        "Philadelphia": [
+          "Philly"
+        ],
+        "St. Louis": [
+          "Saint Louis"
+        ],
+        "New Orleans": [
+          "NOLA"
+        ]
+      }
+    },
+    {
+      "slug": "europe-city",
+      "text": "Name a city in Europe",
+      "difficulty": 1,
+      "gem": "Kotor",
+      "redHerrings": [
+        "Bruges"
+      ],
+      "tiers": {
+        "plankton": [
+          "Paris",
+          "London",
+          "Rome",
+          "Barcelona",
+          "Berlin"
+        ],
+        "shoal": [
+          "Amsterdam",
+          "Madrid",
+          "Venice",
+          "Prague",
+          "Vienna",
+          "Athens",
+          "Dublin",
+          "Lisbon",
+          "Milan",
+          "Florence"
+        ],
+        "rare_catch": [
+          "Munich",
+          "Edinburgh",
+          "Brussels",
+          "Copenhagen",
+          "Stockholm",
+          "Budapest",
+          "Moscow",
+          "Istanbul",
+          "Manchester",
+          "Liverpool",
+          "Oslo",
+          "Helsinki",
+          "Warsaw",
+          "Kraków",
+          "Zurich",
+          "Geneva",
+          "Naples",
+          "Seville",
+          "Porto",
+          "Nice"
+        ],
+        "deep_cut": [
+          "Reykjavík",
+          "Tallinn",
+          "Riga",
+          "Vilnius",
+          "Ljubljana",
+          "Zagreb",
+          "Dubrovnik",
+          "Split",
+          "Belgrade",
+          "Sarajevo",
+          "Sofia",
+          "Bucharest",
+          "Bratislava",
+          "Valletta",
+          "Ghent",
+          "Antwerp",
+          "Rotterdam",
+          "Lyon",
+          "Marseille",
+          "Bordeaux",
+          "Hamburg",
+          "Cologne",
+          "Frankfurt",
+          "Salzburg",
+          "Kyiv",
+          "St. Petersburg",
+          "Granada",
+          "Valencia",
+          "Bologna",
+          "Turin"
+        ]
+      },
+      "aliases": {
+        "Kyiv": [
+          "Kiev"
+        ],
+        "St. Petersburg": [
+          "Saint Petersburg"
+        ],
+        "Cologne": [
+          "Köln"
+        ],
+        "Munich": [
+          "München"
+        ],
+        "Venice": [
+          "Venezia"
+        ],
+        "Florence": [
+          "Firenze"
+        ],
+        "Prague": [
+          "Praha"
+        ],
+        "Lisbon": [
+          "Lisboa"
+        ],
+        "Naples": [
+          "Napoli"
+        ],
+        "Turin": [
+          "Torino"
+        ]
+      }
+    },
+    {
+      "slug": "language",
+      "text": "Name a language spoken today",
+      "difficulty": 1,
+      "gem": "Basque",
+      "redHerrings": [
+        "Esperanto"
+      ],
+      "tiers": {
+        "plankton": [
+          "English",
+          "Spanish",
+          "French",
+          "Chinese",
+          "German"
+        ],
+        "shoal": [
+          "Japanese",
+          "Italian",
+          "Arabic",
+          "Portuguese",
+          "Russian",
+          "Hindi",
+          "Korean",
+          "Greek",
+          "Hebrew",
+          "Dutch"
+        ],
+        "rare_catch": [
+          "Swahili",
+          "Bengali",
+          "Urdu",
+          "Turkish",
+          "Vietnamese",
+          "Thai",
+          "Polish",
+          "Swedish",
+          "Norwegian",
+          "Danish",
+          "Finnish",
+          "Tagalog",
+          "Cantonese",
+          "Punjabi",
+          "Persian",
+          "Irish",
+          "Welsh",
+          "American Sign Language",
+          "Indonesian",
+          "Ukrainian",
+          "Czech"
+        ],
+        "deep_cut": [
+          "Yoruba",
+          "Zulu",
+          "Xhosa",
+          "Amharic",
+          "Hausa",
+          "Igbo",
+          "Tamil",
+          "Telugu",
+          "Marathi",
+          "Gujarati",
+          "Malay",
+          "Khmer",
+          "Lao",
+          "Burmese",
+          "Mongolian",
+          "Kazakh",
+          "Uzbek",
+          "Georgian",
+          "Armenian",
+          "Catalan",
+          "Icelandic",
+          "Hungarian",
+          "Romanian",
+          "Albanian",
+          "Estonian",
+          "Quechua",
+          "Navajo",
+          "Cherokee",
+          "Hawaiian",
+          "Māori",
+          "Scottish Gaelic",
+          "Latin",
+          "Sanskrit"
+        ]
+      },
+      "aliases": {
+        "Chinese": [
+          "Mandarin"
+        ],
+        "Persian": [
+          "Farsi"
+        ],
+        "Tagalog": [
+          "Filipino"
+        ],
+        "Irish": [
+          "Irish Gaelic",
+          "Gaelic"
+        ],
+        "American Sign Language": [
+          "ASL",
+          "Sign language"
+        ],
+        "Basque": [
+          "Euskara"
+        ]
+      }
+    },
+    {
+      "slug": "landmark",
+      "text": "Name a famous landmark",
+      "difficulty": 1,
+      "gem": "Lighthouse of Alexandria",
+      "redHerrings": [
+        "Petra"
+      ],
+      "tiers": {
+        "plankton": [
+          "Eiffel Tower",
+          "Statue of Liberty",
+          "Great Wall of China",
+          "Taj Mahal",
+          "Colosseum"
+        ],
+        "shoal": [
+          "Big Ben",
+          "Pyramids of Giza",
+          "Leaning Tower of Pisa",
+          "Golden Gate Bridge",
+          "Mount Rushmore",
+          "Machu Picchu",
+          "Sydney Opera House",
+          "Stonehenge",
+          "Christ the Redeemer",
+          "Grand Canyon"
+        ],
+        "rare_catch": [
+          "Empire State Building",
+          "Burj Khalifa",
+          "Chichén Itzá",
+          "Angkor Wat",
+          "Acropolis",
+          "Parthenon",
+          "Sagrada Família",
+          "Buckingham Palace",
+          "Tower of London",
+          "Tower Bridge",
+          "Arc de Triomphe",
+          "Notre-Dame",
+          "Louvre",
+          "Kremlin",
+          "Brandenburg Gate",
+          "Hollywood Sign",
+          "Space Needle",
+          "Gateway Arch",
+          "Niagara Falls",
+          "Great Sphinx",
+          "Neuschwanstein Castle"
+        ],
+        "deep_cut": [
+          "Alhambra",
+          "Hagia Sophia",
+          "Blue Mosque",
+          "Forbidden City",
+          "Terracotta Army",
+          "Moai",
+          "Borobudur",
+          "Potala Palace",
+          "Mont-Saint-Michel",
+          "Trevi Fountain",
+          "Pantheon",
+          "Palace of Versailles",
+          "Atomium",
+          "Little Mermaid",
+          "Manneken Pis",
+          "Cliffs of Moher",
+          "Giant's Causeway",
+          "Uluru",
+          "Golden Pavilion",
+          "Fushimi Inari",
+          "Petronas Towers",
+          "CN Tower",
+          "Washington Monument",
+          "Lincoln Memorial",
+          "Alcatraz",
+          "Château Frontenac"
+        ]
+      },
+      "aliases": {
+        "Great Wall of China": [
+          "Great Wall"
+        ],
+        "Pyramids of Giza": [
+          "Pyramids",
+          "Great Pyramid",
+          "Great Pyramid of Giza"
+        ],
+        "Leaning Tower of Pisa": [
+          "Leaning Tower",
+          "Tower of Pisa"
+        ],
+        "Christ the Redeemer": [
+          "Cristo Redentor"
+        ],
+        "Notre-Dame": [
+          "Notre-Dame Cathedral",
+          "Notre-Dame de Paris"
+        ],
+        "Louvre": [
+          "Louvre Museum"
+        ],
+        "Moai": [
+          "Easter Island statues"
+        ],
+        "Palace of Versailles": [
+          "Versailles"
+        ],
+        "Neuschwanstein Castle": [
+          "Neuschwanstein"
+        ],
+        "Golden Pavilion": [
+          "Kinkaku-ji"
+        ],
+        "Great Sphinx": [
+          "Sphinx",
+          "Sphinx of Giza"
+        ],
+        "Lighthouse of Alexandria": [
+          "Pharos of Alexandria"
+        ]
+      }
+    },
+    {
+      "slug": "us-national-park",
+      "text": "Name a US national park",
+      "difficulty": 2,
+      "gem": "Dry Tortugas",
+      "redHerrings": [
+        "Acadia"
+      ],
+      "tiers": {
+        "plankton": [
+          "Yellowstone",
+          "Yosemite",
+          "Grand Canyon",
+          "Zion",
+          "Glacier"
+        ],
+        "shoal": [
+          "Everglades",
+          "Great Smoky Mountains",
+          "Arches",
+          "Bryce Canyon",
+          "Joshua Tree",
+          "Rocky Mountain",
+          "Grand Teton",
+          "Death Valley",
+          "Sequoia",
+          "Denali"
+        ],
+        "rare_catch": [
+          "Mount Rainier",
+          "Olympic",
+          "Redwood",
+          "Shenandoah",
+          "Badlands",
+          "Canyonlands",
+          "Mesa Verde",
+          "Crater Lake",
+          "Big Bend",
+          "Carlsbad Caverns",
+          "Mammoth Cave",
+          "Hawaiʻi Volcanoes",
+          "Haleakalā",
+          "Kings Canyon",
+          "Capitol Reef",
+          "White Sands",
+          "Glacier Bay",
+          "Petrified Forest"
+        ],
+        "deep_cut": [
+          "American Samoa",
+          "Biscayne",
+          "Black Canyon of the Gunnison",
+          "Channel Islands",
+          "Congaree",
+          "Cuyahoga Valley",
+          "Gates of the Arctic",
+          "Gateway Arch",
+          "Great Basin",
+          "Great Sand Dunes",
+          "Guadalupe Mountains",
+          "Hot Springs",
+          "Indiana Dunes",
+          "Isle Royale",
+          "Katmai",
+          "Kenai Fjords",
+          "Kobuk Valley",
+          "Lake Clark",
+          "Lassen Volcanic",
+          "New River Gorge",
+          "North Cascades",
+          "Pinnacles",
+          "Saguaro",
+          "Theodore Roosevelt",
+          "Virgin Islands",
+          "Voyageurs",
+          "Wind Cave",
+          "Wrangell–St. Elias"
+        ]
+      },
+      "aliases": {
+        "Yellowstone": [
+          "Yellowstone National Park"
+        ],
+        "Yosemite": [
+          "Yosemite National Park"
+        ],
+        "Grand Canyon": [
+          "Grand Canyon National Park"
+        ],
+        "Zion": [
+          "Zion National Park"
+        ],
+        "Glacier": [
+          "Glacier National Park"
+        ],
+        "Great Smoky Mountains": [
+          "Smoky Mountains",
+          "Smokies"
+        ],
+        "Rocky Mountain": [
+          "Rocky Mountain National Park"
+        ],
+        "Theodore Roosevelt": [
+          "Teddy Roosevelt"
+        ],
+        "Wrangell–St. Elias": [
+          "Wrangell-Saint Elias"
+        ],
+        "Hawaiʻi Volcanoes": [
+          "Hawaii Volcanoes"
+        ]
+      }
+    }
+  ]
+}

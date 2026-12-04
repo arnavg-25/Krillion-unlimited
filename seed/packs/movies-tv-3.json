@@ -1,0 +1,59 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "christmas-movie",
+      "text": "Name a Christmas movie",
+      "difficulty": 1,
+      "gem": "Klaus",
+      "redHerrings": ["Die Hard", "Gremlins"],
+      "tiers": {
+        "plankton": ["Home Alone", "Elf", "The Grinch", "A Christmas Story", "The Polar Express"],
+        "shoal": ["It's a Wonderful Life", "Miracle on 34th Street", "Love Actually", "The Santa Clause", "A Christmas Carol", "The Holiday", "National Lampoon's Christmas Vacation", "The Nightmare Before Christmas", "Jingle All the Way", "Four Christmases"],
+        "rare_catch": ["Home Alone 2", "White Christmas", "The Muppet Christmas Carol", "Scrooged", "Arthur Christmas", "Fred Claus", "Bad Santa", "Last Christmas", "Office Christmas Party", "The Christmas Chronicles", "Noelle", "Deck the Halls", "Christmas with the Kranks", "Krampus", "Holiday Inn", "Rudolph the Red-Nosed Reindeer", "Frosty the Snowman", "A Charlie Brown Christmas", "The Family Stone", "Red One"],
+        "deep_cut": ["Scrooge", "Black Christmas", "Silent Night, Deadly Night", "Tokyo Godfathers", "Joyeux Noël", "The Bishop's Wife", "Christmas in Connecticut", "The Shop Around the Corner", "Meet Me in St. Louis", "Babes in Toyland", "Ernest Saves Christmas", "Prancer", "Mickey's Christmas Carol", "Jack Frost", "Surviving Christmas", "The Night Before", "Carol", "Spirited", "The Holdovers", "Violent Night", "Anna and the Apocalypse", "Better Watch Out", "Rare Exports", "The Man Who Invented Christmas", "A Boy Called Christmas"]
+      },
+      "aliases": {
+        "The Grinch": ["How the Grinch Stole Christmas"],
+        "Home Alone 2": ["Home Alone 2: Lost in New York"],
+        "National Lampoon's Christmas Vacation": ["Christmas Vacation"],
+        "Miracle on 34th Street": ["Miracle on Thirty-Fourth Street"]
+      }
+    },
+    {
+      "slug": "fictional-detective",
+      "text": "Name a fictional detective",
+      "difficulty": 2,
+      "gem": "Columbo",
+      "redHerrings": ["Inspector Gadget", "Scooby-Doo"],
+      "tiers": {
+        "plankton": ["Sherlock Holmes", "Hercule Poirot", "Miss Marple", "Nancy Drew", "The Hardy Boys"],
+        "shoal": ["Inspector Clouseau", "Dick Tracy", "Philip Marlowe", "Sam Spade", "Jessica Fletcher", "Benoit Blanc", "Inspector Morse", "Detective Pikachu", "Ace Ventura", "Encyclopedia Brown"],
+        "rare_catch": ["Adrian Monk", "Shawn Spencer", "Veronica Mars", "Jake Peralta", "Rust Cohle", "Luther", "Lord Peter Wimsey", "Father Brown", "Kojak", "Magnum", "Jim Rockford", "Mike Hammer", "Kinsey Millhone", "Lisbeth Salander", "Harry Bosch", "Alex Cross", "Jack Reacher", "Batman", "Ellery Queen", "Cormoran Strike", "Precious Ramotswe"],
+        "deep_cut": ["Auguste Dupin", "Nero Wolfe", "Philo Vance", "Charlie Chan", "Kurt Wallander", "Jules Maigret", "Inspector Rebus", "Adam Dalgliesh", "Jane Tennison", "Jimmy McNulty", "Lennie Briscoe", "Cadfael", "Judge Dee", "Easy Rawlins", "Dirk Gently", "Tommy and Tuppence", "Inspector Lestrade", "Conan Edogawa", "L", "Phoenix Wright", "Vera Stanhope", "Cordelia Gray", "Albert Campion", "Roderick Alleyn", "Hamish Macbeth"]
+      },
+      "aliases": {
+        "Sherlock Holmes": ["Sherlock"],
+        "Hercule Poirot": ["Poirot"],
+        "Miss Marple": ["Jane Marple", "Marple"],
+        "Inspector Clouseau": ["Clouseau"],
+        "Jessica Fletcher": ["Murder, She Wrote"],
+        "Inspector Morse": ["Morse"],
+        "Adrian Monk": ["Monk"],
+        "Shawn Spencer": ["Psych"],
+        "Jake Peralta": ["Peralta"],
+        "Luther": ["John Luther"],
+        "Magnum": ["Thomas Magnum", "Magnum P.I."],
+        "Jim Rockford": ["Rockford"],
+        "Jules Maigret": ["Maigret"],
+        "Kurt Wallander": ["Wallander"],
+        "Inspector Rebus": ["John Rebus"],
+        "Conan Edogawa": ["Detective Conan", "Case Closed"],
+        "Columbo": ["Lieutenant Columbo"],
+        "Precious Ramotswe": ["Mma Ramotswe"],
+        "Auguste Dupin": ["C. Auguste Dupin", "Dupin"]
+      }
+    }
+  ]
+}

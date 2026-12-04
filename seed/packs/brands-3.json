@@ -1,0 +1,226 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "streaming-or-channel",
+      "text": "Name a streaming service or TV channel",
+      "difficulty": 1,
+      "gem": "Kanopy",
+      "redHerrings": [
+        "Quibi"
+      ],
+      "tiers": {
+        "plankton": [
+          "Netflix",
+          "Hulu",
+          "Disney+",
+          "HBO",
+          "YouTube"
+        ],
+        "shoal": [
+          "Amazon Prime Video",
+          "Peacock",
+          "Paramount+",
+          "Apple TV+",
+          "ESPN",
+          "CNN",
+          "Fox News",
+          "MTV",
+          "Nickelodeon",
+          "Cartoon Network"
+        ],
+        "rare_catch": [
+          "Disney Channel",
+          "Crunchyroll",
+          "Tubi",
+          "Pluto TV",
+          "Twitch",
+          "Showtime",
+          "Starz",
+          "AMC",
+          "FX",
+          "Comedy Central",
+          "Bravo",
+          "HGTV",
+          "Food Network",
+          "Discovery Channel",
+          "History Channel",
+          "National Geographic",
+          "TLC",
+          "PBS",
+          "BBC",
+          "NBC",
+          "CBS",
+          "ABC",
+          "Fox",
+          "CNBC",
+          "MSNBC"
+        ],
+        "deep_cut": [
+          "Mubi",
+          "Criterion Channel",
+          "Shudder",
+          "BritBox",
+          "Acorn TV",
+          "Hallmark Channel",
+          "Lifetime",
+          "Syfy",
+          "TNT",
+          "TBS",
+          "USA Network",
+          "A&E",
+          "E!",
+          "BET",
+          "VH1",
+          "CMT",
+          "Adult Swim",
+          "Boomerang",
+          "Disney XD",
+          "Freeform",
+          "C-SPAN",
+          "Weather Channel",
+          "Animal Planet",
+          "Travel Channel",
+          "Fubo",
+          "Sling TV",
+          "Philo"
+        ]
+      },
+      "aliases": {
+        "Disney+": [
+          "Disney Plus"
+        ],
+        "HBO": [
+          "Max",
+          "HBO Max"
+        ],
+        "Amazon Prime Video": [
+          "Prime Video",
+          "Amazon Prime",
+          "Prime"
+        ],
+        "Paramount+": [
+          "Paramount Plus"
+        ],
+        "Apple TV+": [
+          "Apple TV Plus"
+        ],
+        "National Geographic": [
+          "Nat Geo"
+        ],
+        "Discovery Channel": [
+          "Discovery"
+        ],
+        "History Channel": [
+          "History"
+        ]
+      }
+    },
+    {
+      "slug": "retail-store",
+      "text": "Name a retail store chain",
+      "difficulty": 1,
+      "gem": "West Marine",
+      "redHerrings": [
+        "Toys \"R\" Us"
+      ],
+      "tiers": {
+        "plankton": [
+          "Walmart",
+          "Target",
+          "Costco",
+          "Best Buy",
+          "Home Depot"
+        ],
+        "shoal": [
+          "Macy's",
+          "Kohl's",
+          "TJ Maxx",
+          "Lowe's",
+          "CVS",
+          "Walgreens",
+          "IKEA",
+          "Nordstrom",
+          "Dollar Tree",
+          "Marshalls"
+        ],
+        "rare_catch": [
+          "JCPenney",
+          "Sears",
+          "Kmart",
+          "Ross",
+          "Bed Bath & Beyond",
+          "Barnes & Noble",
+          "GameStop",
+          "Dick's Sporting Goods",
+          "Bath & Body Works",
+          "Sephora",
+          "Ulta",
+          "Burlington",
+          "Big Lots",
+          "Dollar General",
+          "Family Dollar",
+          "Five Below",
+          "HomeGoods",
+          "Michaels",
+          "Hobby Lobby",
+          "Petco",
+          "PetSmart",
+          "Staples",
+          "Office Depot",
+          "Saks Fifth Avenue",
+          "Bloomingdale's",
+          "Neiman Marcus"
+        ],
+        "deep_cut": [
+          "RadioShack",
+          "Circuit City",
+          "Blockbuster",
+          "Borders",
+          "Montgomery Ward",
+          "Woolworth's",
+          "Mervyn's",
+          "Linens 'n Things",
+          "Pier 1",
+          "Tuesday Morning",
+          "Container Store",
+          "Crate & Barrel",
+          "Williams-Sonoma",
+          "Pottery Barn",
+          "Spencer's",
+          "Hot Topic",
+          "Claire's",
+          "Build-A-Bear Workshop",
+          "REI",
+          "Bass Pro Shops",
+          "Cabela's",
+          "Tractor Supply",
+          "Harbor Freight",
+          "Ace Hardware",
+          "Menards",
+          "Dillard's",
+          "Belk",
+          "Argos",
+          "John Lewis",
+          "Harrods",
+          "Selfridges"
+        ]
+      },
+      "aliases": {
+        "JCPenney": [
+          "Penney's"
+        ],
+        "Dick's Sporting Goods": [
+          "Dick's"
+        ],
+        "Build-A-Bear Workshop": [
+          "Build-A-Bear"
+        ],
+        "Saks Fifth Avenue": [
+          "Saks"
+        ]
+      }
+    }
+  ]
+}

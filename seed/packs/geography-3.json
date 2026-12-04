@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "asia-city",
+      "text": "Name a city in Asia",
+      "difficulty": 2,
+      "gem": "Vladivostok",
+      "redHerrings": ["Kathmandu"],
+      "tiers": {
+        "plankton": ["Tokyo", "Beijing", "Shanghai", "Seoul", "Hong Kong"],
+        "shoal": ["Bangkok", "Singapore", "Dubai", "Mumbai", "Delhi", "Kyoto", "Osaka", "Manila", "Taipei", "Jakarta"],
+        "rare_catch": ["Ho Chi Minh City", "Hanoi", "Kuala Lumpur", "Karachi", "Istanbul", "Jerusalem", "Tel Aviv", "Bangalore", "Kolkata", "Chennai", "Dhaka", "Shenzhen", "Guangzhou", "Macau", "Busan", "Doha", "Abu Dhabi", "Riyadh", "Mecca", "Tehran"],
+        "deep_cut": ["Hyderabad", "Lahore", "Islamabad", "Colombo", "Phnom Penh", "Siem Reap", "Vientiane", "Yangon", "Ulaanbaatar", "Almaty", "Tashkent", "Samarkand", "Baghdad", "Damascus", "Beirut", "Amman", "Muscat", "Kabul", "Chengdu", "Xi'an", "Chongqing", "Wuhan", "Hiroshima", "Nagasaki", "Sapporo", "Chiang Mai", "Cebu", "Thimphu"]
+      },
+      "aliases": {
+        "Delhi": ["New Delhi"],
+        "Ho Chi Minh City": ["Saigon"],
+        "Mumbai": ["Bombay"],
+        "Bangalore": ["Bengaluru"],
+        "Kolkata": ["Calcutta"],
+        "Chennai": ["Madras"],
+        "Yangon": ["Rangoon"],
+        "Kuala Lumpur": ["KL"],
+        "Beijing": ["Peking"]
+      }
+    },
+    {
+      "slug": "sea-or-ocean",
+      "text": "Name a sea or ocean",
+      "difficulty": 2,
+      "gem": "Sargasso Sea",
+      "redHerrings": ["Dead Sea"],
+      "tiers": {
+        "plankton": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Mediterranean Sea"],
+        "shoal": ["Southern Ocean", "Caribbean Sea", "Red Sea", "Black Sea", "Caspian Sea", "Gulf of Mexico", "North Sea", "Baltic Sea", "South China Sea", "Arabian Sea"],
+        "rare_catch": ["Bering Sea", "Sea of Japan", "Adriatic Sea", "Aegean Sea", "Irish Sea", "Coral Sea", "Tasman Sea", "Yellow Sea", "East China Sea", "Philippine Sea", "Sea of Galilee", "Persian Gulf", "Gulf of Alaska", "Hudson Bay", "Bay of Bengal", "Norwegian Sea", "Labrador Sea"],
+        "deep_cut": ["Weddell Sea", "Ross Sea", "Barents Sea", "Kara Sea", "Laptev Sea", "Beaufort Sea", "Chukchi Sea", "Sea of Okhotsk", "Sea of Azov", "Sea of Marmara", "Ionian Sea", "Tyrrhenian Sea", "Ligurian Sea", "Alboran Sea", "Celtic Sea", "Andaman Sea", "Java Sea", "Banda Sea", "Timor Sea", "Arafura Sea", "Salish Sea", "Sulu Sea", "Celebes Sea", "Aral Sea", "Salton Sea", "Wadden Sea"]
+      },
+      "aliases": {
+        "Pacific Ocean": ["Pacific"],
+        "Atlantic Ocean": ["Atlantic"],
+        "Arctic Ocean": ["Arctic"],
+        "Mediterranean Sea": ["Mediterranean", "Med"],
+        "Southern Ocean": ["Antarctic Ocean"],
+        "Caribbean Sea": ["Caribbean"],
+        "Gulf of Mexico": ["Gulf of America"],
+        "Sea of Japan": ["East Sea"],
+        "Persian Gulf": ["Arabian Gulf"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema.json",
+  "pack": "sports",
+  "prompts": [
+    {
+      "slug": "ice-snow-sport",
+      "text": "Name a sport played on ice or snow",
+      "difficulty": 2,
+      "gem": "Skeleton",
+      "redHerrings": ["Curling"],
+      "tiers": {
+        "plankton": ["Skiing", "Ice hockey", "Snowboarding", "Figure skating", "Ice skating"],
+        "shoal": ["Sledding", "Bobsled", "Speed skating", "Cross-country skiing", "Ski jumping", "Luge", "Biathlon", "Snowmobiling", "Alpine skiing", "Freestyle skiing"],
+        "rare_catch": ["Moguls", "Halfpipe", "Slalom", "Downhill", "Snowshoeing", "Ice fishing", "Short track", "Nordic combined", "Ice climbing", "Dog sledding", "Ski cross", "Snowboard cross", "Big air", "Slopestyle", "Aerials", "Ice dancing", "Pond hockey"],
+        "deep_cut": ["Bandy", "Broomball", "Ringette", "Ice stock sport", "Telemark skiing", "Ski mountaineering", "Backcountry skiing", "Ice speedway", "Snow volleyball", "Ice racing", "Snow polo", "Snowkiting", "Skijoring", "Super-G", "Giant slalom", "Ice canoeing", "Kicksledding", "Snow rugby"]
+      },
+      "aliases": {
+        "Ice hockey": ["Hockey"],
+        "Bobsled": ["Bobsleigh"],
+        "Sledding": ["Tobogganing", "Sledging"],
+        "Short track": ["Short track speed skating"],
+        "Ski mountaineering": ["Skimo"],
+        "Dog sledding": ["Mushing"],
+        "Snowmobiling": ["Snowmobile"]
+      }
+    },
+    {
+      "slug": "pro-wrestler",
+      "text": "Name a WWE wrestler",
+      "difficulty": 2,
+      "gem": "Bruno Sammartino",
+      "redHerrings": ["André the Giant"],
+      "tiers": {
+        "plankton": ["John Cena", "The Rock", "Hulk Hogan", "Stone Cold Steve Austin", "The Undertaker"],
+        "shoal": ["Roman Reigns", "Randy Orton", "Triple H", "Rey Mysterio", "Ric Flair", "Macho Man Randy Savage", "Shawn Michaels", "Batista", "CM Punk", "Brock Lesnar", "Seth Rollins"],
+        "rare_catch": ["Bret Hart", "Kane", "Edge", "Chris Jericho", "Big Show", "Mick Foley", "The Ultimate Warrior", "Jake the Snake Roberts", "Kurt Angle", "Goldberg", "Sting", "Becky Lynch", "Charlotte Flair", "Rhea Ripley", "Cody Rhodes", "Bianca Belair", "Trish Stratus", "Lita", "Ronda Rousey", "The Miz", "Kofi Kingston", "Daniel Bryan", "AJ Styles", "Logan Paul"],
+        "deep_cut": ["Dusty Rhodes", "Rowdy Roddy Piper", "Jimmy Snuka", "Ricky Steamboat", "Mr. Perfect", "The British Bulldog", "Yokozuna", "Razor Ramon", "Diesel", "X-Pac", "Eddie Guerrero", "Rob Van Dam", "The Hardy Boyz", "The Dudley Boyz", "Bray Wyatt", "Sami Zayn", "Kevin Owens", "Asuka", "Bayley", "Sasha Banks", "Gunther", "Jey Uso", "Damian Priest", "LA Knight"]
+      },
+      "aliases": {
+        "Stone Cold Steve Austin": ["Stone Cold", "Steve Austin"],
+        "The Rock": ["Dwayne Johnson"],
+        "Macho Man Randy Savage": ["Macho Man", "Randy Savage"],
+        "Triple H": ["HHH"],
+        "Daniel Bryan": ["Bryan Danielson"],
+        "Batista": ["Dave Bautista"],
+        "Sasha Banks": ["Mercedes Moné"],
+        "Diesel": ["Kevin Nash"],
+        "Razor Ramon": ["Scott Hall"],
+        "Rob Van Dam": ["RVD"]
+      }
+    }
+  ]
+}

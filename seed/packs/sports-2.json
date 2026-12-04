@@ -1,0 +1,224 @@
+{
+  "$schema": "../schema.json",
+  "pack": "sports",
+  "prompts": [
+    {
+      "slug": "premier-league-club",
+      "text": "Name a Premier League club, past or present",
+      "difficulty": 2,
+      "gem": "Swindon Town",
+      "redHerrings": ["Leicester City"],
+      "tiers": {
+        "plankton": ["Manchester United", "Liverpool", "Arsenal", "Chelsea", "Manchester City"],
+        "shoal": ["Tottenham Hotspur", "Newcastle United", "West Ham United", "Everton", "Aston Villa", "Leeds United", "Brighton & Hove Albion", "Crystal Palace", "Wolverhampton Wanderers", "Fulham"],
+        "rare_catch": ["Southampton", "Nottingham Forest", "Brentford", "AFC Bournemouth", "Burnley", "Sunderland", "Watford", "Norwich City", "West Bromwich Albion", "Stoke City", "Sheffield United", "Ipswich Town", "Luton Town", "Middlesbrough", "Blackburn Rovers", "Bolton Wanderers", "Swansea City"],
+        "deep_cut": ["Barnsley", "Birmingham City", "Blackpool", "Bradford City", "Cardiff City", "Charlton Athletic", "Coventry City", "Derby County", "Huddersfield Town", "Hull City", "Oldham Athletic", "Portsmouth", "Queens Park Rangers", "Reading", "Sheffield Wednesday", "Wigan Athletic", "Wimbledon"]
+      },
+      "aliases": {
+        "Manchester United": ["Man United", "Man Utd"],
+        "Manchester City": ["Man City"],
+        "Tottenham Hotspur": ["Tottenham", "Spurs"],
+        "Newcastle United": ["Newcastle"],
+        "West Ham United": ["West Ham"],
+        "Wolverhampton Wanderers": ["Wolves"],
+        "Brighton & Hove Albion": ["Brighton"],
+        "AFC Bournemouth": ["Bournemouth"],
+        "Queens Park Rangers": ["QPR"],
+        "West Bromwich Albion": ["West Brom"],
+        "Leeds United": ["Leeds"],
+        "Leicester City": ["Leicester"]
+      }
+    },
+    {
+      "slug": "basketball-player",
+      "text": "Name a basketball player",
+      "difficulty": 1,
+      "gem": "Manute Bol",
+      "redHerrings": ["Dennis Rodman"],
+      "tiers": {
+        "plankton": ["LeBron James", "Michael Jordan", "Kobe Bryant", "Stephen Curry", "Shaquille O'Neal"],
+        "shoal": ["Kevin Durant", "Magic Johnson", "Larry Bird", "Kareem Abdul-Jabbar", "Giannis Antetokounmpo", "Luka Dončić", "Wilt Chamberlain", "Tim Duncan", "Victor Wembanyama", "Allen Iverson"],
+        "rare_catch": ["Dwyane Wade", "Kevin Garnett", "Dirk Nowitzki", "Hakeem Olajuwon", "Bill Russell", "Charles Barkley", "Scottie Pippen", "James Harden", "Russell Westbrook", "Kawhi Leonard", "Nikola Jokić", "Jayson Tatum", "Ja Morant", "Anthony Edwards", "Caitlin Clark", "Yao Ming", "Vince Carter", "Steve Nash", "Chris Paul", "Klay Thompson", "Draymond Green"],
+        "deep_cut": ["Jerry West", "Oscar Robertson", "Elgin Baylor", "Pete Maravich", "Julius Erving", "Moses Malone", "Isiah Thomas", "Patrick Ewing", "David Robinson", "Karl Malone", "John Stockton", "Reggie Miller", "Dikembe Mutombo", "Tracy McGrady", "Shai Gilgeous-Alexander", "Jalen Brunson", "A'ja Wilson", "Diana Taurasi", "Sue Bird", "Lisa Leslie", "Sheryl Swoopes", "Bob Cousy", "George Mikan"]
+      },
+      "aliases": {
+        "LeBron James": ["LeBron"],
+        "Michael Jordan": ["MJ"],
+        "Kobe Bryant": ["Kobe"],
+        "Stephen Curry": ["Steph Curry"],
+        "Shaquille O'Neal": ["Shaq"],
+        "Giannis Antetokounmpo": ["Giannis"],
+        "Victor Wembanyama": ["Wemby"],
+        "Julius Erving": ["Dr. J"],
+        "Shai Gilgeous-Alexander": ["SGA"]
+      }
+    },
+    {
+      "slug": "soccer-player",
+      "text": "Name a soccer player",
+      "difficulty": 1,
+      "gem": "Garrincha",
+      "redHerrings": ["Zlatan Ibrahimović"],
+      "tiers": {
+        "plankton": ["Lionel Messi", "Cristiano Ronaldo", "Pelé", "Neymar", "Kylian Mbappé"],
+        "shoal": ["Diego Maradona", "David Beckham", "Zinedine Zidane", "Erling Haaland", "Ronaldinho", "Mohamed Salah", "Wayne Rooney", "Thierry Henry", "Johan Cruyff", "Ronaldo Nazário", "Lamine Yamal"],
+        "rare_catch": ["Kaká", "Andrés Iniesta", "Xavi", "Luka Modrić", "Kevin De Bruyne", "Harry Kane", "Robert Lewandowski", "Karim Benzema", "Sergio Ramos", "Paolo Maldini", "Franz Beckenbauer", "Gianluigi Buffon", "Steven Gerrard", "Frank Lampard", "Didier Drogba", "Megan Rapinoe", "Alex Morgan", "Mia Hamm", "Jude Bellingham", "Vinícius Júnior", "Luis Suárez"],
+        "deep_cut": ["Eusébio", "Alfredo Di Stéfano", "Ferenc Puskás", "Lev Yashin", "George Best", "Bobby Charlton", "Gerd Müller", "Marco van Basten", "Ruud Gullit", "Roberto Baggio", "Michel Platini", "Lothar Matthäus", "Andrea Pirlo", "Francesco Totti", "Dennis Bergkamp", "Rivaldo", "Romário", "Marta", "Abby Wambach", "Sam Kerr", "Alexia Putellas", "Aitana Bonmatí", "Landon Donovan", "Clint Dempsey", "Christian Pulisic"]
+      },
+      "aliases": {
+        "Lionel Messi": ["Messi"],
+        "Cristiano Ronaldo": ["CR7"],
+        "Kylian Mbappé": ["Mbappé"],
+        "Ronaldo Nazário": ["R9"],
+        "Zlatan Ibrahimović": ["Zlatan"],
+        "Vinícius Júnior": ["Vini Jr"],
+        "Mohamed Salah": ["Mo Salah"]
+      }
+    },
+    {
+      "slug": "olympic-sport",
+      "text": "Name an Olympic sport",
+      "difficulty": 1,
+      "gem": "Modern pentathlon",
+      "redHerrings": ["Curling"],
+      "tiers": {
+        "plankton": ["Swimming", "Gymnastics", "Track and field", "Basketball", "Soccer"],
+        "shoal": ["Diving", "Volleyball", "Tennis", "Boxing", "Wrestling", "Figure skating", "Ice hockey", "Skiing", "Cycling", "Fencing"],
+        "rare_catch": ["Archery", "Rowing", "Sailing", "Canoeing", "Judo", "Taekwondo", "Weightlifting", "Water polo", "Equestrian", "Table tennis", "Badminton", "Golf", "Rugby sevens", "Handball", "Field hockey", "Triathlon", "Snowboarding", "Skateboarding", "Surfing", "Speed skating", "Bobsleigh", "Beach volleyball"],
+        "deep_cut": ["Shooting", "Artistic swimming", "Trampoline", "Sport climbing", "Breaking", "BMX", "Mountain biking", "Biathlon", "Luge", "Skeleton", "Ski jumping", "Nordic combined", "Short track speed skating", "Rhythmic gymnastics", "Marathon swimming", "Karate", "Softball", "Baseball", "Lacrosse", "Cricket", "Flag football", "Squash", "Freestyle skiing"]
+      },
+      "aliases": {
+        "Track and field": ["Athletics"],
+        "Soccer": ["Football"],
+        "Artistic swimming": ["Synchronized swimming"],
+        "Breaking": ["Breakdancing"],
+        "Bobsleigh": ["Bobsled"],
+        "Table tennis": ["Ping pong"],
+        "Equestrian": ["Horse riding", "Dressage", "Show jumping"],
+        "Rugby sevens": ["Rugby"],
+        "Sport climbing": ["Rock climbing", "Climbing"]
+      }
+    },
+    {
+      "slug": "boxer",
+      "text": "Name a boxer",
+      "difficulty": 2,
+      "gem": "Jack Johnson",
+      "redHerrings": ["Jake Paul"],
+      "tiers": {
+        "plankton": ["Muhammad Ali", "Mike Tyson", "Floyd Mayweather", "Manny Pacquiao", "George Foreman"],
+        "shoal": ["Sugar Ray Leonard", "Joe Frazier", "Evander Holyfield", "Tyson Fury", "Canelo Álvarez", "Rocky Marciano", "Oscar De La Hoya", "Anthony Joshua", "Lennox Lewis", "Sugar Ray Robinson"],
+        "rare_catch": ["Joe Louis", "Jack Dempsey", "Larry Holmes", "Roberto Durán", "Thomas Hearns", "Marvin Hagler", "Julio César Chávez", "Bernard Hopkins", "Wladimir Klitschko", "Vitali Klitschko", "Deontay Wilder", "Oleksandr Usyk", "Terence Crawford", "Gervonta Davis", "Naoya Inoue", "Claressa Shields", "Laila Ali", "Ryan Garcia", "Prince Naseem Hamed"],
+        "deep_cut": ["Jake LaMotta", "Henry Armstrong", "Willie Pep", "Archie Moore", "Sonny Liston", "Floyd Patterson", "Ken Norton", "Gene Tunney", "James J. Braddock", "Max Schmeling", "Joe Calzaghe", "Ricky Hatton", "Roy Jones Jr.", "Pernell Whitaker", "Félix Trinidad", "Vasyl Lomachenko", "Katie Taylor", "Amanda Serrano", "Chris Eubank", "Nigel Benn", "Riddick Bowe", "Buster Douglas", "Shannon Briggs"]
+      },
+      "aliases": {
+        "Muhammad Ali": ["Ali", "Cassius Clay"],
+        "Mike Tyson": ["Iron Mike"],
+        "Floyd Mayweather": ["Mayweather"],
+        "Canelo Álvarez": ["Canelo"],
+        "Prince Naseem Hamed": ["Naseem Hamed"]
+      }
+    },
+    {
+      "slug": "f1-driver",
+      "text": "Name a Formula 1 driver",
+      "difficulty": 2,
+      "gem": "Jim Clark",
+      "redHerrings": ["Daniel Ricciardo"],
+      "tiers": {
+        "plankton": ["Lewis Hamilton", "Michael Schumacher", "Max Verstappen", "Ayrton Senna", "Fernando Alonso"],
+        "shoal": ["Charles Leclerc", "Lando Norris", "Sebastian Vettel", "Kimi Räikkönen", "Alain Prost", "Niki Lauda", "Carlos Sainz", "George Russell", "Oscar Piastri", "Sergio Pérez"],
+        "rare_catch": ["Jenson Button", "Nico Rosberg", "Mika Häkkinen", "Nigel Mansell", "Damon Hill", "Jackie Stewart", "Valtteri Bottas", "Lance Stroll", "Pierre Gasly", "Esteban Ocon", "Yuki Tsunoda", "Kevin Magnussen", "Nico Hülkenberg", "Mark Webber", "Felipe Massa", "Rubens Barrichello", "Kimi Antonelli", "Juan Manuel Fangio"],
+        "deep_cut": ["Stirling Moss", "Graham Hill", "Jochen Rindt", "Emerson Fittipaldi", "Nelson Piquet", "James Hunt", "Gilles Villeneuve", "Jacques Villeneuve", "Jack Brabham", "Alberto Ascari", "Mario Andretti", "Keke Rosberg", "Juan Pablo Montoya", "David Coulthard", "Romain Grosjean", "Alex Albon", "Oliver Bearman", "Gabriel Bortoleto", "Isack Hadjar", "Liam Lawson", "Franco Colapinto", "Jules Bianchi", "Jarno Trulli", "Ralf Schumacher", "Mick Schumacher"]
+      },
+      "aliases": {
+        "Lewis Hamilton": ["Hamilton"],
+        "Max Verstappen": ["Verstappen"],
+        "Ayrton Senna": ["Senna"],
+        "Fernando Alonso": ["Alonso"],
+        "Sergio Pérez": ["Checo Pérez", "Checo"],
+        "Kimi Antonelli": ["Andrea Kimi Antonelli"]
+      }
+    },
+    {
+      "slug": "golfer",
+      "text": "Name a golfer",
+      "difficulty": 2,
+      "gem": "Bobby Jones",
+      "redHerrings": ["John Daly"],
+      "tiers": {
+        "plankton": ["Tiger Woods", "Jack Nicklaus", "Arnold Palmer", "Rory McIlroy", "Phil Mickelson"],
+        "shoal": ["Scottie Scheffler", "Jordan Spieth", "Gary Player", "Bryson DeChambeau", "Brooks Koepka", "Dustin Johnson", "Seve Ballesteros", "Ernie Els", "Jon Rahm", "Bubba Watson"],
+        "rare_catch": ["Ben Hogan", "Sam Snead", "Tom Watson", "Greg Norman", "Nick Faldo", "Vijay Singh", "Sergio García", "Justin Thomas", "Collin Morikawa", "Xander Schauffele", "Rickie Fowler", "Lee Trevino", "Fred Couples", "Annika Sörenstam", "Nelly Korda", "Lydia Ko", "Payne Stewart"],
+        "deep_cut": ["Byron Nelson", "Walter Hagen", "Gene Sarazen", "Harry Vardon", "Old Tom Morris", "Babe Didrikson Zaharias", "Nancy Lopez", "Karrie Webb", "Lorena Ochoa", "Inbee Park", "Se Ri Pak", "Michelle Wie", "Pádraig Harrington", "Colin Montgomerie", "Luke Donald", "Justin Rose", "Adam Scott", "Hideki Matsuyama", "Tommy Fleetwood", "Ludvig Åberg", "Shane Lowry", "Jim Furyk", "Davis Love III", "Chi Chi Rodríguez"]
+      },
+      "aliases": {
+        "Tiger Woods": ["Tiger"],
+        "Seve Ballesteros": ["Seve"],
+        "Rory McIlroy": ["McIlroy"]
+      }
+    },
+    {
+      "slug": "baseball-player",
+      "text": "Name a baseball player",
+      "difficulty": 2,
+      "gem": "Satchel Paige",
+      "redHerrings": ["Pete Rose"],
+      "tiers": {
+        "plankton": ["Babe Ruth", "Shohei Ohtani", "Derek Jeter", "Jackie Robinson", "Aaron Judge"],
+        "shoal": ["Mickey Mantle", "Lou Gehrig", "Hank Aaron", "Willie Mays", "Ken Griffey Jr.", "Barry Bonds", "Ted Williams", "Mike Trout", "Joe DiMaggio", "Ichiro Suzuki"],
+        "rare_catch": ["Ty Cobb", "Cy Young", "Roberto Clemente", "Sandy Koufax", "Nolan Ryan", "Mariano Rivera", "David Ortiz", "Alex Rodriguez", "Albert Pujols", "Mookie Betts", "Clayton Kershaw", "Mark McGwire", "Sammy Sosa", "Cal Ripken Jr.", "Randy Johnson", "Pedro Martínez", "Bryce Harper", "Juan Soto", "Yogi Berra", "Stan Musial"],
+        "deep_cut": ["Honus Wagner", "Walter Johnson", "Christy Mathewson", "Josh Gibson", "Rogers Hornsby", "Jimmie Foxx", "Bob Gibson", "Tom Seaver", "Rickey Henderson", "Tony Gwynn", "Johnny Bench", "Mike Schmidt", "Greg Maddux", "Roger Clemens", "Ernie Banks", "Frank Robinson", "Reggie Jackson", "Kirby Puckett", "Jim Thome", "Vladimir Guerrero", "Fernando Valenzuela", "Paul Skenes"]
+      },
+      "aliases": {
+        "Ken Griffey Jr.": ["Ken Griffey", "Griffey"],
+        "Ichiro Suzuki": ["Ichiro"],
+        "David Ortiz": ["Big Papi"],
+        "Alex Rodriguez": ["A-Rod"],
+        "Cal Ripken Jr.": ["Cal Ripken"],
+        "Shohei Ohtani": ["Ohtani"]
+      }
+    },
+    {
+      "slug": "sports-equipment",
+      "text": "Name a piece of sports equipment",
+      "difficulty": 1,
+      "gem": "Shuttlecock",
+      "redHerrings": ["Puck"],
+      "tiers": {
+        "plankton": ["Ball", "Bat", "Racket", "Helmet", "Glove"],
+        "shoal": ["Hockey stick", "Golf club", "Skateboard", "Skis", "Net", "Goalpost", "Surfboard", "Basketball hoop", "Cleats", "Shin guards"],
+        "rare_catch": ["Frisbee", "Dumbbell", "Barbell", "Jump rope", "Kettlebell", "Boxing gloves", "Mouthguard", "Goggles", "Snowboard", "Ice skates", "Roller skates", "Bowling ball", "Bowling pin", "Golf tee", "Javelin", "Discus", "Paddle", "Oar", "Hurdle", "Yoga mat"],
+        "deep_cut": ["Pommel horse", "Balance beam", "Parallel bars", "Shot put", "Starting block", "Épée", "Sabre", "Lacrosse stick", "Cricket bat", "Wicket", "Curling stone", "Chalk", "Sweatband", "Kneepads", "Medicine ball", "Hacky sack", "Wetsuit", "Climbing harness", "Carabiner", "Bow", "Quiver", "Punching bag", "Pole vault pole", "Baton"]
+      },
+      "aliases": {
+        "Racket": ["Racquet"],
+        "Cleats": ["Football boots", "Spikes"],
+        "Ice skates": ["Skates"],
+        "Goalpost": ["Goal"],
+        "Shuttlecock": ["Birdie"],
+        "Hacky sack": ["Footbag"]
+      }
+    },
+    {
+      "slug": "olympian",
+      "text": "Name a famous Olympian",
+      "difficulty": 2,
+      "gem": "Jim Thorpe",
+      "redHerrings": ["Eddie the Eagle"],
+      "tiers": {
+        "plankton": ["Michael Phelps", "Usain Bolt", "Simone Biles", "Jesse Owens", "Carl Lewis"],
+        "shoal": ["Katie Ledecky", "Nadia Comăneci", "Mark Spitz", "Mary Lou Retton", "Shaun White", "Florence Griffith Joyner", "Jackie Joyner-Kersee", "Kerri Strug", "Gabby Douglas", "Sha'Carri Richardson"],
+        "rare_catch": ["Apolo Ohno", "Eric Heiden", "Bonnie Blair", "Lindsey Vonn", "Mikaela Shiffrin", "Chloe Kim", "Michael Johnson", "Allyson Felix", "Greg Louganis", "Dara Torres", "Ryan Lochte", "Missy Franklin", "Suni Lee", "Noah Lyles", "Mondo Duplantis", "Ian Thorpe", "Kristi Yamaguchi", "Tara Lipinski", "Scott Hamilton", "Dick Fosbury"],
+        "deep_cut": ["Paavo Nurmi", "Emil Zátopek", "Abebe Bikila", "Larisa Latynina", "Bob Beamon", "Edwin Moses", "Sebastian Coe", "Steve Redgrave", "Bjørn Dæhlie", "Marit Bjørgen", "Ole Einar Bjørndalen", "Birgit Fischer", "Al Oerter", "Fanny Blankers-Koen", "Wilma Rudolph", "Mo Farah", "Eliud Kipchoge", "Faith Kipyegon", "Sydney McLaughlin-Levrone", "Summer McIntosh", "Léon Marchand", "Yuzuru Hanyu", "Kohei Uchimura", "Teddy Riner", "Cathy Freeman"]
+      },
+      "aliases": {
+        "Florence Griffith Joyner": ["Flo Jo"],
+        "Mondo Duplantis": ["Armand Duplantis"],
+        "Eddie the Eagle": ["Eddie Edwards"],
+        "Apolo Ohno": ["Apolo Anton Ohno"],
+        "Suni Lee": ["Sunisa Lee"]
+      }
+    }
+  ]
+}

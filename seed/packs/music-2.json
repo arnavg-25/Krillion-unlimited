@@ -1,0 +1,211 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "taylor-swift-song",
+      "text": "Name a Taylor Swift song",
+      "difficulty": 2,
+      "gem": "Long Live",
+      "redHerrings": ["All Too Well", "Champagne Problems"],
+      "tiers": {
+        "plankton": ["Shake It Off", "Love Story", "Anti-Hero", "Blank Space", "You Belong with Me"],
+        "shoal": ["Cruel Summer", "Style", "Bad Blood", "We Are Never Ever Getting Back Together", "Look What You Made Me Do", "Cardigan", "Lover", "22", "I Knew You Were Trouble", "Fortnight"],
+        "rare_catch": ["Enchanted", "Mean", "Teardrops on My Guitar", "Delicate", "Willow", "August", "Wildest Dreams", "Karma", "Lavender Haze", "Getaway Car", "ME!", "You Need to Calm Down", "Mine", "Fifteen", "Our Song", "Exile", "The Man", "Betty", "Paper Rings", "The Fate of Ophelia"],
+        "deep_cut": ["Tim McGraw", "Picture to Burn", "White Horse", "Back to December", "Dear John", "Begin Again", "Red", "Holy Ground", "Out of the Woods", "Clean", "New Romantics", "Gorgeous", "Dress", "Call It What You Want", "Cornelia Street", "Death by a Thousand Cuts", "The Archer", "Invisible String", "Marjorie", "Tolerate It", "Ivy", "Maroon", "Snow on the Beach", "Bejeweled", "Florida!!!", "So Long, London", "Down Bad", "Opalite"]
+      },
+      "aliases": {
+        "All Too Well": ["All Too Well (10 Minute Version)"],
+        "We Are Never Ever Getting Back Together": ["We Are Never Getting Back Together"],
+        "I Knew You Were Trouble": ["Trouble"]
+      }
+    },
+    {
+      "slug": "boy-band",
+      "text": "Name a boy band",
+      "difficulty": 2,
+      "gem": "Hanson",
+      "redHerrings": ["The Beatles", "The Monkees"],
+      "tiers": {
+        "plankton": ["One Direction", "BTS", "Backstreet Boys", "NSYNC", "Jonas Brothers"],
+        "shoal": ["New Kids on the Block", "Boyz II Men", "Big Time Rush", "Westlife", "Take That", "The Wanted", "5 Seconds of Summer", "Why Don't We", "98 Degrees", "Menudo"],
+        "rare_catch": ["New Edition", "O-Town", "Boyzone", "Blue", "McFly", "Busted", "The Jackson 5", "The Osmonds", "Stray Kids", "EXO", "Seventeen", "BigBang", "CNCO", "B2K", "LFO", "The Vamps", "Il Divo"],
+        "deep_cut": ["Dream Street", "112", "PrettyMuch", "East 17", "5ive", "A1", "Bros", "Color Me Badd", "All-4-One", "Immature", "Dru Hill", "Jagged Edge", "Plus One", "2gether", "US5", "SHINee", "Super Junior", "TVXQ", "NCT", "Enhypen", "Arashi", "SMAP", "Bay City Rollers", "JLS", "Union J"]
+      },
+      "aliases": {
+        "One Direction": ["1D"],
+        "BTS": ["Bangtan Boys"],
+        "New Kids on the Block": ["NKOTB", "New Kids"],
+        "5 Seconds of Summer": ["5SOS", "Five Seconds of Summer"],
+        "The Jackson 5": ["Jackson Five"],
+        "Boyz II Men": ["Boyz 2 Men"],
+        "Backstreet Boys": ["BSB"]
+      }
+    },
+    {
+      "slug": "rapper",
+      "text": "Name a rapper",
+      "difficulty": 1,
+      "gem": "MF DOOM",
+      "redHerrings": ["Vanilla Ice", "Lil Nas X"],
+      "tiers": {
+        "plankton": ["Eminem", "Drake", "Kanye West", "Jay-Z", "Kendrick Lamar"],
+        "shoal": ["Tupac", "The Notorious B.I.G.", "Snoop Dogg", "Nicki Minaj", "Travis Scott", "Lil Wayne", "50 Cent", "Dr. Dre", "Cardi B", "Post Malone", "J. Cole"],
+        "rare_catch": ["Ice Cube", "Nas", "Megan Thee Stallion", "Doja Cat", "Kid Cudi", "Future", "Tyler, the Creator", "A$AP Rocky", "Childish Gambino", "Missy Elliott", "Lauryn Hill", "Mac Miller", "Juice WRLD", "XXXTentacion", "Chance the Rapper", "21 Savage", "Logic", "Pitbull", "LL Cool J", "Busta Rhymes", "Ludacris", "Queen Latifah", "Will Smith"],
+        "deep_cut": ["Rakim", "KRS-One", "Big Daddy Kane", "Slick Rick", "Q-Tip", "Mos Def", "Talib Kweli", "Black Thought", "Ghostface Killah", "Method Man", "Raekwon", "Ol' Dirty Bastard", "GZA", "Pusha T", "Danny Brown", "Earl Sweatshirt", "JPEGMafia", "Little Simz", "Stormzy", "Dave", "Skepta", "Lupe Fiasco", "Common", "Big Pun", "Eazy-E", "MC Lyte", "Grandmaster Flash", "Kurtis Blow", "Ice-T", "Too Short"]
+      },
+      "aliases": {
+        "Kanye West": ["Kanye", "Ye"],
+        "Jay-Z": ["Hov"],
+        "Tupac": ["2Pac", "Tupac Shakur"],
+        "The Notorious B.I.G.": ["Biggie", "Biggie Smalls"],
+        "Dr. Dre": ["Dre"],
+        "A$AP Rocky": ["ASAP Rocky"],
+        "Childish Gambino": ["Donald Glover"],
+        "Mos Def": ["Yasiin Bey"],
+        "Ol' Dirty Bastard": ["ODB"],
+        "50 Cent": ["Fifty Cent"],
+        "Snoop Dogg": ["Snoop", "Snoop Doggy Dogg"]
+      }
+    },
+    {
+      "slug": "michael-jackson-song",
+      "text": "Name a Michael Jackson song",
+      "difficulty": 2,
+      "gem": "Speechless",
+      "redHerrings": ["Ben", "Dirty Diana"],
+      "tiers": {
+        "plankton": ["Billie Jean", "Thriller", "Beat It", "Smooth Criminal", "Man in the Mirror"],
+        "shoal": ["Bad", "Black or White", "Don't Stop 'Til You Get Enough", "Rock with You", "Remember the Time", "Wanna Be Startin' Somethin'", "The Way You Make Me Feel", "Heal the World", "They Don't Care About Us", "Human Nature"],
+        "rare_catch": ["Earth Song", "You Are Not Alone", "Off the Wall", "P.Y.T.", "Scream", "Jam", "Liberian Girl", "Will You Be There", "I Just Can't Stop Loving You", "Another Part of Me", "She's Out of My Life", "In the Closet", "Who Is It", "Give In to Me", "Ghosts", "You Rock My World", "Blood on the Dance Floor", "Stranger in Moscow", "ABC", "I Want You Back", "I'll Be There"],
+        "deep_cut": ["Leave Me Alone", "Speed Demon", "Just Good Friends", "Baby Be Mine", "The Lady in My Life", "Workin' Day and Night", "Burn This Disco Out", "Get on the Floor", "Girlfriend", "It's the Falling in Love", "I Can't Help It", "Childhood", "HIStory", "Tabloid Junkie", "Money", "Butterflies", "Cry", "Unbreakable", "Break of Dawn", "Xscape", "Love Never Felt So Good", "Hold My Hand", "Got to Be There", "Rockin' Robin", "Music and Me", "One Day in Your Life", "Gone Too Soon", "Keep the Faith", "Dangerous", "Behind the Mask"]
+      },
+      "aliases": {
+        "P.Y.T.": ["Pretty Young Thing"],
+        "Wanna Be Startin' Somethin'": ["Wanna Be Starting Something"],
+        "Don't Stop 'Til You Get Enough": ["Don't Stop Till You Get Enough"]
+      }
+    },
+    {
+      "slug": "classical-composer",
+      "text": "Name a classical composer",
+      "difficulty": 2,
+      "gem": "Hildegard von Bingen",
+      "redHerrings": ["Erik Satie", "John Williams"],
+      "tiers": {
+        "plankton": ["Mozart", "Beethoven", "Bach", "Chopin", "Tchaikovsky"],
+        "shoal": ["Vivaldi", "Debussy", "Handel", "Brahms", "Schubert", "Wagner", "Haydn", "Liszt", "Strauss", "Rachmaninoff"],
+        "rare_catch": ["Mahler", "Verdi", "Puccini", "Stravinsky", "Dvořák", "Grieg", "Mendelssohn", "Schumann", "Ravel", "Rossini", "Holst", "Elgar", "Gershwin", "Copland", "Prokofiev", "Shostakovich", "Pachelbel", "Saint-Saëns", "Bizet", "Mussorgsky"],
+        "deep_cut": ["Monteverdi", "Purcell", "Telemann", "Scarlatti", "Palestrina", "Byrd", "Tallis", "Josquin des Prez", "Gluck", "Berlioz", "Bruckner", "Sibelius", "Janáček", "Smetana", "Fauré", "Bartók", "Ligeti", "Messiaen", "Britten", "Vaughan Williams", "Schoenberg", "Webern", "Berg", "Arvo Pärt", "Górecki", "Steve Reich", "Corelli", "Rimsky-Korsakov", "Borodin", "Scriabin", "Clara Schumann", "Fanny Mendelssohn", "Lili Boulanger", "Florence Price"]
+      },
+      "aliases": {
+        "Mozart": ["Wolfgang Amadeus Mozart"],
+        "Beethoven": ["Ludwig van Beethoven"],
+        "Bach": ["Johann Sebastian Bach", "J.S. Bach"],
+        "Tchaikovsky": ["Pyotr Ilyich Tchaikovsky"],
+        "Rachmaninoff": ["Rachmaninov"],
+        "Strauss": ["Johann Strauss", "Richard Strauss"],
+        "Vivaldi": ["Antonio Vivaldi"],
+        "Hildegard von Bingen": ["Hildegard"],
+        "Arvo Pärt": ["Part"]
+      }
+    },
+    {
+      "slug": "broadway-musical",
+      "text": "Name a Broadway musical",
+      "difficulty": 2,
+      "gem": "Come From Away",
+      "redHerrings": ["Cats", "Starlight Express"],
+      "tiers": {
+        "plankton": ["Hamilton", "The Lion King", "Wicked", "Phantom of the Opera", "Les Misérables"],
+        "shoal": ["Chicago", "Mamma Mia!", "Rent", "Grease", "Hairspray", "The Book of Mormon", "Dear Evan Hansen", "Moulin Rouge!", "Aladdin", "Annie"],
+        "rare_catch": ["West Side Story", "The Sound of Music", "Fiddler on the Roof", "Into the Woods", "Sweeney Todd", "Hadestown", "Six", "Mean Girls", "Beetlejuice", "Frozen", "Jersey Boys", "Kinky Boots", "A Chorus Line", "Cabaret", "Little Shop of Horrors", "Oklahoma!", "Miss Saigon", "Evita", "Jesus Christ Superstar", "The Music Man", "Matilda"],
+        "deep_cut": ["Spring Awakening", "Next to Normal", "Avenue Q", "In the Heights", "Waitress", "Fun Home", "Company", "Follies", "Pippin", "Godspell", "Hair", "Guys and Dolls", "Kiss Me, Kate", "South Pacific", "Carousel", "The King and I", "My Fair Lady", "Hello, Dolly!", "Gypsy", "Anything Goes", "42nd Street", "Spamalot", "The Producers", "Urinetown", "Once", "The Band's Visit", "A Strange Loop", "Kimberly Akimbo", "Maybe Happy Ending", "Suffs", "Sunday in the Park with George"]
+      },
+      "aliases": {
+        "Phantom of the Opera": ["Phantom"],
+        "Les Misérables": ["Les Mis"]
+      }
+    },
+    {
+      "slug": "rock-band",
+      "text": "Name a rock band",
+      "difficulty": 1,
+      "gem": "Big Star",
+      "redHerrings": ["Nickelback", "The Velvet Underground"],
+      "tiers": {
+        "plankton": ["Queen", "The Beatles", "The Rolling Stones", "Led Zeppelin", "AC/DC"],
+        "shoal": ["Nirvana", "Pink Floyd", "Guns N' Roses", "Metallica", "Foo Fighters", "Red Hot Chili Peppers", "Aerosmith", "U2", "Green Day", "Linkin Park", "Coldplay", "Imagine Dragons"],
+        "rare_catch": ["Fleetwood Mac", "The Who", "Bon Jovi", "Kiss", "Van Halen", "Pearl Jam", "The Doors", "Arctic Monkeys", "Radiohead", "Journey", "Def Leppard", "Eagles", "Oasis", "The Killers", "Black Sabbath", "Iron Maiden", "Paramore", "Fall Out Boy", "Blink-182", "Maroon 5", "The Clash", "Sex Pistols", "Deep Purple", "Lynyrd Skynyrd", "The Beach Boys"],
+        "deep_cut": ["Rush", "Jethro Tull", "Yes", "Genesis", "King Crimson", "The Kinks", "The Yardbirds", "Cream", "The Stooges", "Ramones", "Talking Heads", "Television", "Pixies", "Sonic Youth", "R.E.M.", "The Smiths", "Joy Division", "The Cure", "Soundgarden", "Alice in Chains", "Stone Temple Pilots", "Rage Against the Machine", "Tool", "System of a Down", "Queens of the Stone Age", "The Strokes", "The White Stripes", "Tame Impala", "Muse", "The Black Keys", "ZZ Top", "Thin Lizzy", "Creedence Clearwater Revival", "Dire Straits"]
+      },
+      "aliases": {
+        "Guns N' Roses": ["GNR", "Guns and Roses"],
+        "Red Hot Chili Peppers": ["RHCP", "Chili Peppers"],
+        "Creedence Clearwater Revival": ["CCR", "Creedence"],
+        "Rage Against the Machine": ["RATM"],
+        "Queens of the Stone Age": ["QOTSA"],
+        "System of a Down": ["SOAD"],
+        "The Rolling Stones": ["Stones"]
+      }
+    },
+    {
+      "slug": "female-singer",
+      "text": "Name a female solo singer",
+      "difficulty": 1,
+      "gem": "Björk",
+      "redHerrings": ["Lana Del Rey", "Kate Bush"],
+      "tiers": {
+        "plankton": ["Taylor Swift", "Beyoncé", "Adele", "Rihanna", "Ariana Grande"],
+        "shoal": ["Lady Gaga", "Billie Eilish", "Madonna", "Katy Perry", "Whitney Houston", "Mariah Carey", "Britney Spears", "Dua Lipa", "Olivia Rodrigo", "Sabrina Carpenter", "Selena Gomez", "Celine Dion"],
+        "rare_catch": ["Miley Cyrus", "Shakira", "Christina Aguilera", "Doja Cat", "SZA", "Lizzo", "Cher", "Dolly Parton", "Alicia Keys", "Janet Jackson", "Aretha Franklin", "Tina Turner", "Amy Winehouse", "Kelly Clarkson", "P!nk", "Sia", "Demi Lovato", "Chappell Roan", "Halsey", "Avril Lavigne", "Lorde", "Gwen Stefani", "Kylie Minogue"],
+        "deep_cut": ["Joni Mitchell", "Nina Simone", "Etta James", "Ella Fitzgerald", "Billie Holiday", "Patsy Cline", "Stevie Nicks", "Fiona Apple", "Tori Amos", "Alanis Morissette", "Sinéad O'Connor", "PJ Harvey", "Patti Smith", "Annie Lennox", "Enya", "Sade", "Erykah Badu", "Mitski", "Phoebe Bridgers", "Charli XCX", "Grimes", "Robyn", "Florence Welch", "FKA twigs", "Rosalía", "Tems", "Laufey", "Weyes Blood", "Carole King", "Linda Ronstadt", "Debbie Harry"]
+      },
+      "aliases": {
+        "P!nk": ["Pink"],
+        "Lady Gaga": ["Gaga"],
+        "Florence Welch": ["Florence and the Machine"]
+      }
+    },
+    {
+      "slug": "guitarist",
+      "text": "Name a famous guitarist",
+      "difficulty": 2,
+      "gem": "Sister Rosetta Tharpe",
+      "redHerrings": ["Buckethead", "Brian May"],
+      "tiers": {
+        "plankton": ["Jimi Hendrix", "Eric Clapton", "Slash", "Jimmy Page", "Eddie Van Halen"],
+        "shoal": ["Carlos Santana", "B.B. King", "Keith Richards", "David Gilmour", "Stevie Ray Vaughan", "Chuck Berry", "Kurt Cobain", "John Mayer", "Angus Young", "Jeff Beck"],
+        "rare_catch": ["Prince", "Pete Townshend", "George Harrison", "Mark Knopfler", "Tom Morello", "Kirk Hammett", "James Hetfield", "Duane Allman", "Joe Satriani", "Steve Vai", "Randy Rhoads", "Yngwie Malmsteen", "The Edge", "Jack White", "John Frusciante", "Dimebag Darrell", "Les Paul", "Tony Iommi", "Ritchie Blackmore", "Zakk Wylde", "Johnny Marr"],
+        "deep_cut": ["Django Reinhardt", "Wes Montgomery", "Robert Johnson", "Muddy Waters", "Albert King", "Freddie King", "Buddy Guy", "John Lee Hooker", "Chet Atkins", "Andrés Segovia", "Paco de Lucía", "Nile Rodgers", "Allan Holdsworth", "John McLaughlin", "Pat Metheny", "Robert Fripp", "Steve Howe", "Alex Lifeson", "Johnny Ramone", "Thurston Moore", "Kevin Shields", "Nita Strauss", "Orianthi", "Tosin Abasi", "Mdou Moctar", "Ali Farka Touré", "Marty Friedman", "Derek Trucks", "Lindsey Buckingham", "Bonnie Raitt"]
+      },
+      "aliases": {
+        "Jimi Hendrix": ["Hendrix"],
+        "Eric Clapton": ["Clapton"],
+        "Eddie Van Halen": ["EVH"],
+        "Carlos Santana": ["Santana"],
+        "Stevie Ray Vaughan": ["SRV"],
+        "David Gilmour": ["Gilmour"],
+        "Jimmy Page": ["Page"]
+      }
+    },
+    {
+      "slug": "disney-song",
+      "text": "Name a song from a Disney movie",
+      "difficulty": 2,
+      "gem": "Shiny",
+      "redHerrings": ["We Don't Talk About Bruno", "I'll Make a Man Out of You"],
+      "tiers": {
+        "plankton": ["Let It Go", "Hakuna Matata", "Under the Sea", "A Whole New World", "How Far I'll Go"],
+        "shoal": ["Circle of Life", "Part of Your World", "Be Our Guest", "You've Got a Friend in Me", "Can You Feel the Love Tonight", "Beauty and the Beast", "You're Welcome", "Do You Want to Build a Snowman?", "Into the Unknown", "The Bare Necessities", "Friend Like Me", "Colors of the Wind"],
+        "rare_catch": ["Kiss the Girl", "Poor Unfortunate Souls", "Gaston", "Prince Ali", "I Just Can't Wait to Be King", "Be Prepared", "Reflection", "Go the Distance", "Zero to Hero", "I See the Light", "When Will My Life Begin", "Mother Knows Best", "Almost There", "Friends on the Other Side", "Remember Me", "Surface Pressure", "Show Yourself", "For the First Time in Forever", "Love Is an Open Door", "Supercalifragilisticexpialidocious", "A Spoonful of Sugar", "Chim Chim Cher-ee", "When You Wish Upon a Star", "Bibbidi-Bobbidi-Boo", "Someday My Prince Will Come"],
+        "deep_cut": ["Heigh-Ho", "Whistle While You Work", "Baby Mine", "Once Upon a Dream", "Cruella de Vil", "Everybody Wants to Be a Cat", "Oo-De-Lally", "The Second Star to the Right", "Les Poissons", "Belle", "Something There", "Savages", "Out There", "God Help the Outcasts", "Hellfire", "Strangers Like Me", "Two Worlds", "You'll Be in My Heart", "Son of Man", "Trashin' the Camp", "Dig a Little Deeper", "Dos Oruguitas", "Where You Are", "Know Who You Are", "We Know the Way", "This Wish", "Beyond", "Try Everything", "Real Gone", "I Wan'na Be Like You", "Trust in Me", "Hawaiian Roller Coaster Ride"]
+      },
+      "aliases": {
+        "Supercalifragilisticexpialidocious": ["Supercalifragilistic"],
+        "Do You Want to Build a Snowman?": ["Build a Snowman"],
+        "We Don't Talk About Bruno": ["Bruno"]
+      }
+    }
+  ]
+}

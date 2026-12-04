@@ -1,0 +1,206 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "fish",
+      "text": "Name a fish",
+      "difficulty": 1,
+      "gem": "Coelacanth",
+      "redHerrings": ["Blobfish"],
+      "tiers": {
+        "plankton": ["Salmon", "Tuna", "Goldfish", "Shark", "Clownfish"],
+        "shoal": ["Cod", "Trout", "Catfish", "Bass", "Swordfish", "Piranha", "Tilapia", "Carp", "Pufferfish", "Betta"],
+        "rare_catch": ["Halibut", "Mackerel", "Sardine", "Anchovy", "Herring", "Mahi-mahi", "Marlin", "Barracuda", "Eel", "Stingray", "Manta ray", "Angelfish", "Guppy", "Koi", "Sturgeon", "Pike", "Perch", "Walleye", "Flounder", "Snapper", "Grouper", "Sea bass"],
+        "deep_cut": ["Anglerfish", "Lionfish", "Seahorse", "Ocean sunfish", "Oarfish", "Lamprey", "Hagfish", "Arapaima", "Gar", "Bluegill", "Crappie", "Sole", "Turbot", "Haddock", "Pollock", "Monkfish", "Wahoo", "Tarpon", "Bonefish", "Goby", "Wrasse", "Tang", "Triggerfish", "Parrotfish", "Lungfish", "Mudskipper", "Flying fish", "Barreleye", "Zebrafish", "Tetra", "Molly", "Oscar"]
+      },
+      "aliases": {
+        "Mahi-mahi": ["Dorado"],
+        "Pufferfish": ["Blowfish", "Fugu"],
+        "Betta": ["Siamese fighting fish", "Betta fish"],
+        "Ocean sunfish": ["Sunfish", "Mola mola"]
+      }
+    },
+    {
+      "slug": "bird",
+      "text": "Name a bird",
+      "difficulty": 1,
+      "gem": "Albatross",
+      "redHerrings": ["Dodo"],
+      "tiers": {
+        "plankton": ["Eagle", "Robin", "Penguin", "Parrot", "Owl"],
+        "shoal": ["Flamingo", "Blue jay", "Cardinal", "Hummingbird", "Crow", "Pigeon", "Seagull", "Ostrich", "Peacock", "Swan", "Duck"],
+        "rare_catch": ["Hawk", "Falcon", "Vulture", "Pelican", "Toucan", "Woodpecker", "Sparrow", "Stork", "Heron", "Crane", "Goose", "Turkey", "Chicken", "Emu", "Kiwi", "Raven", "Magpie", "Canary", "Macaw", "Cockatoo", "Kingfisher", "Puffin", "Finch", "Starling", "Mockingbird", "Bluebird"],
+        "deep_cut": ["Osprey", "Condor", "Cassowary", "Roadrunner", "Pheasant", "Quail", "Grouse", "Ptarmigan", "Egret", "Ibis", "Spoonbill", "Cormorant", "Booby", "Frigatebird", "Tern", "Sandpiper", "Plover", "Kookaburra", "Hornbill", "Lyrebird", "Bird of paradise", "Kakapo", "Oriole", "Warbler", "Wren", "Nightingale", "Swallow", "Swift", "Shoebill", "Secretary bird", "Loon", "Goldfinch", "Chickadee"]
+      },
+      "aliases": {
+        "Seagull": ["Gull"],
+        "Peacock": ["Peafowl"]
+      }
+    },
+    {
+      "slug": "flower",
+      "text": "Name a flower",
+      "difficulty": 1,
+      "gem": "Anemone",
+      "redHerrings": ["Corpse flower"],
+      "tiers": {
+        "plankton": ["Rose", "Sunflower", "Tulip", "Daisy", "Lily"],
+        "shoal": ["Orchid", "Daffodil", "Lavender", "Carnation", "Dandelion", "Lilac", "Hibiscus", "Poppy", "Violet", "Marigold", "Peony"],
+        "rare_catch": ["Iris", "Chrysanthemum", "Magnolia", "Hydrangea", "Lotus", "Jasmine", "Gardenia", "Geranium", "Petunia", "Pansy", "Begonia", "Zinnia", "Dahlia", "Azalea", "Camellia", "Cherry blossom", "Bluebell", "Snapdragon", "Forget-me-not", "Morning glory", "Buttercup"],
+        "deep_cut": ["Foxglove", "Hollyhock", "Larkspur", "Delphinium", "Freesia", "Gladiolus", "Amaryllis", "Calla lily", "Bird of paradise", "Protea", "Edelweiss", "Heather", "Honeysuckle", "Wisteria", "Bougainvillea", "Plumeria", "Primrose", "Crocus", "Hyacinth", "Narcissus", "Cosmos", "Aster", "Clematis", "Lupine", "Ranunculus", "Sweet pea", "Chamomile", "Lily of the valley"]
+      },
+      "aliases": {
+        "Chrysanthemum": ["Mum"],
+        "Corpse flower": ["Titan arum"],
+        "Cherry blossom": ["Sakura"],
+        "Plumeria": ["Frangipani"]
+      }
+    },
+    {
+      "slug": "tree",
+      "text": "Name a type of tree",
+      "difficulty": 1,
+      "gem": "Mangrove",
+      "redHerrings": ["Baobab"],
+      "tiers": {
+        "plankton": ["Oak", "Pine", "Maple", "Palm", "Birch"],
+        "shoal": ["Willow", "Redwood", "Apple", "Cherry", "Sequoia", "Spruce", "Fir", "Cedar", "Elm", "Aspen"],
+        "rare_catch": ["Cypress", "Magnolia", "Dogwood", "Sycamore", "Beech", "Hickory", "Walnut", "Chestnut", "Juniper", "Eucalyptus", "Olive", "Banyan", "Poplar", "Cottonwood", "Hemlock", "Larch", "Yew", "Holly", "Mahogany", "Teak", "Ash"],
+        "deep_cut": ["Ginkgo", "Sassafras", "Linden", "Hawthorn", "Rowan", "Alder", "Hazel", "Hornbeam", "Acacia", "Jacaranda", "Joshua tree", "Dragon blood tree", "Monkey puzzle", "Kapok", "Rubber tree", "Cork oak", "Bristlecone pine", "Douglas fir", "Tamarack", "Mulberry", "Fig", "Lemon", "Orange", "Peach", "Coconut palm", "Mesquite", "Catalpa", "Tulip tree", "Black locust", "Buckeye"]
+      },
+      "aliases": {
+        "Oak": ["Oak tree"],
+        "Pine": ["Pine tree"],
+        "Maple": ["Maple tree"],
+        "Palm": ["Palm tree"],
+        "Birch": ["Birch tree"],
+        "Willow": ["Willow tree", "Weeping willow"],
+        "Apple": ["Apple tree"],
+        "Cherry": ["Cherry tree"],
+        "Redwood": ["Redwood tree"],
+        "Mangrove": ["Mangrove tree"]
+      }
+    },
+    {
+      "slug": "dinosaur",
+      "text": "Name a dinosaur",
+      "difficulty": 2,
+      "gem": "Halszkaraptor",
+      "redHerrings": ["Brontosaurus"],
+      "tiers": {
+        "plankton": ["Tyrannosaurus rex", "Triceratops", "Velociraptor", "Stegosaurus", "Brachiosaurus"],
+        "shoal": ["Spinosaurus", "Ankylosaurus", "Diplodocus", "Allosaurus", "Parasaurolophus", "Iguanodon", "Pachycephalosaurus", "Dilophosaurus", "Apatosaurus", "Carnotaurus"],
+        "rare_catch": ["Gallimimus", "Compsognathus", "Giganotosaurus", "Argentinosaurus", "Therizinosaurus", "Deinonychus", "Utahraptor", "Oviraptor", "Protoceratops", "Styracosaurus", "Baryonyx", "Microraptor", "Archaeopteryx", "Maiasaura", "Corythosaurus", "Edmontosaurus", "Coelophysis", "Herrerasaurus", "Megalosaurus", "Ceratosaurus", "Troodon"],
+        "deep_cut": ["Kentrosaurus", "Pentaceratops", "Torosaurus", "Centrosaurus", "Psittacosaurus", "Sinosauropteryx", "Yutyrannus", "Dreadnoughtus", "Patagotitan", "Mamenchisaurus", "Camarasaurus", "Plateosaurus", "Eoraptor", "Suchomimus", "Carcharodontosaurus", "Mapusaurus", "Albertosaurus", "Daspletosaurus", "Tarbosaurus", "Nodosaurus", "Euoplocephalus", "Lambeosaurus", "Hadrosaurus", "Amargasaurus", "Nigersaurus", "Concavenator", "Irritator", "Majungasaurus"]
+      },
+      "aliases": {
+        "Tyrannosaurus rex": ["T. rex", "Tyrannosaurus"],
+        "Velociraptor": ["Raptor"]
+      }
+    },
+    {
+      "slug": "sea-creature",
+      "text": "Name a sea creature that isn't a fish",
+      "difficulty": 2,
+      "gem": "Siphonophore",
+      "redHerrings": ["Mantis shrimp"],
+      "tiers": {
+        "plankton": ["Octopus", "Whale", "Dolphin", "Jellyfish", "Starfish"],
+        "shoal": ["Crab", "Lobster", "Shrimp", "Sea turtle", "Squid", "Seal", "Sea lion", "Sea urchin", "Coral", "Walrus", "Orca"],
+        "rare_catch": ["Manatee", "Sea otter", "Sea cucumber", "Sea anemone", "Oyster", "Clam", "Mussel", "Scallop", "Hermit crab", "Sponge", "Narwhal", "Beluga", "Blue whale", "Sperm whale", "Cuttlefish", "Nautilus", "Sea slug", "Barnacle", "Dugong", "Porpoise", "Penguin", "Horseshoe crab", "Sand dollar", "Conch"],
+        "deep_cut": ["Vampire squid", "Giant isopod", "Sea pig", "Sea spider", "Portuguese man o' war", "Box jellyfish", "Comb jelly", "Salp", "Tube worm", "Christmas tree worm", "Sea butterfly", "Copepod", "Pistol shrimp", "Spanish dancer", "Blue dragon", "Feather star", "Brittle star", "Sea squirt", "Leopard seal", "Elephant seal", "Sea snake", "Giant clam", "Bobbit worm", "Yeti crab", "Nudibranch"]
+      },
+      "aliases": {
+        "Orca": ["Killer whale"],
+        "Starfish": ["Sea star"],
+        "Sea turtle": ["Turtle"],
+        "Sea otter": ["Otter"],
+        "Portuguese man o' war": ["Man o' war"],
+        "Blue dragon": ["Glaucus atlanticus"]
+      }
+    },
+    {
+      "slug": "insect",
+      "text": "Name an insect",
+      "difficulty": 1,
+      "gem": "Sea skater",
+      "redHerrings": ["Cicada"],
+      "tiers": {
+        "plankton": ["Ant", "Bee", "Butterfly", "Ladybug", "Fly"],
+        "shoal": ["Mosquito", "Grasshopper", "Cockroach", "Beetle", "Dragonfly", "Moth", "Cricket", "Wasp", "Firefly", "Praying mantis"],
+        "rare_catch": ["Termite", "Flea", "Hornet", "Bumblebee", "Stick insect", "Earwig", "Aphid", "Louse", "Gnat", "Caterpillar", "Dung beetle", "Stink bug", "Bed bug", "Silverfish", "Locust", "Katydid", "Weevil", "Water strider", "Monarch butterfly"],
+        "deep_cut": ["Mayfly", "Damselfly", "Lacewing", "Caddisfly", "Stonefly", "Thrips", "Leafhopper", "Treehopper", "Assassin bug", "Water boatman", "Diving beetle", "Rhinoceros beetle", "Hercules beetle", "Stag beetle", "Goliath beetle", "Atlas moth", "Luna moth", "Hawk moth", "Leaf insect", "Orchid mantis", "Bullet ant", "Army ant", "Fire ant", "Carpenter bee", "Yellowjacket", "Horsefly", "Botfly", "Tsetse fly", "Fruit fly", "Crane fly", "Silkworm", "Mealworm", "Antlion"]
+      },
+      "aliases": {
+        "Ladybug": ["Ladybird"],
+        "Firefly": ["Lightning bug"],
+        "Praying mantis": ["Mantis"],
+        "Stick insect": ["Walking stick"],
+        "Louse": ["Lice"],
+        "Sea skater": ["Halobates"]
+      }
+    },
+    {
+      "slug": "constellation",
+      "text": "Name a constellation",
+      "difficulty": 3,
+      "gem": "Cetus",
+      "redHerrings": ["Ophiuchus"],
+      "tiers": {
+        "plankton": ["Orion", "Ursa Major", "Ursa Minor", "Cassiopeia", "Scorpius"],
+        "shoal": ["Leo", "Taurus", "Gemini", "Sagittarius", "Pegasus", "Cygnus", "Draco", "Aries", "Virgo", "Pisces", "Andromeda"],
+        "rare_catch": ["Cancer", "Libra", "Aquarius", "Capricornus", "Hercules", "Perseus", "Lyra", "Aquila", "Crux", "Canis Major", "Canis Minor", "Centaurus", "Hydra", "Phoenix", "Cepheus", "Auriga", "Boötes", "Corona Borealis", "Lynx", "Delphinus", "Lupus", "Monoceros", "Lepus", "Corvus", "Eridanus", "Serpens", "Sagitta", "Vulpecula", "Triangulum", "Carina"],
+        "deep_cut": ["Antlia", "Apus", "Ara", "Caelum", "Camelopardalis", "Canes Venatici", "Chamaeleon", "Circinus", "Columba", "Coma Berenices", "Corona Australis", "Crater", "Dorado", "Equuleus", "Fornax", "Grus", "Horologium", "Hydrus", "Indus", "Lacerta", "Leo Minor", "Mensa", "Microscopium", "Musca", "Norma", "Octans", "Pavo", "Pictor", "Piscis Austrinus", "Puppis", "Pyxis", "Reticulum", "Sculptor", "Scutum", "Sextans", "Telescopium", "Triangulum Australe", "Tucana", "Vela", "Volans"]
+      },
+      "aliases": {
+        "Ursa Major": ["Big Dipper", "Great Bear"],
+        "Ursa Minor": ["Little Dipper", "Little Bear"],
+        "Scorpius": ["Scorpio"],
+        "Capricornus": ["Capricorn"],
+        "Crux": ["Southern Cross"],
+        "Orion": ["Orion's Belt"]
+      }
+    },
+    {
+      "slug": "body-organ",
+      "text": "Name an organ of the human body",
+      "difficulty": 1,
+      "gem": "Mesentery",
+      "redHerrings": ["Skin"],
+      "tiers": {
+        "plankton": ["Heart", "Brain", "Lungs", "Liver", "Stomach"],
+        "shoal": ["Kidney", "Intestines", "Pancreas", "Bladder", "Spleen", "Gallbladder", "Appendix", "Eye", "Tongue", "Small intestine"],
+        "rare_catch": ["Thyroid", "Esophagus", "Uterus", "Ovaries", "Testes", "Prostate", "Large intestine", "Colon", "Tonsils", "Ear", "Nose", "Larynx", "Trachea", "Diaphragm", "Adrenal glands", "Pituitary gland", "Thymus", "Spinal cord"],
+        "deep_cut": ["Hypothalamus", "Pineal gland", "Parathyroid", "Duodenum", "Rectum", "Cecum", "Pharynx", "Epiglottis", "Ureter", "Urethra", "Placenta", "Hippocampus", "Cerebellum", "Amygdala", "Retina", "Cornea", "Cochlea", "Lymph nodes", "Bone marrow", "Salivary glands", "Fallopian tubes", "Interstitium"]
+      },
+      "aliases": {
+        "Intestines": ["Gut", "Bowels"],
+        "Esophagus": ["Oesophagus", "Gullet"],
+        "Testes": ["Testicles"],
+        "Ovaries": ["Ovary"],
+        "Trachea": ["Windpipe"],
+        "Larynx": ["Voice box"],
+        "Uterus": ["Womb"]
+      }
+    },
+    {
+      "slug": "gemstone-mineral",
+      "text": "Name a gemstone or mineral",
+      "difficulty": 2,
+      "gem": "Larimar",
+      "redHerrings": ["Obsidian"],
+      "tiers": {
+        "plankton": ["Diamond", "Ruby", "Emerald", "Sapphire", "Gold"],
+        "shoal": ["Amethyst", "Pearl", "Opal", "Topaz", "Jade", "Quartz", "Turquoise", "Garnet", "Silver", "Aquamarine"],
+        "rare_catch": ["Onyx", "Peridot", "Citrine", "Tanzanite", "Moonstone", "Lapis lazuli", "Tourmaline", "Jasper", "Agate", "Malachite", "Amber", "Coral", "Rose quartz", "Tiger's eye", "Bloodstone", "Alexandrite", "Zircon", "Platinum", "Copper", "Graphite", "Mica", "Talc", "Feldspar", "Pyrite"],
+        "deep_cut": ["Hematite", "Magnetite", "Fluorite", "Calcite", "Gypsum", "Halite", "Galena", "Beryl", "Corundum", "Spinel", "Kunzite", "Morganite", "Iolite", "Labradorite", "Sunstone", "Carnelian", "Chalcedony", "Rhodochrosite", "Azurite", "Sodalite", "Benitoite", "Painite", "Jet", "Selenite", "Apatite", "Olivine", "Cinnabar", "Kyanite"]
+      },
+      "aliases": {
+        "Pyrite": ["Fool's gold"],
+        "Halite": ["Rock salt"],
+        "Lapis lazuli": ["Lapis"]
+      }
+    }
+  ]
+}

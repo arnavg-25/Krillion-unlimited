@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "scientist",
+      "text": "Name a famous scientist",
+      "difficulty": 1,
+      "gem": "Jacques Cousteau",
+      "redHerrings": ["Bill Nye"],
+      "tiers": {
+        "plankton": ["Albert Einstein", "Isaac Newton", "Marie Curie", "Charles Darwin", "Nikola Tesla"],
+        "shoal": ["Galileo Galilei", "Stephen Hawking", "Thomas Edison", "Neil deGrasse Tyson", "Gregor Mendel", "Louis Pasteur", "Carl Sagan", "Rosalind Franklin", "Alexander Fleming", "Benjamin Franklin"],
+        "rare_catch": ["Niels Bohr", "Richard Feynman", "Michael Faraday", "Johannes Kepler", "Nicolaus Copernicus", "Aristotle", "Archimedes", "J. Robert Oppenheimer", "Ada Lovelace", "Alan Turing", "Jane Goodall", "Edwin Hubble", "Dmitri Mendeleev", "Max Planck", "Werner Heisenberg", "Erwin Schrödinger", "James Watson", "Francis Crick", "Jonas Salk", "Leonardo da Vinci", "George Washington Carver", "Katherine Johnson"],
+        "deep_cut": ["Rachel Carson", "Barbara McClintock", "Lise Meitner", "Emmy Noether", "Chien-Shiung Wu", "Dorothy Hodgkin", "Vera Rubin", "Henrietta Leavitt", "Antoine Lavoisier", "Robert Boyle", "Robert Hooke", "Antonie van Leeuwenhoek", "Carl Linnaeus", "James Clerk Maxwell", "Enrico Fermi", "Paul Dirac", "Ernest Rutherford", "J.J. Thomson", "Alfred Wegener", "Edward Jenner", "Tycho Brahe", "Alexander von Humboldt", "Srinivasa Ramanujan", "Alhazen", "Hypatia", "Mary Anning", "Grace Hopper", "Tu Youyou", "Jennifer Doudna"]
+      },
+      "aliases": {
+        "Albert Einstein": ["Einstein"],
+        "Isaac Newton": ["Newton"],
+        "Charles Darwin": ["Darwin"],
+        "Nikola Tesla": ["Tesla"],
+        "Galileo Galilei": ["Galileo"],
+        "Stephen Hawking": ["Hawking"],
+        "Thomas Edison": ["Edison"],
+        "J. Robert Oppenheimer": ["Robert Oppenheimer", "Oppenheimer"],
+        "Nicolaus Copernicus": ["Copernicus"],
+        "Alhazen": ["Ibn al-Haytham"],
+        "Jacques Cousteau": ["Cousteau"]
+      }
+    },
+    {
+      "slug": "reptile-amphibian",
+      "text": "Name a reptile or amphibian",
+      "difficulty": 2,
+      "gem": "Marine iguana",
+      "redHerrings": ["Axolotl"],
+      "tiers": {
+        "plankton": ["Snake", "Turtle", "Frog", "Lizard", "Crocodile"],
+        "shoal": ["Alligator", "Iguana", "Chameleon", "Gecko", "Toad", "Salamander", "Tortoise", "Komodo dragon", "Rattlesnake", "Python", "Cobra"],
+        "rare_catch": ["Newt", "Anaconda", "Boa constrictor", "Bearded dragon", "Gila monster", "King cobra", "Black mamba", "Sea turtle", "Box turtle", "Snapping turtle", "Tree frog", "Poison dart frog", "Bullfrog", "Horned lizard", "Monitor lizard", "Garter snake", "Copperhead", "Cottonmouth", "Leopard gecko", "Caiman", "Gharial"],
+        "deep_cut": ["Tuatara", "Caecilian", "Mudpuppy", "Hellbender", "Olm", "Glass frog", "Goliath frog", "Cane toad", "Tegu", "Skink", "Anole", "Basilisk lizard", "Frilled lizard", "Thorny devil", "Leatherback turtle", "Galápagos tortoise", "Sea snake", "Taipan", "Viper", "Coral snake", "Milk snake", "Corn snake", "Ball python", "Fer-de-lance", "Uromastyx", "Fire salamander", "Chinese giant salamander"]
+      },
+      "aliases": {
+        "Crocodile": ["Croc"],
+        "Alligator": ["Gator"],
+        "Komodo dragon": ["Komodo"],
+        "Boa constrictor": ["Boa"],
+        "Poison dart frog": ["Poison frog"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1216 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "british-monarch",
+      "text": "Name a monarch of England, Scotland or the UK",
+      "difficulty": 2,
+      "gem": "Cnut",
+      "redHerrings": [
+        "Lady Jane Grey"
+      ],
+      "tiers": {
+        "plankton": [
+          "Elizabeth II",
+          "Henry VIII",
+          "Queen Victoria",
+          "Elizabeth I",
+          "Charles III"
+        ],
+        "shoal": [
+          "William the Conqueror",
+          "Richard the Lionheart",
+          "King John",
+          "Mary, Queen of Scots",
+          "George III",
+          "Edward VIII",
+          "George VI",
+          "Richard III",
+          "Charles I",
+          "Mary I",
+          "Alfred the Great"
+        ],
+        "rare_catch": [
+          "Henry V",
+          "Edward I",
+          "James I",
+          "Charles II",
+          "Edward VI",
+          "Henry VII",
+          "George V",
+          "Edward VII",
+          "Anne",
+          "William III",
+          "Mary II",
+          "Robert the Bruce",
+          "Macbeth",
+          "Edward the Confessor",
+          "Harold II",
+          "Edward III",
+          "Henry II"
+        ],
+        "deep_cut": [
+          "William II",
+          "Henry I",
+          "Stephen",
+          "Henry III",
+          "Edward II",
+          "Richard II",
+          "Henry IV",
+          "Henry VI",
+          "Edward IV",
+          "Edward V",
+          "James II",
+          "George I",
+          "George II",
+          "George IV",
+          "William IV",
+          "Æthelstan",
+          "Æthelred the Unready",
+          "Kenneth MacAlpin",
+          "David I",
+          "James IV",
+          "Empress Matilda"
+        ]
+      },
+      "aliases": {
+        "Elizabeth II": [
+          "Elizabeth 2",
+          "Queen Elizabeth II",
+          "Queen Elizabeth",
+          "Elizabeth the Second"
+        ],
+        "Henry VIII": [
+          "Henry 8",
+          "Henry the Eighth",
+          "King Henry VIII"
+        ],
+        "Queen Victoria": [
+          "Victoria"
+        ],
+        "Elizabeth I": [
+          "Elizabeth 1",
+          "Elizabeth the First",
+          "Queen Elizabeth I"
+        ],
+        "Charles III": [
+          "Charles 3",
+          "King Charles",
+          "King Charles III",
+          "Charles the Third"
+        ],
+        "William the Conqueror": [
+          "William I"
+        ],
+        "Richard the Lionheart": [
+          "Richard I",
+          "Richard the Lionhearted"
+        ],
+        "King John": [
+          "John"
+        ],
+        "Mary, Queen of Scots": [
+          "Mary Stuart"
+        ],
+        "George III": [
+          "George 3",
+          "King George III",
+          "King George"
+        ],
+        "Edward VIII": [
+          "Edward 8"
+        ],
+        "George VI": [
+          "George 6"
+        ],
+        "Richard III": [
+          "Richard 3"
+        ],
+        "Charles I": [
+          "Charles 1"
+        ],
+        "Mary I": [
+          "Bloody Mary",
+          "Mary Tudor"
+        ],
+        "Cnut": [
+          "Canute",
+          "King Canute"
+        ],
+        "Henry V": [
+          "Henry 5"
+        ],
+        "Anne": [
+          "Queen Anne"
+        ],
+        "Harold II": [
+          "Harold Godwinson"
+        ]
+      }
+    },
+    {
+      "slug": "explorer",
+      "text": "Name a famous explorer",
+      "difficulty": 2,
+      "gem": "Thor Heyerdahl",
+      "redHerrings": [
+        "Leif Erikson"
+      ],
+      "tiers": {
+        "plankton": [
+          "Christopher Columbus",
+          "Marco Polo",
+          "Ferdinand Magellan",
+          "Lewis and Clark",
+          "Vasco da Gama"
+        ],
+        "shoal": [
+          "Amerigo Vespucci",
+          "James Cook",
+          "Hernán Cortés",
+          "Francisco Pizarro",
+          "Ernest Shackleton",
+          "Roald Amundsen",
+          "Sir Walter Raleigh",
+          "Francis Drake",
+          "Juan Ponce de León",
+          "Hernando de Soto"
+        ],
+        "rare_catch": [
+          "Henry Hudson",
+          "John Cabot",
+          "Jacques Cartier",
+          "Samuel de Champlain",
+          "Robert Falcon Scott",
+          "Edmund Hillary",
+          "Tenzing Norgay",
+          "David Livingstone",
+          "Henry Morton Stanley",
+          "Ibn Battuta",
+          "Zheng He",
+          "Bartolomeu Dias",
+          "Sacagawea",
+          "Daniel Boone",
+          "Robert Peary",
+          "Matthew Henson",
+          "Neil Armstrong",
+          "Abel Tasman",
+          "Erik the Red",
+          "Francisco de Orellana",
+          "Vitus Bering"
+        ],
+        "deep_cut": [
+          "Fridtjof Nansen",
+          "Mary Kingsley",
+          "Isabella Bird",
+          "Gertrude Bell",
+          "Richard Francis Burton",
+          "John Hanning Speke",
+          "Mungo Park",
+          "Alexander Mackenzie",
+          "Simon Fraser",
+          "Zebulon Pike",
+          "John Wesley Powell",
+          "Jedediah Smith",
+          "Juan Sebastián Elcano",
+          "Pedro Álvares Cabral",
+          "Vasco Núñez de Balboa",
+          "Francisco Vázquez de Coronado",
+          "Giovanni da Verrazzano",
+          "Hanno the Navigator",
+          "Pytheas",
+          "Xuanzang",
+          "Douglas Mawson",
+          "Ann Bancroft"
+        ]
+      },
+      "aliases": {
+        "Christopher Columbus": [
+          "Columbus"
+        ],
+        "Ferdinand Magellan": [
+          "Magellan"
+        ],
+        "Lewis and Clark": [
+          "Meriwether Lewis",
+          "William Clark"
+        ],
+        "James Cook": [
+          "Captain Cook"
+        ],
+        "Hernán Cortés": [
+          "Cortez"
+        ],
+        "Sir Walter Raleigh": [
+          "Walter Raleigh"
+        ],
+        "Francis Drake": [
+          "Sir Francis Drake"
+        ],
+        "Edmund Hillary": [
+          "Sir Edmund Hillary"
+        ],
+        "Leif Erikson": [
+          "Leif Eriksson"
+        ]
+      }
+    },
+    {
+      "slug": "war",
+      "text": "Name a war",
+      "difficulty": 1,
+      "gem": "Anglo-Zanzibar War",
+      "redHerrings": [
+        "Emu War"
+      ],
+      "tiers": {
+        "plankton": [
+          "World War II",
+          "World War I",
+          "American Civil War",
+          "Vietnam War",
+          "Revolutionary War"
+        ],
+        "shoal": [
+          "Korean War",
+          "Cold War",
+          "Iraq War",
+          "War of 1812",
+          "Gulf War",
+          "Hundred Years' War",
+          "War in Afghanistan",
+          "Napoleonic Wars",
+          "Trojan War",
+          "Crusades"
+        ],
+        "rare_catch": [
+          "Spanish-American War",
+          "Mexican-American War",
+          "Wars of the Roses",
+          "Peloponnesian War",
+          "Punic Wars",
+          "Thirty Years' War",
+          "Seven Years' War",
+          "French and Indian War",
+          "Crimean War",
+          "Boer War",
+          "Opium Wars",
+          "Russo-Japanese War",
+          "Falklands War",
+          "Six-Day War",
+          "Yom Kippur War",
+          "Spanish Civil War",
+          "English Civil War",
+          "Russian Civil War",
+          "Chinese Civil War",
+          "Russo-Ukrainian War",
+          "Greco-Persian Wars"
+        ],
+        "deep_cut": [
+          "Anglo-Zulu War",
+          "Franco-Prussian War",
+          "War of the Spanish Succession",
+          "War of the Austrian Succession",
+          "Taiping Rebellion",
+          "Boxer Rebellion",
+          "Winter War",
+          "Iran–Iraq War",
+          "Bosnian War",
+          "Kosovo War",
+          "Soviet–Afghan War",
+          "Paraguayan War",
+          "War of the Pacific",
+          "Chaco War",
+          "First Sino-Japanese War",
+          "Balkan Wars",
+          "Second Congo War",
+          "Nigerian Civil War",
+          "Algerian War",
+          "Philippine–American War",
+          "King Philip's War",
+          "Hussite Wars",
+          "Great Northern War",
+          "Pig War"
+        ]
+      },
+      "aliases": {
+        "World War II": [
+          "WWII",
+          "WW2",
+          "Second World War"
+        ],
+        "World War I": [
+          "WWI",
+          "WW1",
+          "First World War",
+          "Great War"
+        ],
+        "American Civil War": [
+          "Civil War"
+        ],
+        "Revolutionary War": [
+          "American Revolution",
+          "American Revolutionary War",
+          "War of Independence"
+        ],
+        "Gulf War": [
+          "Persian Gulf War",
+          "Desert Storm"
+        ],
+        "War in Afghanistan": [
+          "Afghanistan War",
+          "Afghan War"
+        ],
+        "Russo-Ukrainian War": [
+          "Ukraine War"
+        ],
+        "Greco-Persian Wars": [
+          "Persian Wars"
+        ]
+      }
+    },
+    {
+      "slug": "inventor",
+      "text": "Name a famous inventor",
+      "difficulty": 2,
+      "gem": "Cornelis Drebbel",
+      "redHerrings": [
+        "Leonardo da Vinci"
+      ],
+      "tiers": {
+        "plankton": [
+          "Thomas Edison",
+          "Alexander Graham Bell",
+          "Nikola Tesla",
+          "Wright brothers",
+          "Benjamin Franklin"
+        ],
+        "shoal": [
+          "Henry Ford",
+          "Steve Jobs",
+          "Johannes Gutenberg",
+          "James Watt",
+          "Eli Whitney",
+          "Samuel Morse",
+          "Tim Berners-Lee",
+          "Guglielmo Marconi",
+          "George Washington Carver",
+          "Alfred Nobel"
+        ],
+        "rare_catch": [
+          "Louis Braille",
+          "Karl Benz",
+          "Rudolf Diesel",
+          "Charles Babbage",
+          "John Logie Baird",
+          "Philo Farnsworth",
+          "Hedy Lamarr",
+          "Archimedes",
+          "Galileo Galilei",
+          "Isaac Singer",
+          "Cyrus McCormick",
+          "George Westinghouse",
+          "Elisha Otis",
+          "King C. Gillette",
+          "Willis Carrier",
+          "Levi Strauss",
+          "Steve Wozniak",
+          "James Dyson",
+          "Garrett Morgan",
+          "Madam C. J. Walker"
+        ],
+        "deep_cut": [
+          "Charles Goodyear",
+          "Elias Howe",
+          "Richard Arkwright",
+          "James Hargreaves",
+          "Thomas Newcomen",
+          "George Stephenson",
+          "Robert Fulton",
+          "Joseph Swan",
+          "Louis Daguerre",
+          "Hero of Alexandria",
+          "Cai Lun",
+          "Zhang Heng",
+          "Al-Jazari",
+          "Margaret Knight",
+          "Josephine Cochrane",
+          "Mary Anderson",
+          "Stephanie Kwolek",
+          "Grace Hopper",
+          "Percy Spencer",
+          "Les Paul",
+          "Dean Kamen",
+          "Shuji Nakamura",
+          "Ruth Wakefield",
+          "Earle Dickson"
+        ]
+      },
+      "aliases": {
+        "Thomas Edison": [
+          "Edison"
+        ],
+        "Alexander Graham Bell": [
+          "Graham Bell"
+        ],
+        "Nikola Tesla": [
+          "Tesla"
+        ],
+        "Wright brothers": [
+          "Orville Wright",
+          "Wilbur Wright"
+        ],
+        "Benjamin Franklin": [
+          "Ben Franklin"
+        ],
+        "Johannes Gutenberg": [
+          "Gutenberg"
+        ],
+        "Tim Berners-Lee": [
+          "Berners-Lee"
+        ],
+        "Galileo Galilei": [
+          "Galileo"
+        ],
+        "Leonardo da Vinci": [
+          "Da Vinci",
+          "Leonardo"
+        ]
+      }
+    },
+    {
+      "slug": "greek-mythology",
+      "text": "Name a figure from Greek mythology",
+      "difficulty": 1,
+      "gem": "Amphitrite",
+      "redHerrings": [
+        "Narcissus"
+      ],
+      "tiers": {
+        "plankton": [
+          "Zeus",
+          "Hercules",
+          "Athena",
+          "Poseidon",
+          "Achilles"
+        ],
+        "shoal": [
+          "Hades",
+          "Apollo",
+          "Aphrodite",
+          "Ares",
+          "Hermes",
+          "Medusa",
+          "Perseus",
+          "Odysseus",
+          "Artemis",
+          "Hera",
+          "Dionysus"
+        ],
+        "rare_catch": [
+          "Hephaestus",
+          "Demeter",
+          "Persephone",
+          "Theseus",
+          "Jason",
+          "Icarus",
+          "Prometheus",
+          "Pandora",
+          "Kronos",
+          "Gaia",
+          "Atlas",
+          "Helen of Troy",
+          "Orpheus",
+          "Pegasus",
+          "Minotaur",
+          "Cyclops",
+          "Hydra",
+          "Cerberus",
+          "Nike",
+          "Eros",
+          "Hestia",
+          "Ajax",
+          "Hector",
+          "Paris",
+          "Agamemnon"
+        ],
+        "deep_cut": [
+          "Hecate",
+          "Nyx",
+          "Uranus",
+          "Rhea",
+          "Hyperion",
+          "Selene",
+          "Helios",
+          "Eos",
+          "Pan",
+          "Triton",
+          "Nereus",
+          "Oceanus",
+          "Tethys",
+          "Thetis",
+          "Proteus",
+          "Scylla",
+          "Charybdis",
+          "Sirens",
+          "Circe",
+          "Calypso",
+          "Penelope",
+          "Telemachus",
+          "Bellerophon",
+          "Atalanta",
+          "Ariadne",
+          "Daedalus",
+          "Tantalus",
+          "Sisyphus",
+          "Midas",
+          "Echo",
+          "Medea",
+          "Cassandra",
+          "Hippolyta",
+          "Chiron",
+          "Asclepius",
+          "Morpheus",
+          "Nemesis"
+        ]
+      },
+      "aliases": {
+        "Hercules": [
+          "Heracles",
+          "Herakles"
+        ],
+        "Odysseus": [
+          "Ulysses"
+        ],
+        "Kronos": [
+          "Cronus"
+        ],
+        "Helen of Troy": [
+          "Helen"
+        ],
+        "Gaia": [
+          "Gaea"
+        ]
+      }
+    },
+    {
+      "slug": "painter",
+      "text": "Name a famous painter",
+      "difficulty": 2,
+      "gem": "Hokusai",
+      "redHerrings": [
+        "Bob Ross"
+      ],
+      "tiers": {
+        "plankton": [
+          "Leonardo da Vinci",
+          "Vincent van Gogh",
+          "Pablo Picasso",
+          "Claude Monet",
+          "Michelangelo"
+        ],
+        "shoal": [
+          "Frida Kahlo",
+          "Salvador Dalí",
+          "Rembrandt",
+          "Andy Warhol",
+          "Georgia O'Keeffe",
+          "Jackson Pollock",
+          "Raphael",
+          "Henri Matisse",
+          "Edvard Munch",
+          "Johannes Vermeer"
+        ],
+        "rare_catch": [
+          "Sandro Botticelli",
+          "Gustav Klimt",
+          "Paul Cézanne",
+          "Edgar Degas",
+          "Pierre-Auguste Renoir",
+          "René Magritte",
+          "Wassily Kandinsky",
+          "Mark Rothko",
+          "Jean-Michel Basquiat",
+          "Keith Haring",
+          "Banksy",
+          "Francisco Goya",
+          "Diego Velázquez",
+          "Caravaggio",
+          "Edward Hopper",
+          "Norman Rockwell",
+          "Roy Lichtenstein",
+          "Paul Gauguin",
+          "Georges Seurat",
+          "Piet Mondrian",
+          "J. M. W. Turner",
+          "Titian"
+        ],
+        "deep_cut": [
+          "Hieronymus Bosch",
+          "Pieter Bruegel",
+          "Jan van Eyck",
+          "Albrecht Dürer",
+          "El Greco",
+          "Peter Paul Rubens",
+          "Artemisia Gentileschi",
+          "Eugène Delacroix",
+          "Jacques-Louis David",
+          "John Constable",
+          "Caspar David Friedrich",
+          "Édouard Manet",
+          "Mary Cassatt",
+          "Berthe Morisot",
+          "Henri de Toulouse-Lautrec",
+          "Egon Schiele",
+          "Amedeo Modigliani",
+          "Marc Chagall",
+          "Joan Miró",
+          "Willem de Kooning",
+          "Francis Bacon",
+          "Lucian Freud",
+          "David Hockney",
+          "Yayoi Kusama",
+          "Grant Wood",
+          "Winslow Homer",
+          "John Singer Sargent",
+          "Gerhard Richter",
+          "Hilma af Klint"
+        ]
+      },
+      "aliases": {
+        "Leonardo da Vinci": [
+          "Da Vinci",
+          "Leonardo"
+        ],
+        "Vincent van Gogh": [
+          "Van Gogh"
+        ],
+        "Pablo Picasso": [
+          "Picasso"
+        ],
+        "Claude Monet": [
+          "Monet"
+        ],
+        "Salvador Dalí": [
+          "Dalí"
+        ],
+        "Frida Kahlo": [
+          "Frida"
+        ],
+        "Andy Warhol": [
+          "Warhol"
+        ],
+        "Hokusai": [
+          "Katsushika Hokusai"
+        ],
+        "J. M. W. Turner": [
+          "Turner"
+        ],
+        "Jean-Michel Basquiat": [
+          "Basquiat"
+        ],
+        "Rembrandt": [
+          "Rembrandt van Rijn"
+        ]
+      }
+    },
+    {
+      "slug": "philosopher",
+      "text": "Name a philosopher",
+      "difficulty": 2,
+      "gem": "Thales",
+      "redHerrings": [
+        "Sun Tzu"
+      ],
+      "tiers": {
+        "plankton": [
+          "Socrates",
+          "Plato",
+          "Aristotle",
+          "Confucius",
+          "Friedrich Nietzsche"
+        ],
+        "shoal": [
+          "René Descartes",
+          "Immanuel Kant",
+          "Karl Marx",
+          "John Locke",
+          "Jean-Paul Sartre",
+          "Thomas Hobbes",
+          "Niccolò Machiavelli",
+          "Marcus Aurelius",
+          "Laozi",
+          "Jean-Jacques Rousseau"
+        ],
+        "rare_catch": [
+          "David Hume",
+          "John Stuart Mill",
+          "Søren Kierkegaard",
+          "Albert Camus",
+          "Simone de Beauvoir",
+          "Voltaire",
+          "Baruch Spinoza",
+          "Georg Hegel",
+          "Arthur Schopenhauer",
+          "Epicurus",
+          "Seneca",
+          "Pythagoras",
+          "Diogenes",
+          "Thomas Aquinas",
+          "Saint Augustine",
+          "Ayn Rand",
+          "Michel Foucault",
+          "Ludwig Wittgenstein",
+          "Bertrand Russell",
+          "Hannah Arendt",
+          "Noam Chomsky"
+        ],
+        "deep_cut": [
+          "Heraclitus",
+          "Parmenides",
+          "Zeno",
+          "Democritus",
+          "Epictetus",
+          "Plotinus",
+          "Boethius",
+          "Avicenna",
+          "Averroes",
+          "Maimonides",
+          "William of Ockham",
+          "Francis Bacon",
+          "Gottfried Leibniz",
+          "George Berkeley",
+          "Mary Wollstonecraft",
+          "Edmund Burke",
+          "Martin Heidegger",
+          "Edmund Husserl",
+          "Jacques Derrida",
+          "Judith Butler",
+          "John Rawls",
+          "Peter Singer",
+          "Slavoj Žižek",
+          "Mencius",
+          "Zhuangzi",
+          "Adi Shankara",
+          "Nagarjuna",
+          "Hypatia",
+          "Karl Popper",
+          "William James"
+        ]
+      },
+      "aliases": {
+        "Friedrich Nietzsche": [
+          "Nietzsche"
+        ],
+        "René Descartes": [
+          "Descartes"
+        ],
+        "Immanuel Kant": [
+          "Kant"
+        ],
+        "Karl Marx": [
+          "Marx"
+        ],
+        "Niccolò Machiavelli": [
+          "Machiavelli"
+        ],
+        "Laozi": [
+          "Lao Tzu"
+        ],
+        "Georg Hegel": [
+          "Hegel"
+        ],
+        "Thomas Aquinas": [
+          "Aquinas"
+        ],
+        "Saint Augustine": [
+          "Augustine"
+        ],
+        "Thales": [
+          "Thales of Miletus"
+        ],
+        "Jean-Jacques Rousseau": [
+          "Rousseau"
+        ]
+      }
+    },
+    {
+      "slug": "pirate",
+      "text": "Name a pirate, real or fictional",
+      "difficulty": 2,
+      "gem": "Jeanne de Clisson",
+      "redHerrings": [
+        "Ching Shih"
+      ],
+      "tiers": {
+        "plankton": [
+          "Blackbeard",
+          "Jack Sparrow",
+          "Captain Hook",
+          "Monkey D. Luffy",
+          "Captain Kidd"
+        ],
+        "shoal": [
+          "Anne Bonny",
+          "Mary Read",
+          "Calico Jack",
+          "Henry Morgan",
+          "Bartholomew Roberts",
+          "Long John Silver",
+          "Hector Barbossa",
+          "Davy Jones",
+          "Francis Drake",
+          "Dread Pirate Roberts"
+        ],
+        "rare_catch": [
+          "Grace O'Malley",
+          "Stede Bonnet",
+          "Samuel Bellamy",
+          "Jean Lafitte",
+          "Edward England",
+          "Charles Vane",
+          "Barbarossa",
+          "Henry Every",
+          "François l'Olonnais",
+          "Captain Flint",
+          "Smee",
+          "Will Turner",
+          "Captain Blood",
+          "Roronoa Zoro",
+          "Nami",
+          "Shanks",
+          "Gol D. Roger",
+          "Edward Kenway"
+        ],
+        "deep_cut": [
+          "Anne Dieu-le-Veut",
+          "Benjamin Hornigold",
+          "Edward Low",
+          "Thomas Tew",
+          "William Dampier",
+          "Olivier Levasseur",
+          "Klaus Störtebeker",
+          "Rachel Wall",
+          "Jacquotte Delahaye",
+          "Sadie the Goat",
+          "Roche Braziliano",
+          "Bartholomew Sharp",
+          "Laurens de Graaf",
+          "The Pirate King",
+          "Captain Pugwash",
+          "Red Rackham",
+          "Guybrush Threepwood",
+          "LeChuck",
+          "Captain Feathersword"
+        ]
+      },
+      "aliases": {
+        "Blackbeard": [
+          "Edward Teach",
+          "Edward Thatch"
+        ],
+        "Jack Sparrow": [
+          "Captain Jack Sparrow"
+        ],
+        "Captain Hook": [
+          "James Hook"
+        ],
+        "Monkey D. Luffy": [
+          "Luffy"
+        ],
+        "Captain Kidd": [
+          "William Kidd"
+        ],
+        "Calico Jack": [
+          "Jack Rackham"
+        ],
+        "Henry Morgan": [
+          "Captain Morgan"
+        ],
+        "Bartholomew Roberts": [
+          "Black Bart"
+        ],
+        "Hector Barbossa": [
+          "Barbossa",
+          "Captain Barbossa"
+        ],
+        "Samuel Bellamy": [
+          "Black Sam Bellamy",
+          "Black Sam"
+        ],
+        "Grace O'Malley": [
+          "Gráinne Mhaol"
+        ],
+        "Barbarossa": [
+          "Hayreddin Barbarossa"
+        ],
+        "Smee": [
+          "Mr. Smee"
+        ],
+        "Roronoa Zoro": [
+          "Zoro"
+        ],
+        "Ching Shih": [
+          "Zheng Yi Sao",
+          "Cheng I Sao"
+        ],
+        "Francis Drake": [
+          "Sir Francis Drake"
+        ]
+      }
+    },
+    {
+      "slug": "empire",
+      "text": "Name an empire from history",
+      "difficulty": 2,
+      "gem": "Srivijaya",
+      "redHerrings": [
+        "Holy Roman Empire"
+      ],
+      "tiers": {
+        "plankton": [
+          "Roman Empire",
+          "Ottoman Empire",
+          "British Empire",
+          "Mongol Empire",
+          "Persian Empire"
+        ],
+        "shoal": [
+          "Byzantine Empire",
+          "Aztec Empire",
+          "Inca Empire",
+          "Spanish Empire",
+          "Russian Empire",
+          "Mughal Empire",
+          "French Empire",
+          "Macedonian Empire",
+          "Austro-Hungarian Empire",
+          "Empire of Japan"
+        ],
+        "rare_catch": [
+          "German Empire",
+          "Portuguese Empire",
+          "Dutch Empire",
+          "Qing dynasty",
+          "Han dynasty",
+          "Ming dynasty",
+          "Mali Empire",
+          "Carthaginian Empire",
+          "Maurya Empire",
+          "Gupta Empire",
+          "Abbasid Caliphate",
+          "Umayyad Caliphate",
+          "Babylonian Empire",
+          "Assyrian Empire",
+          "Carolingian Empire",
+          "Khmer Empire",
+          "Ethiopian Empire",
+          "Songhai Empire",
+          "Ghana Empire"
+        ],
+        "deep_cut": [
+          "Sasanian Empire",
+          "Parthian Empire",
+          "Seleucid Empire",
+          "Ptolemaic Kingdom",
+          "Hittite Empire",
+          "Akkadian Empire",
+          "Tang dynasty",
+          "Song dynasty",
+          "Yuan dynasty",
+          "Timurid Empire",
+          "Safavid Empire",
+          "Golden Horde",
+          "Kievan Rus'",
+          "Vijayanagara Empire",
+          "Chola Empire",
+          "Majapahit",
+          "Benin Empire",
+          "Kanem-Bornu Empire",
+          "Oyo Empire",
+          "Zulu Kingdom",
+          "Comanche Empire",
+          "Toltec Empire",
+          "Wari Empire",
+          "Empire of Brazil",
+          "Seljuk Empire",
+          "Kushan Empire",
+          "Hunnic Empire",
+          "Swedish Empire"
+        ]
+      },
+      "aliases": {
+        "Roman Empire": [
+          "Rome",
+          "Romans",
+          "Ancient Rome"
+        ],
+        "Ottoman Empire": [
+          "Ottomans"
+        ],
+        "Mongol Empire": [
+          "Mongols"
+        ],
+        "Persian Empire": [
+          "Persia",
+          "Achaemenid Empire"
+        ],
+        "Byzantine Empire": [
+          "Byzantium",
+          "Eastern Roman Empire"
+        ],
+        "Aztec Empire": [
+          "Aztecs"
+        ],
+        "Inca Empire": [
+          "Incas",
+          "Inca"
+        ],
+        "Macedonian Empire": [
+          "Empire of Alexander the Great"
+        ],
+        "Austro-Hungarian Empire": [
+          "Austria-Hungary"
+        ],
+        "Empire of Japan": [
+          "Japanese Empire",
+          "Imperial Japan"
+        ],
+        "French Empire": [
+          "Napoleonic Empire"
+        ]
+      }
+    },
+    {
+      "slug": "famous-ship",
+      "text": "Name a famous ship, real or fictional",
+      "difficulty": 2,
+      "gem": "Carpathia",
+      "redHerrings": [
+        "Flying Dutchman"
+      ],
+      "tiers": {
+        "plankton": [
+          "Titanic",
+          "Mayflower",
+          "Santa María",
+          "Black Pearl",
+          "Noah's Ark"
+        ],
+        "shoal": [
+          "Lusitania",
+          "USS Constitution",
+          "Queen Mary",
+          "HMS Victory",
+          "Bismarck",
+          "USS Arizona",
+          "Niña",
+          "Pinta",
+          "Edmund Fitzgerald",
+          "HMS Beagle"
+        ],
+        "rare_catch": [
+          "Endurance",
+          "Mary Rose",
+          "Cutty Sark",
+          "Yamato",
+          "USS Missouri",
+          "USS Enterprise",
+          "Mary Celeste",
+          "Andrea Doria",
+          "Bounty",
+          "Kon-Tiki",
+          "Golden Hind",
+          "Vasa",
+          "Argo",
+          "Pequod",
+          "Nautilus",
+          "Queen Anne's Revenge",
+          "Endeavour",
+          "Calypso",
+          "Exxon Valdez",
+          "Costa Concordia",
+          "Britannic",
+          "USS Monitor"
+        ],
+        "deep_cut": [
+          "HMS Erebus",
+          "HMS Terror",
+          "Batavia",
+          "Whydah",
+          "Essex",
+          "La Amistad",
+          "Bluenose",
+          "Potemkin",
+          "Admiral Graf Spee",
+          "Tirpitz",
+          "HMS Hood",
+          "USS Indianapolis",
+          "HMS Dreadnought",
+          "H. L. Hunley",
+          "Kursk",
+          "Wilhelm Gustloff",
+          "Empress of Ireland",
+          "Sultana",
+          "Great Eastern",
+          "Queen Elizabeth 2",
+          "Hispaniola",
+          "Dawn Treader",
+          "Going Merry",
+          "Thousand Sunny",
+          "Jolly Roger",
+          "Orca",
+          "CSS Virginia"
+        ]
+      },
+      "aliases": {
+        "Titanic": [
+          "RMS Titanic"
+        ],
+        "Lusitania": [
+          "RMS Lusitania"
+        ],
+        "USS Constitution": [
+          "Old Ironsides"
+        ],
+        "Queen Mary": [
+          "RMS Queen Mary"
+        ],
+        "Bismarck": [
+          "Battleship Bismarck"
+        ],
+        "Edmund Fitzgerald": [
+          "SS Edmund Fitzgerald"
+        ],
+        "Bounty": [
+          "HMS Bounty"
+        ],
+        "USS Monitor": [
+          "Monitor"
+        ],
+        "CSS Virginia": [
+          "Merrimack"
+        ],
+        "USS Indianapolis": [
+          "Indianapolis"
+        ],
+        "Potemkin": [
+          "Battleship Potemkin"
+        ],
+        "HMS Hood": [
+          "Hood"
+        ],
+        "La Amistad": [
+          "Amistad"
+        ],
+        "Queen Elizabeth 2": [
+          "QE2"
+        ],
+        "Noah's Ark": [
+          "Ark"
+        ]
+      }
+    }
+  ]
+}

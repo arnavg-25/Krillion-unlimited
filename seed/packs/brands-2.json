@@ -1,0 +1,1029 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "soda",
+      "text": "Name a soda or soft drink",
+      "difficulty": 1,
+      "gem": "Moxie",
+      "redHerrings": [
+        "Crystal Pepsi"
+      ],
+      "tiers": {
+        "plankton": [
+          "Coca-Cola",
+          "Pepsi",
+          "Sprite",
+          "Dr Pepper",
+          "Mountain Dew"
+        ],
+        "shoal": [
+          "Fanta",
+          "7 Up",
+          "A&W",
+          "Canada Dry",
+          "Sunkist",
+          "Diet Coke",
+          "Coke Zero",
+          "Barq's",
+          "Schweppes",
+          "Crush"
+        ],
+        "rare_catch": [
+          "Mug",
+          "Fresca",
+          "Squirt",
+          "Sierra Mist",
+          "Starry",
+          "Mello Yello",
+          "Big Red",
+          "Cheerwine",
+          "Vernors",
+          "Jarritos",
+          "Irn-Bru",
+          "Shasta",
+          "Faygo",
+          "RC Cola",
+          "Pepsi Max",
+          "Diet Pepsi",
+          "Olipop",
+          "Poppi",
+          "Sun Drop",
+          "Surge",
+          "Orangina",
+          "San Pellegrino",
+          "Inca Kola",
+          "Guaraná Antarctica"
+        ],
+        "deep_cut": [
+          "Ale-8-One",
+          "Dr Brown's",
+          "Jones Soda",
+          "Bundaberg",
+          "Lilt",
+          "Tizer",
+          "Vimto",
+          "Thums Up",
+          "Limca",
+          "Mirinda",
+          "Ramune",
+          "Kas",
+          "Cockta",
+          "Almdudler",
+          "Club-Mate",
+          "Afri-Cola",
+          "IBC",
+          "Stewart's",
+          "Boylan",
+          "Reed's",
+          "Zevia",
+          "Cel-Ray",
+          "Bubble Up",
+          "Tab"
+        ]
+      },
+      "aliases": {
+        "Coca-Cola": [
+          "Coke"
+        ],
+        "7 Up": [
+          "Seven Up"
+        ],
+        "Dr Pepper": [
+          "Doctor Pepper"
+        ],
+        "Mountain Dew": [
+          "Mtn Dew"
+        ],
+        "A&W": [
+          "A&W Root Beer"
+        ],
+        "Coke Zero": [
+          "Coca-Cola Zero"
+        ]
+      }
+    },
+    {
+      "slug": "clothing-brand",
+      "text": "Name a clothing brand",
+      "difficulty": 1,
+      "gem": "Helly Hansen",
+      "redHerrings": [
+        "Supreme"
+      ],
+      "tiers": {
+        "plankton": [
+          "Nike",
+          "Adidas",
+          "Gucci",
+          "H&M",
+          "Zara"
+        ],
+        "shoal": [
+          "Levi's",
+          "Gap",
+          "Uniqlo",
+          "Old Navy",
+          "Ralph Lauren",
+          "Tommy Hilfiger",
+          "Calvin Klein",
+          "Under Armour",
+          "Lululemon",
+          "The North Face"
+        ],
+        "rare_catch": [
+          "Abercrombie & Fitch",
+          "American Eagle",
+          "Hollister",
+          "Patagonia",
+          "Champion",
+          "Puma",
+          "Shein",
+          "Forever 21",
+          "Banana Republic",
+          "J.Crew",
+          "Lacoste",
+          "Hugo Boss",
+          "Burberry",
+          "Louis Vuitton",
+          "Prada",
+          "Versace",
+          "Carhartt",
+          "Columbia",
+          "Fila",
+          "Urban Outfitters",
+          "Aritzia",
+          "Skims",
+          "Fashion Nova",
+          "Primark"
+        ],
+        "deep_cut": [
+          "Stüssy",
+          "Off-White",
+          "Palace",
+          "Bape",
+          "Kith",
+          "Fear of God",
+          "Aimé Leon Dore",
+          "Brooks Brothers",
+          "Fred Perry",
+          "Barbour",
+          "Arc'teryx",
+          "Quiksilver",
+          "Billabong",
+          "Rip Curl",
+          "O'Neill",
+          "Volcom",
+          "Hurley",
+          "Vans",
+          "Dickies",
+          "Wrangler",
+          "Lee",
+          "Guess",
+          "Diesel",
+          "Express",
+          "Everlane",
+          "Madewell",
+          "Free People",
+          "Mango"
+        ]
+      },
+      "aliases": {
+        "Levi's": [
+          "Levi Strauss"
+        ],
+        "Abercrombie & Fitch": [
+          "Abercrombie"
+        ],
+        "Ralph Lauren": [
+          "Polo Ralph Lauren",
+          "Polo"
+        ],
+        "Calvin Klein": [
+          "CK"
+        ],
+        "Bape": [
+          "A Bathing Ape"
+        ]
+      }
+    },
+    {
+      "slug": "tech-company",
+      "text": "Name a tech company",
+      "difficulty": 1,
+      "gem": "Fairchild Semiconductor",
+      "redHerrings": [
+        "Palantir"
+      ],
+      "tiers": {
+        "plankton": [
+          "Apple",
+          "Google",
+          "Microsoft",
+          "Amazon",
+          "Meta"
+        ],
+        "shoal": [
+          "Samsung",
+          "Tesla",
+          "Netflix",
+          "Nvidia",
+          "IBM",
+          "Intel",
+          "Sony",
+          "Dell",
+          "HP",
+          "OpenAI"
+        ],
+        "rare_catch": [
+          "Oracle",
+          "Adobe",
+          "Salesforce",
+          "Cisco",
+          "AMD",
+          "Qualcomm",
+          "Uber",
+          "Airbnb",
+          "Spotify",
+          "Twitter",
+          "Snap",
+          "PayPal",
+          "Lenovo",
+          "Huawei",
+          "Xiaomi",
+          "Alibaba",
+          "Tencent",
+          "Anthropic",
+          "ByteDance",
+          "Zoom",
+          "Dropbox",
+          "Lyft",
+          "Shopify",
+          "Stripe",
+          "SpaceX",
+          "Yahoo"
+        ],
+        "deep_cut": [
+          "ASML",
+          "TSMC",
+          "Arm",
+          "SAP",
+          "Infosys",
+          "Atlassian",
+          "Slack",
+          "Figma",
+          "Canva",
+          "Notion",
+          "Databricks",
+          "Snowflake",
+          "ServiceNow",
+          "Workday",
+          "VMware",
+          "Broadcom",
+          "Micron",
+          "Logitech",
+          "Razer",
+          "Garmin",
+          "Fitbit",
+          "Xerox",
+          "Kodak",
+          "Nokia",
+          "Ericsson",
+          "BlackBerry",
+          "Motorola",
+          "Commodore"
+        ]
+      },
+      "aliases": {
+        "Google": [
+          "Alphabet"
+        ],
+        "Meta": [
+          "Facebook"
+        ],
+        "Twitter": [
+          "X"
+        ],
+        "HP": [
+          "Hewlett-Packard"
+        ],
+        "ByteDance": [
+          "TikTok"
+        ],
+        "Snap": [
+          "Snapchat"
+        ]
+      }
+    },
+    {
+      "slug": "sneaker-brand",
+      "text": "Name a sneaker brand",
+      "difficulty": 2,
+      "gem": "Sperry",
+      "redHerrings": [
+        "Yeezy"
+      ],
+      "tiers": {
+        "plankton": [
+          "Nike",
+          "Adidas",
+          "Converse",
+          "Vans",
+          "New Balance"
+        ],
+        "shoal": [
+          "Puma",
+          "Reebok",
+          "Jordan",
+          "Asics",
+          "Skechers",
+          "Under Armour",
+          "Hoka",
+          "On",
+          "Fila",
+          "Allbirds"
+        ],
+        "rare_catch": [
+          "Brooks",
+          "Saucony",
+          "Mizuno",
+          "K-Swiss",
+          "Le Coq Sportif",
+          "Diadora",
+          "Onitsuka Tiger",
+          "Salomon",
+          "Veja",
+          "Golden Goose",
+          "Common Projects",
+          "Keds",
+          "Heelys",
+          "LA Gear",
+          "British Knights",
+          "Etnies",
+          "DC Shoes",
+          "Supra",
+          "Steve Madden"
+        ],
+        "deep_cut": [
+          "Karhu",
+          "Hi-Tec",
+          "Kappa",
+          "Lotto",
+          "Ellesse",
+          "Umbro",
+          "Li-Ning",
+          "Anta",
+          "Peak",
+          "Xtep",
+          "361 Degrees",
+          "AND1",
+          "Starbury",
+          "Pony",
+          "Pro-Keds",
+          "Gola",
+          "Hummel",
+          "Merrell",
+          "Altra",
+          "Inov-8",
+          "APL",
+          "Ewing Athletics"
+        ]
+      },
+      "aliases": {
+        "Jordan": [
+          "Air Jordan"
+        ],
+        "On": [
+          "On Running",
+          "On Cloud"
+        ],
+        "New Balance": [
+          "NB"
+        ],
+        "Converse": [
+          "Chuck Taylor",
+          "Chucks"
+        ],
+        "Sperry": [
+          "Sperry Top-Sider"
+        ]
+      }
+    },
+    {
+      "slug": "social-media",
+      "text": "Name a social media app",
+      "difficulty": 1,
+      "gem": "Friendster",
+      "redHerrings": [
+        "Vine"
+      ],
+      "tiers": {
+        "plankton": [
+          "Instagram",
+          "TikTok",
+          "Facebook",
+          "Snapchat",
+          "Twitter"
+        ],
+        "shoal": [
+          "YouTube",
+          "Reddit",
+          "Pinterest",
+          "LinkedIn",
+          "Discord",
+          "WhatsApp",
+          "BeReal",
+          "Threads",
+          "Tumblr",
+          "Twitch"
+        ],
+        "rare_catch": [
+          "Bluesky",
+          "MySpace",
+          "WeChat",
+          "Telegram",
+          "Messenger",
+          "Quora",
+          "Flickr",
+          "Clubhouse",
+          "Strava",
+          "Letterboxd",
+          "Goodreads",
+          "Nextdoor",
+          "Yik Yak",
+          "Mastodon",
+          "Weibo",
+          "Douyin",
+          "Kik",
+          "Line",
+          "GroupMe"
+        ],
+        "deep_cut": [
+          "Orkut",
+          "Bebo",
+          "Xanga",
+          "LiveJournal",
+          "Google+",
+          "Path",
+          "Periscope",
+          "Musical.ly",
+          "Ask.fm",
+          "Peach",
+          "Ello",
+          "Parler",
+          "Truth Social",
+          "Lemon8",
+          "Fizz",
+          "Gas",
+          "Poparazzi",
+          "Dispo",
+          "VSCO",
+          "Substack",
+          "Medium",
+          "Patreon",
+          "Cameo",
+          "Vero",
+          "Plurk"
+        ]
+      },
+      "aliases": {
+        "Twitter": [
+          "X"
+        ],
+        "Facebook": [
+          "FB"
+        ],
+        "Instagram": [
+          "Insta",
+          "IG"
+        ],
+        "Google+": [
+          "Google Plus"
+        ],
+        "Messenger": [
+          "Facebook Messenger"
+        ]
+      }
+    },
+    {
+      "slug": "airline",
+      "text": "Name an airline",
+      "difficulty": 2,
+      "gem": "Pan Am",
+      "redHerrings": [
+        "Virgin Atlantic"
+      ],
+      "tiers": {
+        "plankton": [
+          "Delta",
+          "American Airlines",
+          "United Airlines",
+          "Southwest",
+          "Emirates"
+        ],
+        "shoal": [
+          "JetBlue",
+          "Spirit",
+          "British Airways",
+          "Lufthansa",
+          "Alaska Airlines",
+          "Air France",
+          "Qatar Airways",
+          "Ryanair",
+          "Frontier",
+          "Singapore Airlines"
+        ],
+        "rare_catch": [
+          "Air Canada",
+          "KLM",
+          "Turkish Airlines",
+          "Etihad",
+          "Cathay Pacific",
+          "Qantas",
+          "easyJet",
+          "Hawaiian Airlines",
+          "Japan Airlines",
+          "ANA",
+          "Korean Air",
+          "Aer Lingus",
+          "Allegiant",
+          "Sun Country",
+          "Air India",
+          "Iberia",
+          "Swiss",
+          "Aeroméxico",
+          "Avianca",
+          "LATAM",
+          "WestJet",
+          "Virgin Australia"
+        ],
+        "deep_cut": [
+          "Icelandair",
+          "Finnair",
+          "SAS",
+          "TAP Air Portugal",
+          "Ethiopian Airlines",
+          "EgyptAir",
+          "Kenya Airways",
+          "Royal Air Maroc",
+          "Air New Zealand",
+          "Fiji Airways",
+          "Thai Airways",
+          "Vietnam Airlines",
+          "Garuda Indonesia",
+          "Philippine Airlines",
+          "EVA Air",
+          "China Airlines",
+          "China Southern",
+          "Air China",
+          "IndiGo",
+          "Wizz Air",
+          "Norwegian",
+          "Breeze Airways",
+          "TWA"
+        ]
+      },
+      "aliases": {
+        "Delta": [
+          "Delta Air Lines"
+        ],
+        "American Airlines": [
+          "American"
+        ],
+        "United Airlines": [
+          "United"
+        ],
+        "Southwest": [
+          "Southwest Airlines"
+        ],
+        "Spirit": [
+          "Spirit Airlines"
+        ],
+        "Alaska Airlines": [
+          "Alaska"
+        ],
+        "Frontier": [
+          "Frontier Airlines"
+        ],
+        "Pan Am": [
+          "Pan American"
+        ],
+        "ANA": [
+          "All Nippon Airways"
+        ],
+        "TWA": [
+          "Trans World Airlines"
+        ]
+      }
+    },
+    {
+      "slug": "beer-brand",
+      "text": "Name a beer brand",
+      "difficulty": 2,
+      "gem": "Kona Big Wave",
+      "redHerrings": [
+        "Pabst Blue Ribbon"
+      ],
+      "tiers": {
+        "plankton": [
+          "Budweiser",
+          "Corona",
+          "Heineken",
+          "Coors Light",
+          "Bud Light"
+        ],
+        "shoal": [
+          "Miller Lite",
+          "Guinness",
+          "Stella Artois",
+          "Modelo",
+          "Michelob Ultra",
+          "Blue Moon",
+          "Busch",
+          "Natural Light",
+          "Dos Equis",
+          "Samuel Adams"
+        ],
+        "rare_catch": [
+          "Pacifico",
+          "Yuengling",
+          "Sapporo",
+          "Asahi",
+          "Kirin",
+          "Tsingtao",
+          "Peroni",
+          "Beck's",
+          "Carlsberg",
+          "Foster's",
+          "Labatt",
+          "Molson",
+          "Keystone Light",
+          "Rolling Rock",
+          "Shiner Bock",
+          "Sierra Nevada",
+          "Lagunitas",
+          "Goose Island",
+          "Fat Tire",
+          "Tecate",
+          "Coors Banquet"
+        ],
+        "deep_cut": [
+          "Hoegaarden",
+          "Leffe",
+          "Chimay",
+          "Duvel",
+          "Delirium",
+          "Paulaner",
+          "Weihenstephaner",
+          "Spaten",
+          "Pilsner Urquell",
+          "Kronenbourg",
+          "San Miguel",
+          "Singha",
+          "Chang",
+          "Tiger",
+          "Kingfisher",
+          "Red Stripe",
+          "Dogfish Head",
+          "Founders",
+          "Bell's",
+          "Allagash",
+          "Brooklyn Lager",
+          "Anchor Steam",
+          "Victoria",
+          "Sol",
+          "Estrella Damm",
+          "Mahou",
+          "Efes",
+          "Castle Lager"
+        ]
+      },
+      "aliases": {
+        "Pabst Blue Ribbon": [
+          "PBR",
+          "Pabst"
+        ],
+        "Natural Light": [
+          "Natty Light",
+          "Natty"
+        ],
+        "Samuel Adams": [
+          "Sam Adams"
+        ],
+        "Michelob Ultra": [
+          "Mich Ultra"
+        ],
+        "Modelo": [
+          "Modelo Especial"
+        ],
+        "Keystone Light": [
+          "Keystone"
+        ]
+      }
+    },
+    {
+      "slug": "toy-brand",
+      "text": "Name a toy brand",
+      "difficulty": 2,
+      "gem": "Sea-Monkeys",
+      "redHerrings": [
+        "Furby"
+      ],
+      "tiers": {
+        "plankton": [
+          "Lego",
+          "Barbie",
+          "Hot Wheels",
+          "Mattel",
+          "Hasbro"
+        ],
+        "shoal": [
+          "Nerf",
+          "Fisher-Price",
+          "Play-Doh",
+          "Beanie Babies",
+          "Playmobil",
+          "Funko",
+          "Little Tikes",
+          "Crayola",
+          "Polly Pocket",
+          "Tamagotchi",
+          "American Girl"
+        ],
+        "rare_catch": [
+          "Melissa & Doug",
+          "VTech",
+          "LeapFrog",
+          "Bratz",
+          "Matchbox",
+          "Tonka",
+          "Lincoln Logs",
+          "K'Nex",
+          "Mega Bloks",
+          "Hatchimals",
+          "L.O.L. Surprise!",
+          "Squishmallows",
+          "My Little Pony",
+          "Transformers",
+          "G.I. Joe",
+          "Care Bears",
+          "Cabbage Patch Kids",
+          "Radio Flyer",
+          "Slinky",
+          "Etch A Sketch",
+          "Magna-Tiles",
+          "Spin Master"
+        ],
+        "deep_cut": [
+          "Bandai",
+          "Takara Tomy",
+          "Ty",
+          "Jakks Pacific",
+          "MGA Entertainment",
+          "Kenner",
+          "Tyco",
+          "Galoob",
+          "Micro Machines",
+          "Lite-Brite",
+          "Easy-Bake Oven",
+          "Spirograph",
+          "View-Master",
+          "Erector Set",
+          "Meccano",
+          "Hornby",
+          "Lionel",
+          "Brio",
+          "Schleich",
+          "Sylvanian Families",
+          "Steiff",
+          "Shopkins",
+          "Zhu Zhu Pets",
+          "Webkinz",
+          "Bop It",
+          "Koosh"
+        ]
+      },
+      "aliases": {
+        "Play-Doh": [
+          "Playdough"
+        ],
+        "Sylvanian Families": [
+          "Calico Critters"
+        ],
+        "Sea-Monkeys": [
+          "Sea Monkey"
+        ]
+      }
+    },
+    {
+      "slug": "supermarket",
+      "text": "Name a supermarket chain",
+      "difficulty": 2,
+      "gem": "Market Basket",
+      "redHerrings": [
+        "Piggly Wiggly"
+      ],
+      "tiers": {
+        "plankton": [
+          "Walmart",
+          "Costco",
+          "Kroger",
+          "Trader Joe's",
+          "Whole Foods"
+        ],
+        "shoal": [
+          "Target",
+          "Aldi",
+          "Publix",
+          "Safeway",
+          "H-E-B",
+          "Wegmans",
+          "Sprouts",
+          "Albertsons",
+          "Sam's Club",
+          "Food Lion",
+          "Meijer"
+        ],
+        "rare_catch": [
+          "Stop & Shop",
+          "Giant",
+          "ShopRite",
+          "Hy-Vee",
+          "Winn-Dixie",
+          "Harris Teeter",
+          "Ralphs",
+          "Vons",
+          "Fred Meyer",
+          "King Soopers",
+          "Jewel-Osco",
+          "Lidl",
+          "Tesco",
+          "Sainsbury's",
+          "Save Mart",
+          "WinCo",
+          "Smart & Final",
+          "Food 4 Less",
+          "Erewhon"
+        ],
+        "deep_cut": [
+          "Asda",
+          "Morrisons",
+          "Waitrose",
+          "Co-op",
+          "Marks & Spencer",
+          "Iceland",
+          "Carrefour",
+          "Auchan",
+          "Edeka",
+          "Rewe",
+          "Mercadona",
+          "Woolworths",
+          "Coles",
+          "Loblaws",
+          "Sobeys",
+          "No Frills",
+          "Stater Bros",
+          "Ingles",
+          "Weis",
+          "Giant Eagle",
+          "Schnucks",
+          "Dierbergs",
+          "Lowes Foods",
+          "Grocery Outlet",
+          "99 Ranch",
+          "H Mart",
+          "Fairway"
+        ]
+      },
+      "aliases": {
+        "Trader Joe's": [
+          "TJ's"
+        ],
+        "Whole Foods": [
+          "Whole Foods Market"
+        ],
+        "Marks & Spencer": [
+          "M&S"
+        ],
+        "Jewel-Osco": [
+          "Jewel"
+        ]
+      }
+    },
+    {
+      "slug": "luxury-brand",
+      "text": "Name a luxury brand",
+      "difficulty": 2,
+      "gem": "Riva",
+      "redHerrings": [
+        "Hermès"
+      ],
+      "tiers": {
+        "plankton": [
+          "Gucci",
+          "Louis Vuitton",
+          "Chanel",
+          "Prada",
+          "Rolex"
+        ],
+        "shoal": [
+          "Dior",
+          "Versace",
+          "Balenciaga",
+          "Burberry",
+          "Cartier",
+          "Tiffany & Co.",
+          "Fendi",
+          "Givenchy",
+          "Saint Laurent",
+          "Armani"
+        ],
+        "rare_catch": [
+          "Valentino",
+          "Dolce & Gabbana",
+          "Bottega Veneta",
+          "Celine",
+          "Loewe",
+          "Moncler",
+          "Tom Ford",
+          "Michael Kors",
+          "Coach",
+          "Kate Spade",
+          "Ferrari",
+          "Lamborghini",
+          "Rolls-Royce",
+          "Bentley",
+          "Omega",
+          "Patek Philippe",
+          "Bulgari",
+          "Van Cleef & Arpels",
+          "Christian Louboutin",
+          "Jimmy Choo",
+          "Miu Miu"
+        ],
+        "deep_cut": [
+          "Audemars Piguet",
+          "Richard Mille",
+          "Vacheron Constantin",
+          "Chopard",
+          "Graff",
+          "Harry Winston",
+          "Brioni",
+          "Zegna",
+          "Loro Piana",
+          "Brunello Cucinelli",
+          "Berluti",
+          "Goyard",
+          "Delvaux",
+          "Alexander McQueen",
+          "Vivienne Westwood",
+          "Stella McCartney",
+          "Maison Margiela",
+          "Rick Owens",
+          "The Row",
+          "Aston Martin",
+          "Maybach",
+          "Bugatti",
+          "Krug",
+          "Dom Pérignon",
+          "Baccarat",
+          "Lalique",
+          "Montblanc",
+          "Hublot",
+          "TAG Heuer"
+        ]
+      },
+      "aliases": {
+        "Louis Vuitton": [
+          "LV"
+        ],
+        "Tiffany & Co.": [
+          "Tiffany"
+        ],
+        "Saint Laurent": [
+          "YSL",
+          "Yves Saint Laurent"
+        ],
+        "Dolce & Gabbana": [
+          "D&G"
+        ],
+        "Armani": [
+          "Giorgio Armani"
+        ],
+        "Bulgari": [
+          "Bvlgari"
+        ],
+        "Van Cleef & Arpels": [
+          "Van Cleef"
+        ],
+        "Christian Louboutin": [
+          "Louboutin"
+        ],
+        "Dior": [
+          "Christian Dior"
+        ]
+      }
+    }
+  ]
+}

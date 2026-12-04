@@ -1,0 +1,219 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "nintendo-game",
+      "text": "Name a game made by Nintendo",
+      "difficulty": 2,
+      "gem": "Steel Diver",
+      "redHerrings": [
+        "Pokémon"
+      ],
+      "tiers": {
+        "plankton": [
+          "Mario Kart",
+          "Super Smash Bros.",
+          "Animal Crossing",
+          "The Legend of Zelda",
+          "Super Mario Bros."
+        ],
+        "shoal": [
+          "Splatoon",
+          "Kirby",
+          "Metroid",
+          "Donkey Kong",
+          "Mario Party",
+          "Breath of the Wild",
+          "Tears of the Kingdom",
+          "Super Mario Odyssey",
+          "Wii Sports",
+          "Pikmin",
+          "Luigi's Mansion"
+        ],
+        "rare_catch": [
+          "Fire Emblem",
+          "Xenoblade Chronicles",
+          "Star Fox",
+          "F-Zero",
+          "EarthBound",
+          "Wii Fit",
+          "Brain Age",
+          "Nintendogs",
+          "Super Mario 64",
+          "Super Mario Galaxy",
+          "Paper Mario",
+          "Ocarina of Time",
+          "Duck Hunt",
+          "Punch-Out!!",
+          "Kid Icarus",
+          "Yoshi's Island",
+          "WarioWare",
+          "Tomodachi Life",
+          "Mario Tennis",
+          "Mario Golf",
+          "Ring Fit Adventure",
+          "Arms",
+          "Super Mario Bros. Wonder",
+          "Donkey Kong Bananza",
+          "Mario Kart World",
+          "Kirby and the Forgotten Land"
+        ],
+        "deep_cut": [
+          "Excitebike",
+          "Ice Climber",
+          "Balloon Fight",
+          "Wrecking Crew",
+          "Clu Clu Land",
+          "Mother 3",
+          "Pilotwings",
+          "Wave Race",
+          "Custom Robo",
+          "Advance Wars",
+          "Golden Sun",
+          "Rhythm Heaven",
+          "Chibi-Robo",
+          "Pushmo",
+          "Captain Toad: Treasure Tracker",
+          "1-2-Switch",
+          "Mario Paint",
+          "Picross",
+          "Dr. Mario",
+          "Endless Ocean"
+        ]
+      },
+      "aliases": {
+        "Super Smash Bros.": [
+          "Smash Bros",
+          "Smash"
+        ],
+        "The Legend of Zelda": [
+          "Zelda"
+        ],
+        "Super Mario Bros.": [
+          "Mario",
+          "Super Mario"
+        ],
+        "Breath of the Wild": [
+          "BOTW"
+        ],
+        "Tears of the Kingdom": [
+          "TOTK"
+        ],
+        "Captain Toad: Treasure Tracker": [
+          "Captain Toad"
+        ]
+      }
+    },
+    {
+      "slug": "indie-game",
+      "text": "Name an indie video game",
+      "difficulty": 2,
+      "gem": "Abzû",
+      "redHerrings": [
+        "Minecraft"
+      ],
+      "tiers": {
+        "plankton": [
+          "Stardew Valley",
+          "Hollow Knight",
+          "Undertale",
+          "Celeste",
+          "Among Us"
+        ],
+        "shoal": [
+          "Hades",
+          "Terraria",
+          "Cuphead",
+          "Shovel Knight",
+          "Dead Cells",
+          "The Binding of Isaac",
+          "Balatro",
+          "Lethal Company",
+          "Untitled Goose Game",
+          "Vampire Survivors",
+          "Slay the Spire",
+          "Hollow Knight: Silksong"
+        ],
+        "rare_catch": [
+          "Braid",
+          "Limbo",
+          "Inside",
+          "Fez",
+          "Super Meat Boy",
+          "Hotline Miami",
+          "Papers, Please",
+          "Inscryption",
+          "Outer Wilds",
+          "Disco Elysium",
+          "Return of the Obra Dinn",
+          "Night in the Woods",
+          "Oxenfree",
+          "Firewatch",
+          "Gris",
+          "Ori and the Blind Forest",
+          "Spiritfarer",
+          "A Short Hike",
+          "Hyper Light Drifter",
+          "Katana Zero",
+          "Tunic",
+          "Animal Well",
+          "Pizza Tower",
+          "Risk of Rain",
+          "Don't Starve",
+          "Subnautica",
+          "Dredge",
+          "Factorio",
+          "RimWorld",
+          "Valheim",
+          "Baba Is You",
+          "Cult of the Lamb",
+          "Dave the Diver"
+        ],
+        "deep_cut": [
+          "Cave Story",
+          "Spelunky",
+          "Thomas Was Alone",
+          "Gone Home",
+          "Journey",
+          "Superhot",
+          "Owlboy",
+          "Axiom Verge",
+          "Bastion",
+          "Transistor",
+          "Pyre",
+          "Kentucky Route Zero",
+          "What Remains of Edith Finch",
+          "The Stanley Parable",
+          "Moonlighter",
+          "Sea of Stars",
+          "Chicory",
+          "Unpacking",
+          "Venba",
+          "Cocoon",
+          "Tchia",
+          "Lil Gator Game",
+          "Blue Prince",
+          "Rain World",
+          "Noita",
+          "Loop Hero",
+          "Signalis"
+        ]
+      },
+      "aliases": {
+        "The Binding of Isaac": [
+          "Isaac"
+        ],
+        "Return of the Obra Dinn": [
+          "Obra Dinn"
+        ],
+        "Hollow Knight: Silksong": [
+          "Silksong"
+        ],
+        "Ori and the Blind Forest": [
+          "Ori"
+        ]
+      }
+    }
+  ]
+}

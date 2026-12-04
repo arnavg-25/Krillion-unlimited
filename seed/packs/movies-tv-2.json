@@ -1,0 +1,268 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "star-wars-character",
+      "text": "Name a Star Wars character",
+      "difficulty": 1,
+      "gem": "Admiral Ackbar",
+      "redHerrings": ["Jar Jar Binks", "Boba Fett"],
+      "tiers": {
+        "plankton": ["Luke Skywalker", "Darth Vader", "Han Solo", "Princess Leia", "Yoda"],
+        "shoal": ["Chewbacca", "Obi-Wan Kenobi", "R2-D2", "C-3PO", "Anakin Skywalker", "Emperor Palpatine", "Rey", "Kylo Ren", "Grogu", "The Mandalorian"],
+        "rare_catch": ["Lando Calrissian", "Darth Maul", "Padmé Amidala", "Count Dooku", "Mace Windu", "Qui-Gon Jinn", "Ahsoka Tano", "Finn", "Poe Dameron", "BB-8", "Jabba the Hutt", "General Grievous", "Jyn Erso", "Cassian Andor", "Wedge Antilles", "Greedo", "Captain Phasma"],
+        "deep_cut": ["Bossk", "IG-88", "Dengar", "Nien Nunb", "Wicket", "Bib Fortuna", "Max Rebo", "Salacious Crumb", "Grand Moff Tarkin", "Darth Plagueis", "Thrawn", "Hera Syndulla", "Ezra Bridger", "Kanan Jarrus", "Saw Gerrera", "Orson Krennic", "K-2SO", "Chirrut Îmwe", "Bo-Katan Kryze", "Cad Bane", "Asajj Ventress", "Watto", "Sebulba", "Lobot", "Porkins", "Biggs Darklighter", "Mon Mothma", "Moff Gideon"]
+      },
+      "aliases": {
+        "Luke Skywalker": ["Luke"],
+        "Darth Vader": ["Vader"],
+        "Han Solo": ["Han"],
+        "Princess Leia": ["Leia", "Leia Organa"],
+        "Chewbacca": ["Chewie"],
+        "Obi-Wan Kenobi": ["Obi-Wan", "Ben Kenobi"],
+        "R2-D2": ["R2"],
+        "Emperor Palpatine": ["Palpatine", "Darth Sidious"],
+        "Grogu": ["Baby Yoda"],
+        "The Mandalorian": ["Mando", "Din Djarin"],
+        "Anakin Skywalker": ["Anakin"],
+        "Kylo Ren": ["Ben Solo"],
+        "Padmé Amidala": ["Padme", "Queen Amidala"],
+        "Lando Calrissian": ["Lando"],
+        "Jabba the Hutt": ["Jabba"],
+        "Grand Moff Tarkin": ["Tarkin"],
+        "Admiral Ackbar": ["Ackbar"]
+      }
+    },
+    {
+      "slug": "harry-potter-character",
+      "text": "Name a Harry Potter character",
+      "difficulty": 1,
+      "gem": "Peeves",
+      "redHerrings": ["Neville Longbottom", "Dobby"],
+      "tiers": {
+        "plankton": ["Harry Potter", "Hermione Granger", "Ron Weasley", "Dumbledore", "Voldemort"],
+        "shoal": ["Snape", "Hagrid", "Draco Malfoy", "Sirius Black", "Ginny Weasley", "McGonagall", "Luna Lovegood", "Fred Weasley", "George Weasley", "Bellatrix Lestrange"],
+        "rare_catch": ["Dudley Dursley", "Cedric Diggory", "Lucius Malfoy", "Remus Lupin", "Hedwig", "Dolores Umbridge", "Molly Weasley", "Arthur Weasley", "Percy Weasley", "Cho Chang", "Gilderoy Lockhart", "Peter Pettigrew", "Vernon Dursley", "Petunia Dursley", "Nearly Headless Nick", "Kreacher", "Argus Filch", "Mad-Eye Moody", "Tonks"],
+        "deep_cut": ["Fawkes", "Crookshanks", "Scabbers", "Buckbeak", "Aragog", "Fluffy", "Griphook", "Ollivander", "Madam Pomfrey", "Professor Sprout", "Professor Flitwick", "Sybill Trelawney", "Horace Slughorn", "Seamus Finnigan", "Dean Thomas", "Lavender Brown", "Oliver Wood", "Viktor Krum", "Fleur Delacour", "Gellert Grindelwald", "Bill Weasley", "Charlie Weasley", "Rita Skeeter", "Cornelius Fudge", "Kingsley Shacklebolt", "Aberforth Dumbledore", "Winky", "Grawp", "Nagini", "Bathilda Bagshot"]
+      },
+      "aliases": {
+        "Harry Potter": ["Harry"],
+        "Hermione Granger": ["Hermione"],
+        "Ron Weasley": ["Ron"],
+        "Dumbledore": ["Albus Dumbledore"],
+        "Voldemort": ["Lord Voldemort", "Tom Riddle", "You-Know-Who"],
+        "Snape": ["Severus Snape"],
+        "Hagrid": ["Rubeus Hagrid"],
+        "McGonagall": ["Minerva McGonagall", "Professor McGonagall"],
+        "Draco Malfoy": ["Draco"],
+        "Sirius Black": ["Sirius"],
+        "Luna Lovegood": ["Luna"],
+        "Bellatrix Lestrange": ["Bellatrix"],
+        "Neville Longbottom": ["Neville"],
+        "Remus Lupin": ["Lupin"],
+        "Dolores Umbridge": ["Umbridge"],
+        "Peter Pettigrew": ["Wormtail"],
+        "Gilderoy Lockhart": ["Lockhart"],
+        "Argus Filch": ["Filch"],
+        "Mad-Eye Moody": ["Alastor Moody"],
+        "Tonks": ["Nymphadora Tonks"],
+        "Gellert Grindelwald": ["Grindelwald"],
+        "Nearly Headless Nick": ["Sir Nicholas"]
+      }
+    },
+    {
+      "slug": "horror-movie",
+      "text": "Name a horror movie",
+      "difficulty": 2,
+      "gem": "The Wicker Man",
+      "redHerrings": ["The Shining", "Hereditary"],
+      "tiers": {
+        "plankton": ["Halloween", "It", "The Exorcist", "Scream", "The Conjuring"],
+        "shoal": ["A Nightmare on Elm Street", "Friday the 13th", "Saw", "Get Out", "Paranormal Activity", "The Texas Chain Saw Massacre", "Annabelle", "The Ring", "Psycho", "Insidious"],
+        "rare_catch": ["Us", "A Quiet Place", "Midsommar", "The Babadook", "Sinister", "The Nun", "Child's Play", "Poltergeist", "Carrie", "The Blair Witch Project", "Jaws", "Alien", "The Thing", "Rosemary's Baby", "Final Destination", "The Grudge", "Smile", "Talk to Me", "Nope"],
+        "deep_cut": ["Suspiria", "The Descent", "It Follows", "The Witch", "Hellraiser", "Candyman", "The Evil Dead", "Night of the Living Dead", "Dawn of the Dead", "Martyrs", "Audition", "The Orphanage", "REC", "Train to Busan", "Ringu", "Let the Right One In", "The Cabin in the Woods", "Barbarian", "Pearl", "X", "Terrifier", "The Fly", "Session 9", "Jacob's Ladder", "The Others", "The Omen", "Sinners"]
+      },
+      "aliases": {
+        "The Blair Witch Project": ["Blair Witch"],
+        "Friday the 13th": ["Friday the Thirteenth"]
+      }
+    },
+    {
+      "slug": "best-picture-winner",
+      "text": "Name a Best Picture Oscar winner",
+      "difficulty": 3,
+      "gem": "Wings",
+      "redHerrings": ["Moonlight", "Shakespeare in Love"],
+      "tiers": {
+        "plankton": ["Titanic", "The Godfather", "Forrest Gump", "Gladiator", "Parasite"],
+        "shoal": ["Oppenheimer", "Schindler's List", "The Silence of the Lambs", "Braveheart", "The Lord of the Rings: The Return of the King", "Rocky", "Everything Everywhere All at Once", "The Departed", "Slumdog Millionaire", "Casablanca", "Gone with the Wind", "One Flew Over the Cuckoo's Nest"],
+        "rare_catch": ["The Sound of Music", "Ben-Hur", "Rain Man", "Chicago", "A Beautiful Mind", "American Beauty", "No Country for Old Men", "The King's Speech", "Argo", "12 Years a Slave", "Birdman", "Spotlight", "The Shape of Water", "Green Book", "Nomadland", "CODA", "Anora", "The Godfather Part II", "Dances with Wolves", "Unforgiven", "Lawrence of Arabia", "West Side Story", "Amadeus", "Platoon", "The Hurt Locker", "Crash", "Million Dollar Baby", "The Artist", "Annie Hall", "The Sting", "Midnight Cowboy", "The Deer Hunter", "Gandhi", "The English Patient", "My Fair Lady", "Out of Africa"],
+        "deep_cut": ["The Broadway Melody", "All Quiet on the Western Front", "Cimarron", "Grand Hotel", "Cavalcade", "It Happened One Night", "Mutiny on the Bounty", "The Great Ziegfeld", "The Life of Emile Zola", "You Can't Take It with You", "Rebecca", "How Green Was My Valley", "Mrs. Miniver", "Going My Way", "The Lost Weekend", "The Best Years of Our Lives", "Gentleman's Agreement", "Hamlet", "All the King's Men", "All About Eve", "An American in Paris", "The Greatest Show on Earth", "From Here to Eternity", "On the Waterfront", "Marty", "Around the World in 80 Days", "The Bridge on the River Kwai", "Gigi", "The Apartment", "Tom Jones", "A Man for All Seasons", "In the Heat of the Night", "Oliver!", "Patton", "The French Connection", "Kramer vs. Kramer", "Ordinary People", "Chariots of Fire", "Terms of Endearment", "The Last Emperor", "Driving Miss Daisy"]
+      },
+      "aliases": {
+        "The Lord of the Rings: The Return of the King": ["Return of the King", "Lord of the Rings"],
+        "Everything Everywhere All at Once": ["EEAAO", "Everything Everywhere"],
+        "One Flew Over the Cuckoo's Nest": ["Cuckoo's Nest"],
+        "The Godfather Part II": ["Godfather 2", "Godfather Part 2"],
+        "Around the World in 80 Days": ["Around the World in Eighty Days"],
+        "Kramer vs. Kramer": ["Kramer versus Kramer"]
+      }
+    },
+    {
+      "slug": "cartoon-show",
+      "text": "Name a cartoon TV show",
+      "difficulty": 1,
+      "gem": "Courage the Cowardly Dog",
+      "redHerrings": ["Avatar: The Last Airbender", "Rick and Morty"],
+      "tiers": {
+        "plankton": ["SpongeBob SquarePants", "The Simpsons", "Family Guy", "Tom and Jerry", "Scooby-Doo"],
+        "shoal": ["South Park", "Looney Tunes", "Phineas and Ferb", "Adventure Time", "Futurama", "Bob's Burgers", "Paw Patrol", "Peppa Pig", "Pokémon", "Teen Titans Go!"],
+        "rare_catch": ["Gravity Falls", "Regular Show", "The Powerpuff Girls", "Dexter's Laboratory", "Rugrats", "Hey Arnold!", "Arthur", "Bluey", "Steven Universe", "The Fairly OddParents", "Johnny Bravo", "Ed, Edd n Eddy", "King of the Hill", "BoJack Horseman", "The Flintstones", "The Jetsons", "Animaniacs", "DuckTales", "Batman: The Animated Series", "Teenage Mutant Ninja Turtles"],
+        "deep_cut": ["Samurai Jack", "Invader Zim", "Rocko's Modern Life", "The Ren & Stimpy Show", "Aqua Teen Hunger Force", "Daria", "Beavis and Butt-Head", "Over the Garden Wall", "Danny Phantom", "Kim Possible", "Recess", "Doug", "CatDog", "The Wild Thornberrys", "Codename: Kids Next Door", "Chowder", "The Amazing World of Gumball", "Star vs. the Forces of Evil", "Hilda", "Archer", "Big Mouth", "Gargoyles", "Tiny Toon Adventures", "Darkwing Duck", "ThunderCats", "He-Man", "Garfield and Friends", "Clarence", "Pinky and the Brain"]
+      },
+      "aliases": {
+        "SpongeBob SquarePants": ["SpongeBob"],
+        "Avatar: The Last Airbender": ["Avatar", "ATLA"],
+        "Teenage Mutant Ninja Turtles": ["TMNT", "Ninja Turtles"],
+        "Ed, Edd n Eddy": ["Ed Edd and Eddy"],
+        "Teen Titans Go!": ["Teen Titans"],
+        "The Ren & Stimpy Show": ["Ren and Stimpy"],
+        "Codename: Kids Next Door": ["Kids Next Door", "KND"],
+        "Batman: The Animated Series": ["Batman TAS"],
+        "The Amazing World of Gumball": ["Gumball"]
+      }
+    },
+    {
+      "slug": "simpsons-character",
+      "text": "Name a Simpsons character",
+      "difficulty": 2,
+      "gem": "Captain McCallister",
+      "redHerrings": ["Hans Moleman"],
+      "tiers": {
+        "plankton": ["Homer Simpson", "Bart Simpson", "Marge Simpson", "Lisa Simpson", "Maggie Simpson"],
+        "shoal": ["Mr. Burns", "Ned Flanders", "Krusty the Clown", "Milhouse", "Apu", "Moe Szyslak", "Smithers", "Chief Wiggum", "Ralph Wiggum", "Principal Skinner"],
+        "rare_catch": ["Barney Gumble", "Sideshow Bob", "Nelson Muntz", "Grampa Simpson", "Patty Bouvier", "Selma Bouvier", "Comic Book Guy", "Edna Krabappel", "Groundskeeper Willie", "Otto Mann", "Lenny Leonard", "Carl Carlson", "Martin Prince", "Itchy", "Scratchy", "Santa's Little Helper", "Snowball II", "Mayor Quimby", "Dr. Hibbert", "Kent Brockman", "Troy McClure"],
+        "deep_cut": ["Professor Frink", "Cletus", "Lionel Hutz", "Fat Tony", "Rainier Wolfcastle", "Bumblebee Man", "Dr. Nick", "Gil Gunderson", "Sideshow Mel", "Superintendent Chalmers", "Lunchlady Doris", "Jimbo Jones", "Kearney", "Dolph", "Sherri and Terri", "Todd Flanders", "Rod Flanders", "Maude Flanders", "Agnes Skinner", "Luann Van Houten", "Kirk Van Houten", "Reverend Lovejoy", "Helen Lovejoy", "Duffman", "Kang", "Kodos", "Blinky", "Squeaky-Voiced Teen", "Disco Stu"]
+      },
+      "aliases": {
+        "Homer Simpson": ["Homer"],
+        "Bart Simpson": ["Bart"],
+        "Marge Simpson": ["Marge"],
+        "Lisa Simpson": ["Lisa"],
+        "Maggie Simpson": ["Maggie"],
+        "Mr. Burns": ["Montgomery Burns", "Burns"],
+        "Ned Flanders": ["Flanders", "Ned"],
+        "Krusty the Clown": ["Krusty"],
+        "Milhouse": ["Milhouse Van Houten"],
+        "Moe Szyslak": ["Moe"],
+        "Smithers": ["Waylon Smithers"],
+        "Chief Wiggum": ["Clancy Wiggum"],
+        "Ralph Wiggum": ["Ralph"],
+        "Principal Skinner": ["Seymour Skinner", "Skinner"],
+        "Barney Gumble": ["Barney"],
+        "Nelson Muntz": ["Nelson"],
+        "Grampa Simpson": ["Abe Simpson", "Grandpa Simpson"],
+        "Edna Krabappel": ["Mrs. Krabappel"],
+        "Groundskeeper Willie": ["Willie"],
+        "Captain McCallister": ["Sea Captain"],
+        "Professor Frink": ["Frink"],
+        "Dr. Nick": ["Dr. Nick Riviera"],
+        "Hans Moleman": ["Moleman"]
+      }
+    },
+    {
+      "slug": "reality-show",
+      "text": "Name a reality TV show",
+      "difficulty": 2,
+      "gem": "Deadliest Catch",
+      "redHerrings": ["Love Island", "The Great British Bake Off"],
+      "tiers": {
+        "plankton": ["Survivor", "The Bachelor", "Big Brother", "American Idol", "The Voice"],
+        "shoal": ["Keeping Up with the Kardashians", "Jersey Shore", "The Real Housewives", "Shark Tank", "RuPaul's Drag Race", "The Amazing Race", "America's Got Talent", "Dancing with the Stars", "Hell's Kitchen", "The Bachelorette"],
+        "rare_catch": ["Kitchen Nightmares", "Below Deck", "Too Hot to Handle", "Love Is Blind", "Selling Sunset", "Queer Eye", "Project Runway", "Top Chef", "MasterChef", "The X Factor", "Vanderpump Rules", "Toddlers & Tiaras", "16 and Pregnant", "Teen Mom", "Duck Dynasty", "Pawn Stars", "Storage Wars", "The Hills", "The Osbournes", "Married at First Sight", "90 Day Fiancé"],
+        "deep_cut": ["Fear Factor", "The Apprentice", "Laguna Beach", "The Simple Life", "Flavor of Love", "Rock of Love", "The Real World", "Temptation Island", "Naked and Afraid", "Alone", "Ice Road Truckers", "Dog the Bounty Hunter", "Extreme Makeover: Home Edition", "Supernanny", "Wife Swap", "Hoarders", "Intervention", "My Super Sweet 16", "Pimp My Ride", "Cribs", "Catfish", "Nailed It!", "Floor Is Lava", "Physical: 100", "Beast Games", "The Circle", "Joe Millionaire", "Are You the One?"]
+      },
+      "aliases": {
+        "Keeping Up with the Kardashians": ["Kardashians", "KUWTK"],
+        "The Real Housewives": ["RHOBH"],
+        "America's Got Talent": ["AGT"],
+        "Dancing with the Stars": ["DWTS"],
+        "The Great British Bake Off": ["Great British Baking Show", "Bake Off", "GBBO"],
+        "RuPaul's Drag Race": ["Drag Race"],
+        "Extreme Makeover: Home Edition": ["Extreme Makeover"],
+        "Cribs": ["MTV Cribs"]
+      }
+    },
+    {
+      "slug": "movie-villain",
+      "text": "Name a famous movie villain",
+      "difficulty": 2,
+      "gem": "Ursula",
+      "redHerrings": ["The Joker", "Hannibal Lecter"],
+      "tiers": {
+        "plankton": ["Darth Vader", "Voldemort", "Thanos", "Freddy Krueger", "Scar"],
+        "shoal": ["Michael Myers", "Jason Voorhees", "Pennywise", "Norman Bates", "Loki", "Maleficent", "Jafar", "Cruella de Vil", "Chucky", "Ghostface", "Agent Smith", "Sauron"],
+        "rare_catch": ["Hans Gruber", "Anton Chigurh", "Nurse Ratched", "The Terminator", "Annie Wilkes", "Bane", "Magneto", "Green Goblin", "Lord Farquaad", "Gollum", "Jack Torrance", "Captain Hook", "Hades", "Gaston", "The Wicked Witch of the West", "Dr. Evil", "Biff Tannen", "Regina George", "Amy Dunne", "Leatherface", "Pinhead"],
+        "deep_cut": ["HAL 9000", "Gordon Gekko", "Frank Booth", "Alonzo Harris", "Amon Göth", "Bill the Butcher", "Keyser Söze", "Max Cady", "Hans Landa", "Cal Hockley", "Mrs. Danvers", "Harry Powell", "Goldfinger", "Blofeld", "Judge Doom", "Ivan Drago", "Count Olaf", "The Other Mother", "Lotso", "Syndrome", "Shere Khan", "Frollo", "Dr. Facilier", "Mother Gothel", "Hopper", "Randall Boggs", "Hela", "Killmonger", "Dolores Umbridge"]
+      },
+      "aliases": {
+        "Voldemort": ["Lord Voldemort"],
+        "Hannibal Lecter": ["Hannibal"],
+        "Freddy Krueger": ["Freddy"],
+        "Jason Voorhees": ["Jason"],
+        "Cruella de Vil": ["Cruella"],
+        "The Terminator": ["T-800"],
+        "The Wicked Witch of the West": ["Wicked Witch"],
+        "Biff Tannen": ["Biff"],
+        "Goldfinger": ["Auric Goldfinger"],
+        "Blofeld": ["Ernst Stavro Blofeld"],
+        "Amon Göth": ["Amon Goeth"],
+        "Lotso": ["Lots-o'-Huggin' Bear"],
+        "Frollo": ["Judge Frollo", "Claude Frollo"],
+        "Hans Landa": ["Colonel Landa"],
+        "HAL 9000": ["HAL"],
+        "Killmonger": ["Erik Killmonger"],
+        "Ursula": ["The Sea Witch"],
+        "Dolores Umbridge": ["Umbridge"],
+        "Gollum": ["Smeagol"]
+      }
+    },
+    {
+      "slug": "game-show",
+      "text": "Name a TV game show",
+      "difficulty": 2,
+      "gem": "Supermarket Sweep",
+      "redHerrings": ["Pointless", "Countdown"],
+      "tiers": {
+        "plankton": ["Jeopardy!", "Wheel of Fortune", "The Price Is Right", "Family Feud", "Who Wants to Be a Millionaire?"],
+        "shoal": ["Deal or No Deal", "The Chase", "Wipeout", "Are You Smarter than a 5th Grader?", "Let's Make a Deal", "Minute to Win It", "Hollywood Squares", "The Weakest Link", "Password", "Match Game"],
+        "rare_catch": ["Pyramid", "The Newlywed Game", "The Dating Game", "Press Your Luck", "Cash Cab", "Lingo", "Card Sharks", "Name That Tune", "Catchphrase", "Mastermind", "University Challenge", "Blockbusters", "Double Dare", "Legends of the Hidden Temple", "Distraction", "1 vs. 100", "Hole in the Wall", "Ninja Warrior"],
+        "deep_cut": ["The Crystal Maze", "Bullseye", "Takeshi's Castle", "Fort Boyard", "Total Wipeout", "The Cube", "Golden Balls", "Win Ben Stein's Money", "Remote Control", "Studs", "Russian Roulette", "Greed", "Twenty-One", "The $64,000 Question", "Concentration", "Sale of the Century", "Tic-Tac-Dough", "Chain Reaction", "The Wall", "Only Connect", "Eggheads", "Tipping Point", "Going for Gold", "3-2-1", "The Krypton Factor"]
+      },
+      "aliases": {
+        "Who Wants to Be a Millionaire?": ["Millionaire", "WWTBAM"],
+        "Are You Smarter than a 5th Grader?": ["Are You Smarter than a Fifth Grader"],
+        "Ninja Warrior": ["American Ninja Warrior", "Sasuke"],
+        "Takeshi's Castle": ["MXC"],
+        "1 vs. 100": ["One vs. 100"]
+      }
+    },
+    {
+      "slug": "tom-hanks-movie",
+      "text": "Name a Tom Hanks movie",
+      "difficulty": 2,
+      "gem": "Joe Versus the Volcano",
+      "redHerrings": ["Turner & Hooch", "The 'Burbs"],
+      "tiers": {
+        "plankton": ["Forrest Gump", "Cast Away", "Toy Story", "Saving Private Ryan", "The Green Mile"],
+        "shoal": ["Big", "Philadelphia", "Apollo 13", "Catch Me If You Can", "The Terminal", "The Polar Express", "You've Got Mail", "Sleepless in Seattle", "The Da Vinci Code", "Captain Phillips"],
+        "rare_catch": ["A League of Their Own", "Splash", "Elvis", "Sully", "Toy Story 2", "Toy Story 3", "Toy Story 4", "Road to Perdition", "Bridge of Spies", "The Post", "Angels & Demons", "Inferno", "A Man Called Otto", "Saving Mr. Banks", "Cloud Atlas", "Greyhound", "That Thing You Do!", "A Beautiful Day in the Neighborhood"],
+        "deep_cut": ["Bachelor Party", "The Money Pit", "Dragnet", "Punchline", "Nothing in Common", "Volunteers", "The Man with One Red Shoe", "The Bonfire of the Vanities", "The Ladykillers", "Charlie Wilson's War", "Larry Crowne", "Extremely Loud & Incredibly Close", "A Hologram for the King", "The Circle", "News of the World", "Finch", "Pinocchio", "Asteroid City", "Here", "Toy Story 5"]
+      },
+      "aliases": {
+        "Joe Versus the Volcano": ["Joe vs. the Volcano"]
+      }
+    }
+  ]
+}

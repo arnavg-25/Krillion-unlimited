@@ -1,0 +1,242 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "tool",
+      "text": "Name a tool",
+      "difficulty": 1,
+      "gem": "Marlinspike",
+      "redHerrings": [
+        "Swiss Army knife"
+      ],
+      "tiers": {
+        "plankton": [
+          "Hammer",
+          "Screwdriver",
+          "Wrench",
+          "Drill",
+          "Saw"
+        ],
+        "shoal": [
+          "Pliers",
+          "Tape measure",
+          "Level",
+          "Shovel",
+          "Rake",
+          "Chisel",
+          "Sandpaper",
+          "Crowbar",
+          "Ladder",
+          "Axe",
+          "Mallet"
+        ],
+        "rare_catch": [
+          "Hacksaw",
+          "Chainsaw",
+          "Circular saw",
+          "Jigsaw",
+          "Allen wrench",
+          "Socket wrench",
+          "Vise",
+          "Clamp",
+          "File",
+          "Utility knife",
+          "Stud finder",
+          "Staple gun",
+          "Nail gun",
+          "Soldering iron",
+          "Hoe",
+          "Trowel",
+          "Wheelbarrow",
+          "Pickaxe",
+          "Sledgehammer",
+          "Glue gun",
+          "Multimeter",
+          "Angle grinder",
+          "Sander"
+        ],
+        "deep_cut": [
+          "Awl",
+          "Adze",
+          "Hand plane",
+          "Spokeshave",
+          "Rasp",
+          "Mitre saw",
+          "Table saw",
+          "Band saw",
+          "Router",
+          "Lathe",
+          "Anvil",
+          "Bolt cutters",
+          "Pipe wrench",
+          "Torque wrench",
+          "Caulking gun",
+          "Putty knife",
+          "Wire stripper",
+          "Chalk line",
+          "Plumb bob",
+          "T-square",
+          "Speed square",
+          "Coping saw",
+          "Dremel",
+          "Impact driver",
+          "Heat gun",
+          "Pitchfork",
+          "Machete",
+          "Scythe",
+          "Sickle",
+          "Plunger"
+        ]
+      },
+      "aliases": {
+        "Tape measure": [
+          "Measuring tape"
+        ],
+        "Level": [
+          "Spirit level"
+        ],
+        "Allen wrench": [
+          "Hex key",
+          "Allen key"
+        ],
+        "Wrench": [
+          "Spanner"
+        ],
+        "Utility knife": [
+          "Box cutter",
+          "X-Acto knife"
+        ],
+        "Dremel": [
+          "Rotary tool"
+        ],
+        "Hand plane": [
+          "Plane"
+        ]
+      }
+    },
+    {
+      "slug": "boat",
+      "text": "Name a type of boat",
+      "difficulty": 2,
+      "gem": "Coracle",
+      "redHerrings": [
+        "Gondola"
+      ],
+      "tiers": {
+        "plankton": [
+          "Canoe",
+          "Kayak",
+          "Sailboat",
+          "Yacht",
+          "Cruise ship"
+        ],
+        "shoal": [
+          "Rowboat",
+          "Speedboat",
+          "Submarine",
+          "Ferry",
+          "Raft",
+          "Pontoon boat",
+          "Fishing boat",
+          "Tugboat",
+          "Jet ski",
+          "Paddleboat"
+        ],
+        "rare_catch": [
+          "Catamaran",
+          "Houseboat",
+          "Barge",
+          "Aircraft carrier",
+          "Battleship",
+          "Pirate ship",
+          "Steamboat",
+          "Lifeboat",
+          "Dinghy",
+          "Trawler",
+          "Tanker",
+          "Container ship",
+          "Ocean liner",
+          "Destroyer",
+          "Viking longship",
+          "Schooner",
+          "Junk",
+          "Dragon boat",
+          "Airboat",
+          "Hovercraft",
+          "Trireme",
+          "Galleon",
+          "Clipper"
+        ],
+        "deep_cut": [
+          "Sampan",
+          "Dhow",
+          "Felucca",
+          "Outrigger canoe",
+          "Umiak",
+          "Pirogue",
+          "Punt",
+          "Shikara",
+          "Bireme",
+          "Galley",
+          "Caravel",
+          "Carrack",
+          "Frigate",
+          "Corvette",
+          "Sloop",
+          "Ketch",
+          "Yawl",
+          "Brigantine",
+          "Cog",
+          "Knarr",
+          "Dreadnought",
+          "Icebreaker",
+          "Trimaran",
+          "Hydrofoil",
+          "Narrowboat",
+          "Bass boat",
+          "Skiff",
+          "Scow",
+          "Whaleboat",
+          "Tall ship"
+        ]
+      },
+      "aliases": {
+        "Sailboat": [
+          "Sailing boat"
+        ],
+        "Cruise ship": [
+          "Cruise liner"
+        ],
+        "Steamboat": [
+          "Paddle steamer",
+          "Steamship"
+        ],
+        "Viking longship": [
+          "Longship",
+          "Viking ship"
+        ],
+        "Rowboat": [
+          "Rowing boat"
+        ],
+        "Pontoon boat": [
+          "Pontoon"
+        ],
+        "Jet ski": [
+          "Personal watercraft",
+          "WaveRunner"
+        ],
+        "Ocean liner": [
+          "Liner"
+        ],
+        "Junk": [
+          "Chinese junk"
+        ],
+        "Speedboat": [
+          "Motorboat",
+          "Powerboat"
+        ]
+      }
+    }
+  ]
+}

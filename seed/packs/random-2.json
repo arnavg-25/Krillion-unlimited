@@ -1,0 +1,1137 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "color",
+      "text": "Name a color",
+      "difficulty": 1,
+      "gem": "Seafoam",
+      "redHerrings": [
+        "Periwinkle"
+      ],
+      "tiers": {
+        "plankton": [
+          "Red",
+          "Blue",
+          "Green",
+          "Yellow",
+          "Purple"
+        ],
+        "shoal": [
+          "Orange",
+          "Pink",
+          "Black",
+          "White",
+          "Brown",
+          "Gray",
+          "Teal",
+          "Turquoise",
+          "Navy",
+          "Maroon"
+        ],
+        "rare_catch": [
+          "Magenta",
+          "Cyan",
+          "Lavender",
+          "Indigo",
+          "Violet",
+          "Beige",
+          "Gold",
+          "Silver",
+          "Burgundy",
+          "Coral",
+          "Lime",
+          "Mint",
+          "Peach",
+          "Crimson",
+          "Scarlet",
+          "Olive",
+          "Tan",
+          "Ivory",
+          "Mauve",
+          "Fuchsia",
+          "Aqua",
+          "Salmon",
+          "Khaki"
+        ],
+        "deep_cut": [
+          "Chartreuse",
+          "Cerulean",
+          "Vermilion",
+          "Ochre",
+          "Sienna",
+          "Umber",
+          "Taupe",
+          "Puce",
+          "Viridian",
+          "Ultramarine",
+          "Cobalt",
+          "Celadon",
+          "Amaranth",
+          "Sepia",
+          "Mustard",
+          "Eggplant",
+          "Plum",
+          "Sage",
+          "Rust",
+          "Mahogany",
+          "Cerise",
+          "Saffron",
+          "Azure",
+          "Ecru"
+        ]
+      },
+      "aliases": {
+        "Gray": [
+          "Grey"
+        ],
+        "Navy": [
+          "Navy blue"
+        ],
+        "Seafoam": [
+          "Seafoam green",
+          "Sea green"
+        ]
+      }
+    },
+    {
+      "slug": "hat",
+      "text": "Name a type of hat",
+      "difficulty": 2,
+      "gem": "Sou'wester",
+      "redHerrings": [
+        "Fez"
+      ],
+      "tiers": {
+        "plankton": [
+          "Baseball cap",
+          "Beanie",
+          "Cowboy hat",
+          "Top hat",
+          "Fedora"
+        ],
+        "shoal": [
+          "Bucket hat",
+          "Sombrero",
+          "Beret",
+          "Sun hat",
+          "Visor",
+          "Trucker hat",
+          "Snapback",
+          "Bowler hat",
+          "Hard hat",
+          "Witch hat"
+        ],
+        "rare_catch": [
+          "Panama hat",
+          "Trilby",
+          "Newsboy cap",
+          "Flat cap",
+          "Pork pie hat",
+          "Stetson",
+          "Party hat",
+          "Chef's hat",
+          "Graduation cap",
+          "Crown",
+          "Tiara",
+          "Helmet",
+          "Balaclava",
+          "Bonnet",
+          "Turban",
+          "Ushanka",
+          "Deerstalker",
+          "Boater",
+          "Pirate hat",
+          "Santa hat",
+          "Propeller beanie",
+          "Sailor hat"
+        ],
+        "deep_cut": [
+          "Tricorn",
+          "Bicorne",
+          "Busby",
+          "Bearskin",
+          "Pith helmet",
+          "Fascinator",
+          "Cloche",
+          "Pillbox hat",
+          "Kufi",
+          "Kippah",
+          "Taqiyah",
+          "Mitre",
+          "Zucchetto",
+          "Coonskin cap",
+          "Akubra",
+          "Tam o' shanter",
+          "Glengarry",
+          "Chullo",
+          "Conical hat",
+          "Bobble hat",
+          "Garrison cap",
+          "Kepi",
+          "Shako"
+        ]
+      },
+      "aliases": {
+        "Baseball cap": [
+          "Cap",
+          "Ball cap"
+        ],
+        "Beanie": [
+          "Toque",
+          "Tuque"
+        ],
+        "Graduation cap": [
+          "Mortarboard"
+        ],
+        "Chef's hat": [
+          "Toque blanche"
+        ],
+        "Conical hat": [
+          "Rice hat"
+        ],
+        "Tricorn": [
+          "Tricorne"
+        ],
+        "Ushanka": [
+          "Trapper hat"
+        ],
+        "Bowler hat": [
+          "Derby"
+        ]
+      }
+    },
+    {
+      "slug": "kitchen-tool",
+      "text": "Name a kitchen utensil or appliance",
+      "difficulty": 1,
+      "gem": "Fish spatula",
+      "redHerrings": [
+        "Spork"
+      ],
+      "tiers": {
+        "plankton": [
+          "Spatula",
+          "Fork",
+          "Knife",
+          "Spoon",
+          "Microwave"
+        ],
+        "shoal": [
+          "Whisk",
+          "Toaster",
+          "Blender",
+          "Oven",
+          "Refrigerator",
+          "Ladle",
+          "Tongs",
+          "Frying pan",
+          "Cutting board",
+          "Can opener",
+          "Stove",
+          "Dishwasher"
+        ],
+        "rare_catch": [
+          "Air fryer",
+          "Kettle",
+          "Colander",
+          "Grater",
+          "Peeler",
+          "Rolling pin",
+          "Measuring cup",
+          "Pot",
+          "Coffee maker",
+          "Slow cooker",
+          "Instant Pot",
+          "Food processor",
+          "Stand mixer",
+          "Toaster oven",
+          "Rice cooker",
+          "Wok",
+          "Corkscrew",
+          "Mixing bowl",
+          "Chopsticks",
+          "Garlic press",
+          "Pizza cutter",
+          "Strainer",
+          "Baking sheet",
+          "Oven mitt"
+        ],
+        "deep_cut": [
+          "Mandoline",
+          "Zester",
+          "Mortar and pestle",
+          "Sous vide",
+          "Dutch oven",
+          "Spider",
+          "Salad spinner",
+          "Melon baller",
+          "Pastry brush",
+          "Bench scraper",
+          "Sifter",
+          "Meat thermometer",
+          "Baster",
+          "Potato masher",
+          "Ice cream scoop",
+          "Egg slicer",
+          "Nutcracker",
+          "Apple corer",
+          "Cleaver",
+          "Waffle iron",
+          "Panini press",
+          "Bread machine",
+          "Dehydrator",
+          "Espresso machine",
+          "French press",
+          "Juicer",
+          "Immersion blender",
+          "Pressure cooker",
+          "Trivet",
+          "Kitchen shears",
+          "Splatter screen"
+        ]
+      },
+      "aliases": {
+        "Refrigerator": [
+          "Fridge"
+        ],
+        "Frying pan": [
+          "Skillet",
+          "Pan"
+        ],
+        "Stand mixer": [
+          "KitchenAid",
+          "Mixer"
+        ],
+        "Coffee maker": [
+          "Coffee machine"
+        ],
+        "Zester": [
+          "Microplane"
+        ],
+        "Oven mitt": [
+          "Oven glove"
+        ],
+        "Slow cooker": [
+          "Crock-Pot"
+        ],
+        "Immersion blender": [
+          "Hand blender",
+          "Stick blender"
+        ],
+        "Stove": [
+          "Stovetop",
+          "Range"
+        ]
+      }
+    },
+    {
+      "slug": "job",
+      "text": "Name a job",
+      "difficulty": 1,
+      "gem": "Lighthouse keeper",
+      "redHerrings": [
+        "Marine biologist"
+      ],
+      "tiers": {
+        "plankton": [
+          "Doctor",
+          "Teacher",
+          "Lawyer",
+          "Nurse",
+          "Firefighter"
+        ],
+        "shoal": [
+          "Police officer",
+          "Chef",
+          "Engineer",
+          "Dentist",
+          "Pilot",
+          "Accountant",
+          "Plumber",
+          "Electrician",
+          "Scientist",
+          "Farmer",
+          "Software engineer"
+        ],
+        "rare_catch": [
+          "Architect",
+          "Pharmacist",
+          "Veterinarian",
+          "Carpenter",
+          "Mechanic",
+          "Cashier",
+          "Barista",
+          "Waiter",
+          "Bartender",
+          "Librarian",
+          "Journalist",
+          "Actor",
+          "Musician",
+          "Artist",
+          "Astronaut",
+          "Surgeon",
+          "Therapist",
+          "Banker",
+          "Mail carrier",
+          "Janitor",
+          "Construction worker",
+          "Flight attendant",
+          "Truck driver",
+          "Hairdresser",
+          "Real estate agent",
+          "Soldier",
+          "Judge",
+          "Professor",
+          "Photographer"
+        ],
+        "deep_cut": [
+          "Actuary",
+          "Sommelier",
+          "Taxidermist",
+          "Cartographer",
+          "Locksmith",
+          "Blacksmith",
+          "Cobbler",
+          "Tailor",
+          "Florist",
+          "Butcher",
+          "Baker",
+          "Mortician",
+          "Arborist",
+          "Glassblower",
+          "Translator",
+          "Stenographer",
+          "Air traffic controller",
+          "Lifeguard",
+          "Zookeeper",
+          "Park ranger",
+          "Auctioneer",
+          "Chimney sweep",
+          "Fisherman",
+          "Sailor",
+          "Oceanographer",
+          "Lumberjack",
+          "Welder",
+          "Roofer",
+          "Beekeeper",
+          "Ventriloquist",
+          "Clown",
+          "Magician",
+          "Influencer",
+          "Data scientist",
+          "Product manager"
+        ]
+      },
+      "aliases": {
+        "Doctor": [
+          "Physician"
+        ],
+        "Lawyer": [
+          "Attorney"
+        ],
+        "Police officer": [
+          "Cop",
+          "Police"
+        ],
+        "Software engineer": [
+          "Programmer",
+          "Software developer",
+          "Coder"
+        ],
+        "Veterinarian": [
+          "Vet"
+        ],
+        "Waiter": [
+          "Server",
+          "Waitress"
+        ],
+        "Mail carrier": [
+          "Mailman",
+          "Postman"
+        ],
+        "Flight attendant": [
+          "Stewardess"
+        ],
+        "Hairdresser": [
+          "Hair stylist",
+          "Barber"
+        ],
+        "Janitor": [
+          "Custodian"
+        ],
+        "Mortician": [
+          "Undertaker",
+          "Funeral director"
+        ]
+      }
+    },
+    {
+      "slug": "shape",
+      "text": "Name a shape",
+      "difficulty": 2,
+      "gem": "Vesica piscis",
+      "redHerrings": [
+        "Dodecahedron"
+      ],
+      "tiers": {
+        "plankton": [
+          "Circle",
+          "Square",
+          "Triangle",
+          "Rectangle",
+          "Star"
+        ],
+        "shoal": [
+          "Oval",
+          "Heart",
+          "Pentagon",
+          "Hexagon",
+          "Octagon",
+          "Diamond",
+          "Trapezoid",
+          "Rhombus",
+          "Sphere",
+          "Cube",
+          "Pyramid"
+        ],
+        "rare_catch": [
+          "Parallelogram",
+          "Cylinder",
+          "Cone",
+          "Crescent",
+          "Heptagon",
+          "Decagon",
+          "Ellipse",
+          "Arrow",
+          "Cross",
+          "Spiral",
+          "Kite",
+          "Semicircle",
+          "Prism",
+          "Torus",
+          "Nonagon",
+          "Octahedron",
+          "Icosahedron",
+          "Tetrahedron"
+        ],
+        "deep_cut": [
+          "Hendecagon",
+          "Dodecagon",
+          "Icosagon",
+          "Trefoil",
+          "Quatrefoil",
+          "Lune",
+          "Annulus",
+          "Sector",
+          "Lemniscate",
+          "Deltoid",
+          "Astroid",
+          "Cardioid",
+          "Reuleaux triangle",
+          "Möbius strip",
+          "Klein bottle",
+          "Ellipsoid",
+          "Paraboloid",
+          "Hyperboloid",
+          "Frustum",
+          "Rhombicuboctahedron",
+          "Gömböc",
+          "Squircle",
+          "Stadium",
+          "Chevron",
+          "Teardrop",
+          "Pentagram",
+          "Hexagram"
+        ]
+      },
+      "aliases": {
+        "Trapezoid": [
+          "Trapezium"
+        ],
+        "Torus": [
+          "Donut",
+          "Doughnut"
+        ],
+        "Hexagram": [
+          "Star of David"
+        ],
+        "Lemniscate": [
+          "Infinity sign",
+          "Figure eight"
+        ],
+        "Annulus": [
+          "Ring"
+        ]
+      }
+    },
+    {
+      "slug": "beach-thing",
+      "text": "Name something you'd find at the beach",
+      "difficulty": 1,
+      "gem": "Message in a bottle",
+      "redHerrings": [
+        "Sea glass"
+      ],
+      "tiers": {
+        "plankton": [
+          "Sand",
+          "Sunscreen",
+          "Towel",
+          "Umbrella",
+          "Seashell"
+        ],
+        "shoal": [
+          "Sandcastle",
+          "Bucket",
+          "Shovel",
+          "Surfboard",
+          "Sunglasses",
+          "Waves",
+          "Beach ball",
+          "Swimsuit",
+          "Flip-flops",
+          "Lifeguard",
+          "Seagull",
+          "Cooler"
+        ],
+        "rare_catch": [
+          "Crab",
+          "Driftwood",
+          "Seaweed",
+          "Boardwalk",
+          "Pier",
+          "Lighthouse",
+          "Starfish",
+          "Sand dollar",
+          "Jellyfish",
+          "Kite",
+          "Frisbee",
+          "Volleyball",
+          "Boogie board",
+          "Snorkel",
+          "Tide pool",
+          "Dunes",
+          "Palm tree",
+          "Hammock",
+          "Hat",
+          "Beach chair",
+          "Ice cream",
+          "Sunburn"
+        ],
+        "deep_cut": [
+          "Metal detector",
+          "Jetty",
+          "Sandbar",
+          "Riptide",
+          "Tide",
+          "Kelp",
+          "Sea foam",
+          "Plankton",
+          "Sea oats",
+          "Sandpiper",
+          "Hermit crab",
+          "Horseshoe crab",
+          "Cabana",
+          "Tiki bar",
+          "Lifeguard tower",
+          "Paddleboard",
+          "Kayak",
+          "Jet ski",
+          "Sailboat",
+          "Bonfire",
+          "Sunset",
+          "Coconut",
+          "Footprints",
+          "Wetsuit",
+          "Fishing rod",
+          "Pelican"
+        ]
+      },
+      "aliases": {
+        "Sunscreen": [
+          "Sunblock",
+          "Suncream"
+        ],
+        "Towel": [
+          "Beach towel"
+        ],
+        "Umbrella": [
+          "Beach umbrella",
+          "Parasol"
+        ],
+        "Seashell": [
+          "Shell"
+        ],
+        "Swimsuit": [
+          "Bathing suit",
+          "Swimming costume",
+          "Bikini"
+        ],
+        "Flip-flops": [
+          "Sandals",
+          "Thongs"
+        ],
+        "Beach chair": [
+          "Chair",
+          "Deck chair"
+        ],
+        "Boogie board": [
+          "Bodyboard"
+        ],
+        "Riptide": [
+          "Rip current"
+        ],
+        "Seagull": [
+          "Gull"
+        ]
+      }
+    },
+    {
+      "slug": "fabric",
+      "text": "Name a fabric",
+      "difficulty": 2,
+      "gem": "Sea silk",
+      "redHerrings": [
+        "Cashmere"
+      ],
+      "tiers": {
+        "plankton": [
+          "Cotton",
+          "Silk",
+          "Wool",
+          "Denim",
+          "Polyester"
+        ],
+        "shoal": [
+          "Leather",
+          "Linen",
+          "Velvet",
+          "Satin",
+          "Nylon",
+          "Spandex",
+          "Fleece",
+          "Flannel",
+          "Lace",
+          "Corduroy"
+        ],
+        "rare_catch": [
+          "Chiffon",
+          "Suede",
+          "Rayon",
+          "Tweed",
+          "Jersey",
+          "Canvas",
+          "Felt",
+          "Burlap",
+          "Muslin",
+          "Tulle",
+          "Organza",
+          "Lycra",
+          "Acrylic",
+          "Microfiber",
+          "Gore-Tex",
+          "Chenille",
+          "Terrycloth",
+          "Seersucker",
+          "Gingham",
+          "Bamboo",
+          "Neoprene"
+        ],
+        "deep_cut": [
+          "Damask",
+          "Brocade",
+          "Taffeta",
+          "Crepe",
+          "Georgette",
+          "Voile",
+          "Chambray",
+          "Twill",
+          "Gabardine",
+          "Poplin",
+          "Percale",
+          "Sateen",
+          "Oxford",
+          "Madras",
+          "Calico",
+          "Chintz",
+          "Batik",
+          "Kente",
+          "Merino",
+          "Mohair",
+          "Alpaca",
+          "Angora",
+          "Vicuña",
+          "Hemp",
+          "Jute",
+          "Ramie",
+          "Tencel",
+          "Modal",
+          "Kevlar",
+          "Mesh",
+          "Tartan"
+        ]
+      },
+      "aliases": {
+        "Spandex": [
+          "Elastane"
+        ],
+        "Terrycloth": [
+          "Terry"
+        ],
+        "Sea silk": [
+          "Byssus"
+        ]
+      }
+    },
+    {
+      "slug": "furniture",
+      "text": "Name a piece of furniture",
+      "difficulty": 1,
+      "gem": "Waterbed",
+      "redHerrings": [
+        "Chaise lounge"
+      ],
+      "tiers": {
+        "plankton": [
+          "Chair",
+          "Table",
+          "Couch",
+          "Bed",
+          "Desk"
+        ],
+        "shoal": [
+          "Dresser",
+          "Bookshelf",
+          "Lamp",
+          "Ottoman",
+          "Nightstand",
+          "Recliner",
+          "Stool",
+          "Bench",
+          "Cabinet",
+          "Coffee table",
+          "Futon"
+        ],
+        "rare_catch": [
+          "Armchair",
+          "Wardrobe",
+          "Bunk bed",
+          "Rocking chair",
+          "Crib",
+          "Vanity",
+          "Hutch",
+          "Sideboard",
+          "Chest",
+          "Loveseat",
+          "Sectional",
+          "Bean bag",
+          "Hammock",
+          "TV stand",
+          "Filing cabinet",
+          "Barstool",
+          "Dining table",
+          "Headboard",
+          "Mattress",
+          "Daybed",
+          "Murphy bed"
+        ],
+        "deep_cut": [
+          "Armoire",
+          "Credenza",
+          "Davenport",
+          "Divan",
+          "Chesterfield",
+          "Settee",
+          "Fainting couch",
+          "Secretary desk",
+          "Étagère",
+          "Commode",
+          "Hope chest",
+          "Hall tree",
+          "Coat rack",
+          "Umbrella stand",
+          "Grandfather clock",
+          "Canopy bed",
+          "Four-poster bed",
+          "Trundle bed",
+          "Papasan chair",
+          "Egg chair",
+          "Eames chair",
+          "Adirondack chair",
+          "Windsor chair",
+          "Tatami",
+          "Kotatsu",
+          "Lazy Susan",
+          "Room divider"
+        ]
+      },
+      "aliases": {
+        "Couch": [
+          "Sofa"
+        ],
+        "Dresser": [
+          "Chest of drawers"
+        ],
+        "Bookshelf": [
+          "Bookcase"
+        ],
+        "Nightstand": [
+          "Bedside table",
+          "End table"
+        ],
+        "Bean bag": [
+          "Beanbag chair"
+        ],
+        "Chaise lounge": [
+          "Chaise longue",
+          "Chaise"
+        ],
+        "Ottoman": [
+          "Footstool",
+          "Pouf"
+        ],
+        "Crib": [
+          "Cot"
+        ]
+      }
+    },
+    {
+      "slug": "holiday",
+      "text": "Name a holiday",
+      "difficulty": 1,
+      "gem": "World Oceans Day",
+      "redHerrings": [
+        "Festivus"
+      ],
+      "tiers": {
+        "plankton": [
+          "Christmas",
+          "Halloween",
+          "Thanksgiving",
+          "Easter",
+          "New Year's Day"
+        ],
+        "shoal": [
+          "Valentine's Day",
+          "Fourth of July",
+          "Hanukkah",
+          "St. Patrick's Day",
+          "Diwali",
+          "Memorial Day",
+          "Labor Day",
+          "Mother's Day",
+          "Father's Day",
+          "Lunar New Year",
+          "Ramadan"
+        ],
+        "rare_catch": [
+          "Eid al-Fitr",
+          "Kwanzaa",
+          "Passover",
+          "Yom Kippur",
+          "Rosh Hashanah",
+          "Martin Luther King Jr. Day",
+          "Presidents' Day",
+          "Veterans Day",
+          "Juneteenth",
+          "Columbus Day",
+          "Cinco de Mayo",
+          "Day of the Dead",
+          "Mardi Gras",
+          "April Fools' Day",
+          "Earth Day",
+          "Groundhog Day",
+          "Boxing Day",
+          "Canada Day",
+          "Holi",
+          "Bastille Day",
+          "Guy Fawkes Night",
+          "Good Friday",
+          "Christmas Eve",
+          "New Year's Eve"
+        ],
+        "deep_cut": [
+          "Purim",
+          "Sukkot",
+          "Eid al-Adha",
+          "Nowruz",
+          "Vesak",
+          "Songkran",
+          "Obon",
+          "Tanabata",
+          "Chuseok",
+          "Mid-Autumn Festival",
+          "Dragon Boat Festival",
+          "Lantern Festival",
+          "Navratri",
+          "Raksha Bandhan",
+          "Pongal",
+          "Onam",
+          "Epiphany",
+          "Ash Wednesday",
+          "Pentecost",
+          "All Saints' Day",
+          "Candlemas",
+          "Twelfth Night",
+          "Pi Day",
+          "Arbor Day",
+          "Flag Day",
+          "Anzac Day",
+          "Waitangi Day",
+          "Burns Night",
+          "Midsummer",
+          "Walpurgis Night"
+        ]
+      },
+      "aliases": {
+        "New Year's Day": [
+          "New Year's",
+          "New Year"
+        ],
+        "Fourth of July": [
+          "Independence Day",
+          "July 4th"
+        ],
+        "Valentine's Day": [
+          "Valentine's"
+        ],
+        "St. Patrick's Day": [
+          "Saint Patrick's Day",
+          "St. Paddy's Day"
+        ],
+        "Lunar New Year": [
+          "Chinese New Year"
+        ],
+        "Martin Luther King Jr. Day": [
+          "MLK Day"
+        ],
+        "Day of the Dead": [
+          "Día de los Muertos",
+          "Día de Muertos"
+        ],
+        "Eid al-Fitr": [
+          "Eid"
+        ],
+        "Hanukkah": [
+          "Chanukah"
+        ],
+        "Guy Fawkes Night": [
+          "Bonfire Night"
+        ],
+        "Vesak": [
+          "Buddha's Birthday"
+        ],
+        "World Oceans Day": [
+          "World Ocean Day"
+        ],
+        "Presidents' Day": [
+          "Washington's Birthday"
+        ]
+      }
+    },
+    {
+      "slug": "phobia",
+      "text": "Name a phobia by its -phobia name",
+      "difficulty": 3,
+      "gem": "Submechanophobia",
+      "redHerrings": [
+        "Thalassophobia"
+      ],
+      "tiers": {
+        "plankton": [
+          "Arachnophobia",
+          "Claustrophobia",
+          "Acrophobia",
+          "Agoraphobia",
+          "Trypophobia"
+        ],
+        "shoal": [
+          "Coulrophobia",
+          "Nyctophobia",
+          "Glossophobia",
+          "Aerophobia",
+          "Ophidiophobia",
+          "Hemophobia",
+          "Trypanophobia",
+          "Emetophobia",
+          "Mysophobia",
+          "Hydrophobia"
+        ],
+        "rare_catch": [
+          "Cynophobia",
+          "Entomophobia",
+          "Astraphobia",
+          "Necrophobia",
+          "Thanatophobia",
+          "Triskaidekaphobia",
+          "Hippopotomonstrosesquippedaliophobia",
+          "Nomophobia",
+          "Philophobia",
+          "Atychiphobia",
+          "Gamophobia",
+          "Pyrophobia",
+          "Automatonophobia",
+          "Pediophobia",
+          "Ailurophobia",
+          "Musophobia",
+          "Apiphobia",
+          "Ornithophobia",
+          "Dentophobia",
+          "Iatrophobia",
+          "Somniphobia",
+          "Arithmophobia",
+          "Megalophobia",
+          "Arachibutyrophobia"
+        ],
+        "deep_cut": [
+          "Phobophobia",
+          "Hexakosioihexekontahexaphobia",
+          "Pogonophobia",
+          "Omphalophobia",
+          "Chronophobia",
+          "Selenophobia",
+          "Heliophobia",
+          "Chionophobia",
+          "Ombrophobia",
+          "Nephophobia",
+          "Cymophobia",
+          "Ichthyophobia",
+          "Galeophobia",
+          "Bathophobia",
+          "Lepidopterophobia",
+          "Batrachophobia",
+          "Bibliophobia",
+          "Xanthophobia",
+          "Chromophobia",
+          "Ergophobia",
+          "Didaskaleinophobia",
+          "Hylophobia",
+          "Koumpounophobia",
+          "Turophobia",
+          "Lachanophobia",
+          "Alektorophobia",
+          "Equinophobia"
+        ]
+      },
+      "aliases": {
+        "Aerophobia": [
+          "Aviophobia"
+        ],
+        "Mysophobia": [
+          "Germophobia"
+        ],
+        "Hemophobia": [
+          "Hematophobia"
+        ],
+        "Ophidiophobia": [
+          "Ophiophobia"
+        ],
+        "Ailurophobia": [
+          "Felinophobia"
+        ]
+      }
+    }
+  ]
+}

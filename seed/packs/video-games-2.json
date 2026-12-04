@@ -1,0 +1,1169 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "game-franchise",
+      "text": "Name a video game franchise",
+      "difficulty": 1,
+      "gem": "Ecco the Dolphin",
+      "redHerrings": [
+        "EarthBound"
+      ],
+      "tiers": {
+        "plankton": [
+          "Mario",
+          "Pokémon",
+          "Call of Duty",
+          "The Legend of Zelda",
+          "Grand Theft Auto"
+        ],
+        "shoal": [
+          "Halo",
+          "EA Sports FC",
+          "Final Fantasy",
+          "Assassin's Creed",
+          "Sonic the Hedgehog",
+          "The Sims",
+          "Street Fighter",
+          "Mortal Kombat",
+          "Resident Evil",
+          "Madden NFL",
+          "Kirby"
+        ],
+        "rare_catch": [
+          "Metroid",
+          "Donkey Kong",
+          "Fallout",
+          "The Elder Scrolls",
+          "Battlefield",
+          "Kingdom Hearts",
+          "Dragon Quest",
+          "Persona",
+          "Tekken",
+          "Gears of War",
+          "God of War",
+          "Uncharted",
+          "Far Cry",
+          "Borderlands",
+          "Animal Crossing",
+          "Fire Emblem",
+          "Splatoon",
+          "Metal Gear",
+          "Tomb Raider",
+          "Crash Bandicoot",
+          "Spyro",
+          "Need for Speed",
+          "Gran Turismo",
+          "Mass Effect",
+          "BioShock",
+          "Diablo",
+          "StarCraft",
+          "Warcraft",
+          "Civilization",
+          "Tony Hawk's Pro Skater",
+          "Guitar Hero",
+          "Just Dance",
+          "Mario Kart"
+        ],
+        "deep_cut": [
+          "Castlevania",
+          "Mega Man",
+          "Monster Hunter",
+          "Yakuza",
+          "Dark Souls",
+          "Silent Hill",
+          "Devil May Cry",
+          "Xenoblade",
+          "Pikmin",
+          "Star Fox",
+          "F-Zero",
+          "Ratchet & Clank",
+          "Jak and Daxter",
+          "Sly Cooper",
+          "Hitman",
+          "Splinter Cell",
+          "Rayman",
+          "Prince of Persia",
+          "Banjo-Kazooie",
+          "Contra",
+          "Ace Attorney",
+          "Professor Layton",
+          "Dragon Age",
+          "Total War",
+          "Age of Empires",
+          "SimCity",
+          "Rock Band"
+        ]
+      },
+      "aliases": {
+        "Mario": [
+          "Super Mario"
+        ],
+        "The Legend of Zelda": [
+          "Zelda"
+        ],
+        "Grand Theft Auto": [
+          "GTA"
+        ],
+        "Call of Duty": [
+          "COD"
+        ],
+        "EA Sports FC": [
+          "FIFA",
+          "EA FC"
+        ],
+        "Sonic the Hedgehog": [
+          "Sonic"
+        ],
+        "Madden NFL": [
+          "Madden"
+        ],
+        "The Elder Scrolls": [
+          "Skyrim"
+        ],
+        "Metal Gear": [
+          "Metal Gear Solid"
+        ],
+        "Tony Hawk's Pro Skater": [
+          "Tony Hawk"
+        ],
+        "Yakuza": [
+          "Like a Dragon"
+        ]
+      }
+    },
+    {
+      "slug": "minecraft-mob",
+      "text": "Name a Minecraft mob",
+      "difficulty": 2,
+      "gem": "Elder Guardian",
+      "redHerrings": [
+        "Axolotl"
+      ],
+      "tiers": {
+        "plankton": [
+          "Creeper",
+          "Zombie",
+          "Skeleton",
+          "Enderman",
+          "Pig"
+        ],
+        "shoal": [
+          "Cow",
+          "Sheep",
+          "Chicken",
+          "Spider",
+          "Villager",
+          "Ender Dragon",
+          "Wither",
+          "Warden",
+          "Iron Golem",
+          "Ghast",
+          "Wolf"
+        ],
+        "rare_catch": [
+          "Blaze",
+          "Slime",
+          "Witch",
+          "Piglin",
+          "Zombified Piglin",
+          "Drowned",
+          "Phantom",
+          "Pillager",
+          "Horse",
+          "Cat",
+          "Fox",
+          "Bee",
+          "Llama",
+          "Panda",
+          "Polar Bear",
+          "Squid",
+          "Glow Squid",
+          "Dolphin",
+          "Turtle",
+          "Goat",
+          "Allay",
+          "Snow Golem",
+          "Magma Cube",
+          "Wither Skeleton",
+          "Silverfish",
+          "Endermite",
+          "Rabbit",
+          "Parrot"
+        ],
+        "deep_cut": [
+          "Armadillo",
+          "Bat",
+          "Camel",
+          "Cod",
+          "Donkey",
+          "Frog",
+          "Mooshroom",
+          "Mule",
+          "Ocelot",
+          "Pufferfish",
+          "Salmon",
+          "Skeleton Horse",
+          "Sniffer",
+          "Tadpole",
+          "Tropical Fish",
+          "Wandering Trader",
+          "Strider",
+          "Cave Spider",
+          "Trader Llama",
+          "Bogged",
+          "Breeze",
+          "Creaking",
+          "Evoker",
+          "Guardian",
+          "Hoglin",
+          "Husk",
+          "Piglin Brute",
+          "Ravager",
+          "Shulker",
+          "Stray",
+          "Vex",
+          "Vindicator",
+          "Zoglin",
+          "Zombie Villager",
+          "Happy Ghast",
+          "Copper Golem"
+        ]
+      },
+      "aliases": {
+        "Zombified Piglin": [
+          "Zombie Pigman",
+          "Pigman"
+        ],
+        "Ender Dragon": [
+          "Dragon"
+        ],
+        "Mooshroom": [
+          "Mushroom cow"
+        ],
+        "Snow Golem": [
+          "Snowman"
+        ]
+      }
+    },
+    {
+      "slug": "smash-fighter",
+      "text": "Name a playable fighter in Super Smash Bros.",
+      "difficulty": 2,
+      "gem": "Piranha Plant",
+      "redHerrings": [
+        "Sora"
+      ],
+      "tiers": {
+        "plankton": [
+          "Mario",
+          "Link",
+          "Pikachu",
+          "Kirby",
+          "Donkey Kong"
+        ],
+        "shoal": [
+          "Luigi",
+          "Bowser",
+          "Samus",
+          "Fox",
+          "Yoshi",
+          "Peach",
+          "Zelda",
+          "Sonic",
+          "Captain Falcon",
+          "Ganondorf",
+          "Jigglypuff",
+          "Steve"
+        ],
+        "rare_catch": [
+          "Cloud",
+          "Sephiroth",
+          "Ness",
+          "Marth",
+          "Meta Knight",
+          "King Dedede",
+          "Pac-Man",
+          "Mega Man",
+          "Snake",
+          "Ryu",
+          "Wario",
+          "Diddy Kong",
+          "Mewtwo",
+          "Lucario",
+          "Greninja",
+          "Incineroar",
+          "Inkling",
+          "Isabelle",
+          "Villager",
+          "Joker",
+          "Banjo & Kazooie",
+          "Bayonetta",
+          "Ridley",
+          "Pit",
+          "Toon Link",
+          "Young Link",
+          "Zero Suit Samus",
+          "Daisy",
+          "Rosalina & Luma",
+          "Ice Climbers",
+          "Little Mac",
+          "King K. Rool",
+          "Bowser Jr.",
+          "Falco",
+          "Sheik",
+          "Ike",
+          "Roy",
+          "Lucina"
+        ],
+        "deep_cut": [
+          "Dark Samus",
+          "Dr. Mario",
+          "Pichu",
+          "Chrom",
+          "Mr. Game & Watch",
+          "Dark Pit",
+          "Pokémon Trainer",
+          "Lucas",
+          "Olimar",
+          "R.O.B.",
+          "Wolf",
+          "Wii Fit Trainer",
+          "Mii Brawler",
+          "Mii Swordfighter",
+          "Mii Gunner",
+          "Palutena",
+          "Robin",
+          "Shulk",
+          "Duck Hunt",
+          "Ken",
+          "Corrin",
+          "Simon",
+          "Richter",
+          "Hero",
+          "Terry",
+          "Byleth",
+          "Min Min",
+          "Pyra",
+          "Mythra",
+          "Kazuya",
+          "Squirtle",
+          "Ivysaur",
+          "Charizard"
+        ]
+      },
+      "aliases": {
+        "Captain Falcon": [
+          "Falcon"
+        ],
+        "Mr. Game & Watch": [
+          "Game & Watch"
+        ],
+        "Rosalina & Luma": [
+          "Rosalina"
+        ],
+        "Banjo & Kazooie": [
+          "Banjo",
+          "Banjo-Kazooie"
+        ],
+        "Duck Hunt": [
+          "Duck Hunt Duo"
+        ],
+        "Zero Suit Samus": [
+          "ZSS"
+        ],
+        "King K. Rool": [
+          "K. Rool"
+        ],
+        "Hero": [
+          "Dragon Quest Hero"
+        ],
+        "Terry": [
+          "Terry Bogard"
+        ]
+      }
+    },
+    {
+      "slug": "game-company",
+      "text": "Name a video game company or studio",
+      "difficulty": 2,
+      "gem": "Unknown Worlds",
+      "redHerrings": [
+        "Atari"
+      ],
+      "tiers": {
+        "plankton": [
+          "Nintendo",
+          "Sony",
+          "Microsoft",
+          "EA",
+          "Ubisoft"
+        ],
+        "shoal": [
+          "Activision",
+          "Epic Games",
+          "Rockstar Games",
+          "Valve",
+          "Blizzard",
+          "Bethesda",
+          "Sega",
+          "Square Enix",
+          "Capcom",
+          "Riot Games"
+        ],
+        "rare_catch": [
+          "Bandai Namco",
+          "Konami",
+          "Naughty Dog",
+          "Insomniac Games",
+          "Bungie",
+          "FromSoftware",
+          "CD Projekt Red",
+          "Mojang",
+          "Game Freak",
+          "2K",
+          "Take-Two",
+          "Respawn",
+          "BioWare",
+          "Treyarch",
+          "Infinity Ward",
+          "Santa Monica Studio",
+          "Sucker Punch",
+          "Retro Studios",
+          "HAL Laboratory",
+          "Rare",
+          "Supercell",
+          "Tencent",
+          "miHoYo",
+          "Roblox"
+        ],
+        "deep_cut": [
+          "Intelligent Systems",
+          "Monolith Soft",
+          "PlatinumGames",
+          "Atlus",
+          "Koei Tecmo",
+          "SNK",
+          "Taito",
+          "Midway",
+          "id Software",
+          "Gearbox",
+          "Obsidian",
+          "Larian Studios",
+          "Remedy",
+          "Kojima Productions",
+          "Team Cherry",
+          "Supergiant Games",
+          "ConcernedApe",
+          "Re-Logic",
+          "Paradox",
+          "Firaxis",
+          "Sierra",
+          "LucasArts",
+          "THQ",
+          "Hello Games",
+          "Media Molecule",
+          "Guerrilla Games"
+        ]
+      },
+      "aliases": {
+        "EA": [
+          "Electronic Arts"
+        ],
+        "Sony": [
+          "PlayStation"
+        ],
+        "Microsoft": [
+          "Xbox",
+          "Xbox Game Studios"
+        ],
+        "Rockstar Games": [
+          "Rockstar"
+        ],
+        "Epic Games": [
+          "Epic"
+        ],
+        "Bandai Namco": [
+          "Namco"
+        ],
+        "CD Projekt Red": [
+          "CD Projekt",
+          "CDPR"
+        ],
+        "miHoYo": [
+          "HoYoverse"
+        ],
+        "2K": [
+          "2K Games"
+        ],
+        "Unknown Worlds": [
+          "Unknown Worlds Entertainment"
+        ]
+      }
+    },
+    {
+      "slug": "mobile-game",
+      "text": "Name a mobile game",
+      "difficulty": 1,
+      "gem": "Ridiculous Fishing",
+      "redHerrings": [
+        "Flappy Bird"
+      ],
+      "tiers": {
+        "plankton": [
+          "Candy Crush",
+          "Angry Birds",
+          "Clash of Clans",
+          "Subway Surfers",
+          "Pokémon Go"
+        ],
+        "shoal": [
+          "Clash Royale",
+          "Temple Run",
+          "Fruit Ninja",
+          "Among Us",
+          "Doodle Jump",
+          "Cut the Rope",
+          "Plants vs. Zombies",
+          "Monument Valley",
+          "Genshin Impact",
+          "Roblox"
+        ],
+        "rare_catch": [
+          "Brawl Stars",
+          "Hay Day",
+          "Coin Master",
+          "Royal Match",
+          "Gardenscapes",
+          "Homescapes",
+          "Monopoly Go",
+          "Words with Friends",
+          "Trivia Crack",
+          "Piano Tiles",
+          "Crossy Road",
+          "Geometry Dash",
+          "2048",
+          "Alto's Adventure",
+          "Jetpack Joyride",
+          "Tiny Wings",
+          "PUBG Mobile",
+          "Free Fire",
+          "Call of Duty: Mobile",
+          "Mobile Legends",
+          "Honor of Kings",
+          "Marvel Snap",
+          "Pokémon Unite",
+          "Stumble Guys",
+          "Helix Jump",
+          "Hill Climb Racing",
+          "Talking Tom"
+        ],
+        "deep_cut": [
+          "Infinity Blade",
+          "Threes!",
+          "Device 6",
+          "The Room",
+          "Florence",
+          "Reigns",
+          "Two Dots",
+          "Bejeweled Blitz",
+          "Plague Inc.",
+          "Kingdom Rush",
+          "Bloons TD",
+          "Archero",
+          "Vainglory",
+          "Mario Kart Tour",
+          "Super Mario Run",
+          "Dragalia Lost",
+          "Fate/Grand Order",
+          "Puzzle & Dragons",
+          "Episode",
+          "Kim Kardashian: Hollywood",
+          "Neko Atsume",
+          "Animal Crossing: Pocket Camp",
+          "Merge Dragons",
+          "Township",
+          "Fishdom"
+        ]
+      },
+      "aliases": {
+        "Candy Crush": [
+          "Candy Crush Saga"
+        ],
+        "Plants vs. Zombies": [
+          "PvZ"
+        ],
+        "Call of Duty: Mobile": [
+          "COD Mobile"
+        ],
+        "Animal Crossing: Pocket Camp": [
+          "Pocket Camp"
+        ]
+      }
+    },
+    {
+      "slug": "fps-game",
+      "text": "Name a first-person shooter",
+      "difficulty": 2,
+      "gem": "TimeSplitters",
+      "redHerrings": [
+        "GoldenEye 007"
+      ],
+      "tiers": {
+        "plankton": [
+          "Call of Duty",
+          "Halo",
+          "Counter-Strike",
+          "Valorant",
+          "Overwatch"
+        ],
+        "shoal": [
+          "Doom",
+          "Apex Legends",
+          "Battlefield",
+          "Destiny",
+          "Team Fortress 2",
+          "Borderlands",
+          "Far Cry",
+          "BioShock",
+          "Half-Life",
+          "Rainbow Six Siege"
+        ],
+        "rare_catch": [
+          "Titanfall",
+          "Wolfenstein",
+          "Quake",
+          "Left 4 Dead",
+          "Portal",
+          "Metroid Prime",
+          "Crysis",
+          "Killzone",
+          "Resistance",
+          "Medal of Honor",
+          "Unreal Tournament",
+          "Splitgate",
+          "The Finals",
+          "Escape from Tarkov",
+          "PUBG",
+          "Payday",
+          "Hunt: Showdown",
+          "Deep Rock Galactic",
+          "Ready or Not",
+          "Marathon"
+        ],
+        "deep_cut": [
+          "Duke Nukem 3D",
+          "Heretic",
+          "Hexen",
+          "Blood",
+          "Shadow Warrior",
+          "System Shock",
+          "Deus Ex",
+          "F.E.A.R.",
+          "Perfect Dark",
+          "Serious Sam",
+          "Painkiller",
+          "Prey",
+          "Dishonored",
+          "Metro 2033",
+          "S.T.A.L.K.E.R.",
+          "Superhot",
+          "Ultrakill",
+          "Dusk",
+          "Turok",
+          "Rage",
+          "Bulletstorm"
+        ]
+      },
+      "aliases": {
+        "Call of Duty": [
+          "COD",
+          "Black Ops",
+          "Modern Warfare",
+          "Warzone"
+        ],
+        "Counter-Strike": [
+          "CS:GO",
+          "CS2",
+          "Counter-Strike 2"
+        ],
+        "Rainbow Six Siege": [
+          "Rainbow Six",
+          "R6"
+        ],
+        "Team Fortress 2": [
+          "TF2"
+        ],
+        "GoldenEye 007": [
+          "GoldenEye"
+        ],
+        "Left 4 Dead": [
+          "L4D"
+        ],
+        "Half-Life": [
+          "Half-Life 2"
+        ],
+        "PUBG": [
+          "PlayerUnknown's Battlegrounds"
+        ]
+      }
+    },
+    {
+      "slug": "rpg",
+      "text": "Name a role-playing video game",
+      "difficulty": 2,
+      "gem": "Star Ocean",
+      "redHerrings": [
+        "Undertale"
+      ],
+      "tiers": {
+        "plankton": [
+          "Final Fantasy",
+          "The Elder Scrolls V: Skyrim",
+          "Pokémon",
+          "The Witcher 3",
+          "Elden Ring"
+        ],
+        "shoal": [
+          "Baldur's Gate 3",
+          "Mass Effect",
+          "Fallout",
+          "Kingdom Hearts",
+          "Dragon Quest",
+          "Persona 5",
+          "Dark Souls",
+          "Chrono Trigger",
+          "Diablo",
+          "Cyberpunk 2077",
+          "Genshin Impact"
+        ],
+        "rare_catch": [
+          "Dragon Age",
+          "Xenoblade Chronicles",
+          "Fire Emblem",
+          "EarthBound",
+          "Knights of the Old Republic",
+          "Oblivion",
+          "Morrowind",
+          "Fable",
+          "Bloodborne",
+          "Divinity: Original Sin",
+          "Pillars of Eternity",
+          "Paper Mario",
+          "Mario & Luigi",
+          "Tales of Symphonia",
+          "Monster Hunter",
+          "Octopath Traveler",
+          "Kingdom Come: Deliverance",
+          "Starfield",
+          "Clair Obscur: Expedition 33",
+          "World of Warcraft",
+          "RuneScape",
+          "Path of Exile"
+        ],
+        "deep_cut": [
+          "Planescape: Torment",
+          "Fallout: New Vegas",
+          "Neverwinter Nights",
+          "Ultima",
+          "Wizardry",
+          "Suikoden",
+          "Secret of Mana",
+          "Breath of Fire",
+          "Golden Sun",
+          "Lost Odyssey",
+          "Ni no Kuni",
+          "Disco Elysium",
+          "Vampire: The Masquerade – Bloodlines",
+          "Arcanum",
+          "Wasteland",
+          "Shadowrun",
+          "Valkyria Chronicles",
+          "The Legend of Dragoon",
+          "Skies of Arcadia",
+          "Baten Kaitos",
+          "Lunar",
+          "Final Fantasy Tactics",
+          "Shin Megami Tensei",
+          "Yakuza: Like a Dragon",
+          "Metaphor: ReFantazio"
+        ]
+      },
+      "aliases": {
+        "The Elder Scrolls V: Skyrim": [
+          "Skyrim",
+          "Elder Scrolls"
+        ],
+        "The Witcher 3": [
+          "Witcher"
+        ],
+        "Baldur's Gate 3": [
+          "Baldur's Gate",
+          "BG3"
+        ],
+        "Knights of the Old Republic": [
+          "KOTOR"
+        ],
+        "Persona 5": [
+          "Persona"
+        ],
+        "Cyberpunk 2077": [
+          "Cyberpunk"
+        ],
+        "Clair Obscur: Expedition 33": [
+          "Expedition 33"
+        ],
+        "Divinity: Original Sin": [
+          "Divinity"
+        ],
+        "World of Warcraft": [
+          "WoW"
+        ],
+        "RuneScape": [
+          "Old School RuneScape",
+          "OSRS"
+        ],
+        "Shin Megami Tensei": [
+          "SMT"
+        ],
+        "Final Fantasy Tactics": [
+          "FFT"
+        ],
+        "Yakuza: Like a Dragon": [
+          "Like a Dragon"
+        ]
+      }
+    },
+    {
+      "slug": "arcade-game",
+      "text": "Name an arcade game",
+      "difficulty": 2,
+      "gem": "Sea Wolf",
+      "redHerrings": [
+        "Pong"
+      ],
+      "tiers": {
+        "plankton": [
+          "Pac-Man",
+          "Space Invaders",
+          "Donkey Kong",
+          "Galaga",
+          "Street Fighter II"
+        ],
+        "shoal": [
+          "Frogger",
+          "Asteroids",
+          "Centipede",
+          "Ms. Pac-Man",
+          "Mortal Kombat",
+          "Dance Dance Revolution",
+          "Skee-Ball",
+          "Whac-A-Mole",
+          "Teenage Mutant Ninja Turtles",
+          "Time Crisis",
+          "Claw machine"
+        ],
+        "rare_catch": [
+          "Dig Dug",
+          "Q*bert",
+          "Missile Command",
+          "Defender",
+          "Joust",
+          "Tempest",
+          "Pole Position",
+          "Out Run",
+          "Galaxian",
+          "Bubble Bobble",
+          "Double Dragon",
+          "Final Fight",
+          "Golden Axe",
+          "Gauntlet",
+          "Rampage",
+          "NBA Jam",
+          "Metal Slug",
+          "Tekken",
+          "The House of the Dead",
+          "Cruis'n USA",
+          "Daytona USA",
+          "Big Buck Hunter",
+          "Pinball",
+          "Air hockey",
+          "Stacker",
+          "The Simpsons Arcade Game",
+          "Tetris"
+        ],
+        "deep_cut": [
+          "Berzerk",
+          "Robotron: 2084",
+          "Battlezone",
+          "Lunar Lander",
+          "Xevious",
+          "1942",
+          "Bomb Jack",
+          "BurgerTime",
+          "Mappy",
+          "Moon Patrol",
+          "Elevator Action",
+          "Tron",
+          "Paperboy",
+          "Spy Hunter",
+          "Marble Madness",
+          "Arkanoid",
+          "R-Type",
+          "Gradius",
+          "Contra",
+          "Smash TV",
+          "Killer Instinct",
+          "Samurai Shodown",
+          "The King of Fighters",
+          "Marvel vs. Capcom",
+          "Pump It Up",
+          "Initial D Arcade Stage",
+          "Hydro Thunder",
+          "Ice Cold Beer"
+        ]
+      },
+      "aliases": {
+        "Street Fighter II": [
+          "Street Fighter",
+          "SF2"
+        ],
+        "Dance Dance Revolution": [
+          "DDR"
+        ],
+        "Teenage Mutant Ninja Turtles": [
+          "TMNT"
+        ],
+        "Whac-A-Mole": [
+          "Whack-a-Mole"
+        ],
+        "Claw machine": [
+          "Crane game",
+          "Claw game"
+        ],
+        "Marvel vs. Capcom": [
+          "MvC"
+        ],
+        "The Simpsons Arcade Game": [
+          "Simpsons Arcade"
+        ]
+      }
+    },
+    {
+      "slug": "horror-game",
+      "text": "Name a horror video game",
+      "difficulty": 2,
+      "gem": "Iron Lung",
+      "redHerrings": [
+        "P.T."
+      ],
+      "tiers": {
+        "plankton": [
+          "Five Nights at Freddy's",
+          "Resident Evil",
+          "Silent Hill",
+          "Dead by Daylight",
+          "Phasmophobia"
+        ],
+        "shoal": [
+          "Outlast",
+          "Amnesia: The Dark Descent",
+          "Dead Space",
+          "Poppy Playtime",
+          "Lethal Company",
+          "Until Dawn",
+          "Alien: Isolation",
+          "Little Nightmares",
+          "Bendy and the Ink Machine",
+          "Slender: The Eight Pages"
+        ],
+        "rare_catch": [
+          "Layers of Fear",
+          "The Evil Within",
+          "Fatal Frame",
+          "Clock Tower",
+          "Alan Wake",
+          "Visage",
+          "SOMA",
+          "Doki Doki Literature Club",
+          "Inscryption",
+          "Darkwood",
+          "Dredge",
+          "Cry of Fear",
+          "Granny",
+          "Baldi's Basics",
+          "Content Warning",
+          "The Mortuary Assistant",
+          "Condemned",
+          "The Quarry",
+          "Dead Island",
+          "Dying Light",
+          "The Last of Us",
+          "Signalis"
+        ],
+        "deep_cut": [
+          "Sweet Home",
+          "Alone in the Dark",
+          "Siren",
+          "Haunting Ground",
+          "Rule of Rose",
+          "Eternal Darkness",
+          "Penumbra",
+          "Kholat",
+          "Observer",
+          "Blair Witch",
+          "Song of Horror",
+          "Mouthwashing",
+          "Fears to Fathom",
+          "Paratopic",
+          "World of Horror",
+          "Lone Survivor",
+          "Ib",
+          "Yume Nikki",
+          "Corpse Party",
+          "Spooky's Jump Scare Mansion",
+          "Hello Neighbor"
+        ]
+      },
+      "aliases": {
+        "Five Nights at Freddy's": [
+          "FNAF"
+        ],
+        "Amnesia: The Dark Descent": [
+          "Amnesia"
+        ],
+        "Bendy and the Ink Machine": [
+          "Bendy"
+        ],
+        "Slender: The Eight Pages": [
+          "Slender",
+          "Slender Man"
+        ],
+        "Doki Doki Literature Club": [
+          "DDLC"
+        ],
+        "P.T.": [
+          "Playable Teaser"
+        ],
+        "Baldi's Basics": [
+          "Baldi"
+        ]
+      }
+    },
+    {
+      "slug": "game-villain",
+      "text": "Name a video game villain",
+      "difficulty": 2,
+      "gem": "Captain Syrup",
+      "redHerrings": [
+        "GLaDOS"
+      ],
+      "tiers": {
+        "plankton": [
+          "Bowser",
+          "Ganondorf",
+          "Dr. Eggman",
+          "Sephiroth",
+          "King Boo"
+        ],
+        "shoal": [
+          "King K. Rool",
+          "Ridley",
+          "Albert Wesker",
+          "Handsome Jack",
+          "Vaas Montenegro",
+          "Pyramid Head",
+          "Kefka",
+          "Dr. Wily",
+          "M. Bison",
+          "Shao Kahn"
+        ],
+        "rare_catch": [
+          "Andrew Ryan",
+          "Arthas",
+          "Mother Brain",
+          "King Dedede",
+          "Giovanni",
+          "Team Rocket",
+          "Skull Kid",
+          "Vaati",
+          "Zant",
+          "Xehanort",
+          "Ansem",
+          "Diablo",
+          "Illidan",
+          "Kerrigan",
+          "Psycho Mantis",
+          "Liquid Snake",
+          "Saren",
+          "SHODAN",
+          "Nemesis",
+          "Lavos",
+          "Dracula",
+          "Dr. Neo Cortex",
+          "Andross",
+          "Fawful"
+        ],
+        "deep_cut": [
+          "Giygas",
+          "Porky Minch",
+          "Gruntilda",
+          "Ghirahim",
+          "Demise",
+          "Majora",
+          "Ultimecia",
+          "Seymour",
+          "Kuja",
+          "Cackletta",
+          "Ripto",
+          "Mr. X",
+          "Big Boss",
+          "Revolver Ocelot",
+          "Vergil",
+          "Sinistar",
+          "Dimentio",
+          "Count Bleck",
+          "Tabuu",
+          "Master Hand",
+          "Magolor",
+          "Queen Sectonia",
+          "Wolf O'Donnell",
+          "Ganon's Calamity"
+        ]
+      },
+      "aliases": {
+        "Dr. Eggman": [
+          "Eggman",
+          "Dr. Robotnik",
+          "Robotnik"
+        ],
+        "Ganondorf": [
+          "Ganon"
+        ],
+        "M. Bison": [
+          "Bison"
+        ],
+        "Albert Wesker": [
+          "Wesker"
+        ],
+        "Arthas": [
+          "Lich King",
+          "Arthas Menethil"
+        ],
+        "Vaas Montenegro": [
+          "Vaas"
+        ],
+        "Team Rocket": [
+          "Jessie and James"
+        ],
+        "Xehanort": [
+          "Master Xehanort"
+        ],
+        "Ganon's Calamity": [
+          "Calamity Ganon"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "fruit",
+      "text": "Name a fruit",
+      "difficulty": 1,
+      "gem": "Rambutan",
+      "redHerrings": ["Tomato", "Avocado"],
+      "tiers": {
+        "plankton": ["Apple", "Banana", "Orange", "Strawberry", "Grape"],
+        "shoal": ["Mango", "Pineapple", "Watermelon", "Peach", "Pear", "Cherry", "Blueberry", "Lemon", "Kiwi", "Raspberry"],
+        "rare_catch": ["Lime", "Plum", "Coconut", "Pomegranate", "Papaya", "Cantaloupe", "Honeydew", "Apricot", "Grapefruit", "Blackberry", "Cranberry", "Fig", "Nectarine", "Passion fruit", "Dragon fruit", "Tangerine", "Clementine"],
+        "deep_cut": ["Lychee", "Durian", "Jackfruit", "Persimmon", "Quince", "Guava", "Starfruit", "Kumquat", "Gooseberry", "Elderberry", "Loquat", "Mangosteen", "Pawpaw", "Feijoa", "Salak", "Ugli fruit", "Soursop", "Physalis", "Cherimoya", "Longan"]
+      },
+      "aliases": {
+        "Kiwi": ["Kiwifruit"],
+        "Dragon fruit": ["Pitaya"],
+        "Cantaloupe": ["Rockmelon"],
+        "Starfruit": ["Carambola"],
+        "Soursop": ["Guanabana"],
+        "Physalis": ["Cape gooseberry", "Ground cherry"],
+        "Salak": ["Snake fruit"]
+      }
+    },
+    {
+      "slug": "vegetable",
+      "text": "Name a vegetable",
+      "difficulty": 1,
+      "gem": "Romanesco",
+      "redHerrings": ["Kale", "Brussels sprouts"],
+      "tiers": {
+        "plankton": ["Carrot", "Broccoli", "Potato", "Lettuce", "Spinach"],
+        "shoal": ["Cucumber", "Onion", "Celery", "Corn", "Peas", "Cauliflower", "Cabbage", "Bell pepper", "Green beans", "Zucchini"],
+        "rare_catch": ["Asparagus", "Eggplant", "Sweet potato", "Beet", "Radish", "Mushroom", "Garlic", "Squash", "Pumpkin", "Leek", "Artichoke", "Turnip", "Bok choy", "Okra", "Arugula", "Parsnip", "Swiss chard"],
+        "deep_cut": ["Kohlrabi", "Jicama", "Fennel", "Celeriac", "Rutabaga", "Daikon", "Watercress", "Endive", "Radicchio", "Salsify", "Jerusalem artichoke", "Chayote", "Taro", "Cassava", "Fiddlehead", "Samphire", "Shallot", "Collard greens", "Mustard greens", "Lotus root"]
+      },
+      "aliases": {
+        "Eggplant": ["Aubergine"],
+        "Zucchini": ["Courgette"],
+        "Bell pepper": ["Pepper", "Capsicum"],
+        "Corn": ["Sweetcorn", "Maize"],
+        "Beet": ["Beetroot"],
+        "Rutabaga": ["Swede"],
+        "Cassava": ["Yuca", "Manioc"],
+        "Arugula": ["Rocket"],
+        "Green beans": ["String beans"],
+        "Bok choy": ["Pak choi"]
+      }
+    },
+    {
+      "slug": "herb-or-spice",
+      "text": "Name a herb or spice",
+      "difficulty": 2,
+      "gem": "Grains of paradise",
+      "redHerrings": ["Saffron", "Turmeric"],
+      "tiers": {
+        "plankton": ["Black pepper", "Cinnamon", "Basil", "Oregano", "Paprika"],
+        "shoal": ["Cumin", "Thyme", "Rosemary", "Parsley", "Ginger", "Nutmeg", "Chili powder", "Mint", "Cilantro", "Dill"],
+        "rare_catch": ["Sage", "Bay leaf", "Cloves", "Cardamom", "Coriander", "Chives", "Cayenne", "Curry powder", "Allspice", "Garlic powder", "Tarragon", "Fennel seed", "Star anise", "Mustard seed", "Vanilla", "Lemongrass", "Marjoram"],
+        "deep_cut": ["Fenugreek", "Asafoetida", "Sumac", "Mace", "Galangal", "Juniper", "Caraway", "Nigella", "Ajwain", "Long pepper", "Szechuan pepper", "Annatto", "Epazote", "Lovage", "Chervil", "Savory", "Shiso", "Kaffir lime leaf", "Anise", "Sorrel"]
+      },
+      "aliases": {
+        "Black pepper": ["Pepper", "Peppercorn"],
+        "Szechuan pepper": ["Sichuan pepper"],
+        "Kaffir lime leaf": ["Makrut lime leaf", "Lime leaf"],
+        "Asafoetida": ["Hing"],
+        "Nigella": ["Black seed", "Kalonji"],
+        "Ajwain": ["Carom"],
+        "Bay leaf": ["Bay"]
+      }
+    },
+    {
+      "slug": "pizza-topping",
+      "text": "Name a pizza topping",
+      "difficulty": 1,
+      "gem": "Clams",
+      "redHerrings": ["Pineapple", "Anchovies"],
+      "tiers": {
+        "plankton": ["Pepperoni", "Mushrooms", "Sausage", "Extra cheese", "Onions"],
+        "shoal": ["Bacon", "Ham", "Green peppers", "Black olives", "Chicken", "Spinach", "Jalapeños", "Tomatoes", "Ground beef", "Basil"],
+        "rare_catch": ["Feta", "Garlic", "Artichoke hearts", "Banana peppers", "Red onion", "Sun-dried tomatoes", "BBQ chicken", "Ricotta", "Prosciutto", "Salami", "Meatballs", "Arugula", "Goat cheese", "Buffalo chicken", "Pesto", "Shrimp", "Hot honey"],
+        "deep_cut": ["Capers", "Egg", "Potato", "Corn", "Tuna", "Kimchi", "Figs", "Pear", "Gorgonzola", "Truffle", "Soppressata", "'Nduja", "Calabrian chili", "Broccoli rabe", "Mortadella", "Pistachios", "Brussels sprouts", "Smoked salmon", "Pickles", "Mac and cheese"]
+      },
+      "aliases": {
+        "Black olives": ["Olives"],
+        "Green peppers": ["Peppers", "Bell peppers"],
+        "Extra cheese": ["Cheese"],
+        "Ground beef": ["Beef", "Hamburger"]
+      }
+    },
+    {
+      "slug": "breakfast-cereal",
+      "text": "Name a breakfast cereal",
+      "difficulty": 1,
+      "gem": "Quisp",
+      "redHerrings": ["Cookie Crisp"],
+      "tiers": {
+        "plankton": ["Cheerios", "Frosted Flakes", "Froot Loops", "Lucky Charms", "Cinnamon Toast Crunch"],
+        "shoal": ["Corn Flakes", "Rice Krispies", "Cap'n Crunch", "Cocoa Puffs", "Honey Nut Cheerios", "Raisin Bran", "Special K", "Fruity Pebbles", "Apple Jacks", "Trix"],
+        "rare_catch": ["Cocoa Pebbles", "Golden Grahams", "Reese's Puffs", "Honey Bunches of Oats", "Frosted Mini-Wheats", "Kix", "Corn Pops", "Life", "Chex", "Count Chocula", "Crispix", "Honeycomb", "Cracklin' Oat Bran", "Grape-Nuts", "Weetabix", "Shreddies", "Coco Pops"],
+        "deep_cut": ["Franken Berry", "Boo Berry", "Smacks", "Golden Crisp", "Waffle Crisp", "Oreo O's", "French Toast Crunch", "Mr. T Cereal", "Krave", "Product 19", "Basic 4", "Just Right", "Wheaties", "Total", "Alpha-Bits", "Peanut Butter Crunch", "Crunch Berries", "Muesli", "Granola"]
+      },
+      "aliases": {
+        "Smacks": ["Honey Smacks", "Sugar Smacks"],
+        "Golden Crisp": ["Sugar Crisp"],
+        "Coco Pops": ["Cocoa Krispies"],
+        "Frosted Flakes": ["Frosties"],
+        "Froot Loops": ["Fruit Loops"],
+        "Cap'n Crunch": ["Captain Crunch"]
+      }
+    },
+    {
+      "slug": "dessert",
+      "text": "Name a dessert",
+      "difficulty": 1,
+      "gem": "Baked Alaska",
+      "redHerrings": ["Tiramisu", "Crème brûlée"],
+      "tiers": {
+        "plankton": ["Ice cream", "Cake", "Cookies", "Brownies", "Pie"],
+        "shoal": ["Cheesecake", "Cupcake", "Apple pie", "Pudding", "Donut", "Chocolate cake", "Sundae", "Milkshake", "Banana split", "Mousse"],
+        "rare_catch": ["Panna cotta", "Cannoli", "Macarons", "Churros", "Flan", "Gelato", "Sorbet", "Key lime pie", "Pecan pie", "Pumpkin pie", "Cobbler", "Eclair", "Baklava", "Strudel", "Trifle", "Fudge", "Carrot cake"],
+        "deep_cut": ["Pavlova", "Sticky toffee pudding", "Tarte Tatin", "Mochi", "Gulab jamun", "Kheer", "Tres leches cake", "Profiteroles", "Clafoutis", "Soufflé", "Bread pudding", "Eton mess", "Spotted dick", "Halva", "Kulfi", "Black Forest cake", "Red velvet cake", "Bananas Foster", "Zabaglione", "Semifreddo", "Mille-feuille"]
+      },
+      "aliases": {
+        "Donut": ["Doughnut"]
+      }
+    },
+    {
+      "slug": "bread",
+      "text": "Name a type of bread",
+      "difficulty": 2,
+      "gem": "Injera",
+      "redHerrings": ["Sourdough", "Brioche"],
+      "tiers": {
+        "plankton": ["White bread", "Whole wheat", "Baguette", "Rye", "Pita"],
+        "shoal": ["Ciabatta", "Focaccia", "Naan", "Bagel", "Croissant", "Tortilla", "Cornbread", "Banana bread", "Multigrain", "Pumpernickel"],
+        "rare_catch": ["Challah", "Soda bread", "Garlic bread", "English muffin", "Biscuit", "Flatbread", "Roti", "Matzo", "Pretzel", "Dinner roll", "Crumpet", "Chapati", "Hot cross bun", "Lavash", "Paratha", "Pandesal", "Monkey bread"],
+        "deep_cut": ["Fougasse", "Pão de queijo", "Bao", "Arepa", "Stollen", "Panettone", "Bánh mì", "Simit", "Lángos", "Tsoureki", "Rugbrød", "Damper", "Johnnycake", "Bammy", "Sangak", "Barbari", "Khachapuri", "Pane carasau", "Grissini", "Zopf", "Bolillo"]
+      },
+      "aliases": {
+        "Whole wheat": ["Brown bread", "Wholemeal"],
+        "Rye": ["Rye bread"],
+        "White bread": ["White"],
+        "Pita": ["Pita bread", "Pitta"],
+        "Matzo": ["Matzah"],
+        "Bao": ["Bao bun"]
+      }
+    },
+    {
+      "slug": "sandwich",
+      "text": "Name a sandwich",
+      "difficulty": 2,
+      "gem": "Fischbrötchen",
+      "redHerrings": ["Cuban", "Croque monsieur"],
+      "tiers": {
+        "plankton": ["Grilled cheese", "BLT", "Peanut butter and jelly", "Ham and cheese", "Club sandwich"],
+        "shoal": ["Reuben", "Philly cheesesteak", "Sub", "Turkey sandwich", "Tuna melt", "Egg salad", "Meatball sub", "Chicken salad", "Panini", "Sloppy joe"],
+        "rare_catch": ["Po' boy", "French dip", "Monte Cristo", "Banh mi", "Muffuletta", "Gyro", "Patty melt", "Italian beef", "Pulled pork", "Lobster roll", "Fluffernutter", "Egg and cheese", "Katsu sando", "Torta", "Bacon butty", "Cucumber sandwich", "Caprese"],
+        "deep_cut": ["Chip butty", "Chivito", "Smørrebrød", "Bocadillo", "Vada pav", "Bauru", "Pambazo", "Choripán", "Doner kebab", "Spiedie", "Beef on weck", "Hot Brown", "Pimento cheese", "Fried bologna", "Horseshoe", "Chopped cheese", "Mitraillette", "Tramezzino", "Cemita", "Francesinha"]
+      },
+      "aliases": {
+        "Peanut butter and jelly": ["PB&J", "PBJ"],
+        "Sub": ["Hoagie", "Hero", "Submarine"],
+        "Philly cheesesteak": ["Cheesesteak"],
+        "Hot Brown": ["Kentucky Hot Brown"],
+        "Cuban": ["Cubano"],
+        "Doner kebab": ["Döner"],
+        "Bacon butty": ["Bacon sarnie"],
+        "Fischbrötchen": ["Fish roll", "Fischbroetchen"]
+      }
+    },
+    {
+      "slug": "mexican-dish",
+      "text": "Name a Mexican dish",
+      "difficulty": 2,
+      "gem": "Chiles en nogada",
+      "redHerrings": ["Fajitas", "Chimichanga"],
+      "tiers": {
+        "plankton": ["Tacos", "Burrito", "Quesadilla", "Enchiladas", "Nachos"],
+        "shoal": ["Guacamole", "Tamales", "Salsa", "Churros", "Queso", "Tostada", "Elote", "Mole", "Pozole", "Carnitas"],
+        "rare_catch": ["Al pastor", "Barbacoa", "Birria", "Menudo", "Chilaquiles", "Huevos rancheros", "Flautas", "Taquitos", "Sopes", "Gorditas", "Tlayuda", "Ceviche", "Carne asada", "Chile relleno", "Arroz con leche", "Tres leches", "Horchata"],
+        "deep_cut": ["Cochinita pibil", "Pambazo", "Huaraches", "Molletes", "Esquites", "Sopa de lima", "Machaca", "Chapulines", "Escamoles", "Tacos de canasta", "Aguachile", "Pescado a la talla", "Panuchos", "Salbutes", "Caldo de res", "Capirotada", "Champurrado", "Atole", "Enfrijoladas"]
+      },
+      "aliases": {
+        "Chile relleno": ["Chiles rellenos"],
+        "Mole": ["Mole poblano"],
+        "Al pastor": ["Tacos al pastor"],
+        "Elote": ["Mexican street corn"],
+        "Tamales": ["Tamal"]
+      }
+    },
+    {
+      "slug": "seafood",
+      "text": "Name a seafood you can eat",
+      "difficulty": 1,
+      "gem": "Sea urchin",
+      "redHerrings": ["Calamari", "Caviar"],
+      "tiers": {
+        "plankton": ["Shrimp", "Salmon", "Tuna", "Lobster", "Crab"],
+        "shoal": ["Oysters", "Clams", "Scallops", "Mussels", "Cod", "Tilapia", "Squid", "Octopus", "Catfish", "Crawfish"],
+        "rare_catch": ["Halibut", "Mahi-mahi", "Sardines", "Anchovies", "Trout", "Swordfish", "Sea bass", "Haddock", "Snapper", "Mackerel", "Eel", "Flounder", "Langoustine", "Monkfish", "Sole", "Lox", "Arctic char"],
+        "deep_cut": ["Abalone", "Geoduck", "Conch", "Cuttlefish", "Sea cucumber", "Goose barnacles", "Whelk", "Cockles", "Razor clams", "Periwinkles", "Herring", "Pollock", "Turbot", "Skate", "Hake", "Branzino", "Jellyfish", "Roe", "Bonito", "Fugu"]
+      },
+      "aliases": {
+        "Shrimp": ["Prawns"],
+        "Crawfish": ["Crayfish", "Crawdads"],
+        "Sea urchin": ["Uni"],
+        "Mahi-mahi": ["Dorado"],
+        "Goose barnacles": ["Percebes", "Barnacles"],
+        "Fugu": ["Pufferfish", "Blowfish"],
+        "Roe": ["Fish eggs"]
+      }
+    }
+  ]
+}

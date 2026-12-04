@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "coffee-drink",
+      "text": "Name a coffee drink",
+      "difficulty": 2,
+      "gem": "Affogato",
+      "redHerrings": ["Flat white", "Cortado"],
+      "tiers": {
+        "plankton": ["Latte", "Cappuccino", "Espresso", "Americano", "Mocha"],
+        "shoal": ["Macchiato", "Iced coffee", "Frappuccino", "Cold brew", "Black coffee", "Caramel macchiato", "Pumpkin spice latte", "Irish coffee", "Café au lait", "Drip coffee"],
+        "rare_catch": ["Ristretto", "Lungo", "Red eye", "Breve", "Turkish coffee", "Vietnamese iced coffee", "Dalgona coffee", "Nitro cold brew", "Doppio", "Iced latte", "Café con leche", "Frappé", "Cuban coffee", "Long black", "Piccolo", "Vanilla latte", "Bulletproof coffee"],
+        "deep_cut": ["Café de olla", "Einspänner", "Galão", "Mazagran", "Qahwa", "Kopi luwak", "Yuanyang", "Bicerin", "Marocchino", "Caffè corretto", "Black eye", "Shakerato", "Egg coffee", "Café bombón", "Wiener Melange", "Kaffeost", "Pour-over", "Café Touba"]
+      },
+      "aliases": {
+        "Vietnamese iced coffee": ["Ca phe sua da"],
+        "Cuban coffee": ["Cafecito", "Cafe Cubano"],
+        "Egg coffee": ["Ca phe trung"],
+        "Black coffee": ["Filter coffee"],
+        "Pumpkin spice latte": ["PSL"]
+      }
+    },
+    {
+      "slug": "indian-dish",
+      "text": "Name an Indian dish",
+      "difficulty": 2,
+      "gem": "Bisi bele bath",
+      "redHerrings": ["Chicken tikka masala", "Vindaloo"],
+      "tiers": {
+        "plankton": ["Butter chicken", "Biryani", "Samosa", "Tandoori chicken", "Dal"],
+        "shoal": ["Palak paneer", "Chana masala", "Korma", "Dosa", "Aloo gobi", "Rogan josh", "Pakora", "Naan", "Idli", "Paneer tikka"],
+        "rare_catch": ["Malai kofta", "Dal makhani", "Rajma", "Pav bhaji", "Bhindi masala", "Chole bhature", "Gulab jamun", "Jalebi", "Raita", "Uttapam", "Sambar", "Kheer", "Pani puri", "Bhel puri", "Aloo paratha", "Matar paneer", "Keema"],
+        "deep_cut": ["Nihari", "Haleem", "Dhokla", "Undhiyu", "Litti chokha", "Pongal", "Appam", "Puttu", "Avial", "Thepla", "Misal pav", "Laal maas", "Goan fish curry", "Xacuti", "Kadhi", "Sarson da saag", "Momos", "Rasgulla", "Mysore pak", "Chicken 65"]
+      },
+      "aliases": {
+        "Pani puri": ["Golgappa", "Puchka"],
+        "Dal": ["Daal", "Dhal"],
+        "Tandoori chicken": ["Tandoori"],
+        "Butter chicken": ["Murgh makhani"],
+        "Chole bhature": ["Chole"],
+        "Kheer": ["Payasam"],
+        "Chicken tikka masala": ["Tikka masala"]
+      }
+    }
+  ]
+}

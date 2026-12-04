@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "dj-electronic-artist",
+      "text": "Name a DJ or electronic music artist",
+      "difficulty": 2,
+      "gem": "Aphex Twin",
+      "redHerrings": ["Deadmau5", "Skrillex"],
+      "tiers": {
+        "plankton": ["Calvin Harris", "David Guetta", "Marshmello", "Avicii", "Daft Punk"],
+        "shoal": ["Tiësto", "Martin Garrix", "Diplo", "Kygo", "The Chainsmokers", "Zedd", "Swedish House Mafia", "Steve Aoki", "Fred again..", "Alan Walker"],
+        "rare_catch": ["Major Lazer", "Disclosure", "Kaskade", "Armin van Buuren", "Hardwell", "Afrojack", "Dillon Francis", "Porter Robinson", "Madeon", "Flume", "Odesza", "Illenium", "Galantis", "Clean Bandit", "Rudimental", "Duke Dumont", "Fatboy Slim", "The Chemical Brothers", "The Prodigy", "Moby", "Peggy Gou", "Fisher", "John Summit", "Dom Dolla", "Anyma"],
+        "deep_cut": ["Boards of Canada", "Four Tet", "Jamie xx", "Burial", "Caribou", "Bonobo", "Justice", "Kraftwerk", "Giorgio Moroder", "Frankie Knuckles", "Larry Levan", "Carl Cox", "Paul Oakenfold", "Sasha", "John Digweed", "Richie Hawtin", "Jeff Mills", "Derrick May", "Juan Atkins", "Kevin Saunderson", "Black Coffee", "DJ Snake", "Kaytranada", "Eric Prydz", "Above & Beyond", "Ferry Corsten", "Paul van Dyk", "Charlotte de Witte", "Amelie Lens", "Solomun", "Nina Kraviz", "Sophie", "Arca", "Flying Lotus"]
+      },
+      "aliases": {
+        "Deadmau5": ["Deadmouse"]
+      }
+    },
+    {
+      "slug": "kpop-group",
+      "text": "Name a K-pop group",
+      "difficulty": 2,
+      "gem": "Wonder Girls",
+      "redHerrings": ["Huntr/x"],
+      "tiers": {
+        "plankton": ["BTS", "Blackpink", "Twice", "Stray Kids", "NewJeans"],
+        "shoal": ["EXO", "Seventeen", "Red Velvet", "Big Bang", "Girls' Generation", "aespa", "ITZY", "TXT", "ATEEZ", "(G)I-DLE", "Le Sserafim", "IVE", "NCT 127"],
+        "rare_catch": ["Super Junior", "SHINee", "2NE1", "Monsta X", "GOT7", "Enhypen", "Mamamoo", "Treasure", "iKON", "NMIXX", "Babymonster", "Illit", "Kiss of Life", "Zerobaseone", "Riize", "KARA", "f(x)", "4Minute", "Apink", "BtoB", "Infinite"],
+        "deep_cut": ["H.O.T.", "Sechs Kies", "S.E.S.", "Fin.K.L", "g.o.d", "Shinhwa", "TVXQ", "SS501", "Brown Eyed Girls", "T-ara", "Sistar", "Miss A", "After School", "Secret", "B.A.P", "Block B", "VIXX", "Oh My Girl", "Lovelyz", "GFriend", "WJSN", "Loona", "Dreamcatcher", "Everglow", "fromis_9", "STAYC", "Billlie", "Xdinary Heroes", "The Boyz", "Cravity", "P1Harmony"]
+      },
+      "aliases": {
+        "BTS": ["Bangtan Boys"],
+        "Girls' Generation": ["SNSD"],
+        "TXT": ["Tomorrow X Together"],
+        "(G)I-DLE": ["i-dle"],
+        "NCT 127": ["NCT"],
+        "TVXQ": ["DBSK", "Dong Bang Shin Ki"],
+        "Huntr/x": ["Huntrix"]
+      }
+    }
+  ]
+}

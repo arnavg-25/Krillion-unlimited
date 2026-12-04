@@ -1,0 +1,384 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "medieval-weapon",
+      "text": "Name a medieval weapon or piece of armor",
+      "difficulty": 2,
+      "gem": "Greek fire",
+      "redHerrings": [
+        "Trebuchet"
+      ],
+      "tiers": {
+        "plankton": [
+          "Sword",
+          "Shield",
+          "Bow and arrow",
+          "Spear",
+          "Axe"
+        ],
+        "shoal": [
+          "Crossbow",
+          "Mace",
+          "Lance",
+          "Helmet",
+          "Chainmail",
+          "Dagger",
+          "Longbow",
+          "Catapult",
+          "Halberd",
+          "Morning star",
+          "Flail"
+        ],
+        "rare_catch": [
+          "Pike",
+          "War hammer",
+          "Plate armor",
+          "Gauntlet",
+          "Battering ram",
+          "Claymore",
+          "Longsword",
+          "Broadsword",
+          "Rapier",
+          "Scimitar",
+          "Javelin",
+          "Sling",
+          "Ballista",
+          "Buckler",
+          "Kite shield",
+          "Great helm",
+          "Visor",
+          "Breastplate",
+          "Glaive",
+          "Poleaxe"
+        ],
+        "deep_cut": [
+          "Bill",
+          "Partisan",
+          "Bardiche",
+          "Guisarme",
+          "Voulge",
+          "Estoc",
+          "Falchion",
+          "Zweihänder",
+          "Misericorde",
+          "Rondel dagger",
+          "Stiletto",
+          "Mangonel",
+          "Onager",
+          "Siege tower",
+          "Arbalest",
+          "Caltrops",
+          "Hauberk",
+          "Gambeson",
+          "Brigandine",
+          "Coif",
+          "Pauldron",
+          "Vambrace",
+          "Greaves",
+          "Sabaton",
+          "Bascinet",
+          "Sallet",
+          "Pavise"
+        ]
+      },
+      "aliases": {
+        "Bow and arrow": [
+          "Bow",
+          "Arrow"
+        ],
+        "Chainmail": [
+          "Mail armor"
+        ],
+        "Plate armor": [
+          "Plate armour",
+          "Suit of armor",
+          "Armor"
+        ],
+        "Helmet": [
+          "Helm"
+        ]
+      }
+    },
+    {
+      "slug": "battle",
+      "text": "Name a famous battle",
+      "difficulty": 2,
+      "gem": "Battle of Salamis",
+      "redHerrings": [
+        "Battle of Thermopylae"
+      ],
+      "tiers": {
+        "plankton": [
+          "Battle of Gettysburg",
+          "D-Day",
+          "Pearl Harbor",
+          "Battle of Waterloo",
+          "Battle of Hastings"
+        ],
+        "shoal": [
+          "Battle of Stalingrad",
+          "Battle of the Bulge",
+          "Battle of Midway",
+          "Battle of Britain",
+          "Battle of Iwo Jima",
+          "Battle of Bunker Hill",
+          "Battle of the Alamo",
+          "Battle of Yorktown",
+          "Battles of Lexington and Concord",
+          "Battle of Agincourt"
+        ],
+        "rare_catch": [
+          "Battle of Trafalgar",
+          "Battle of the Somme",
+          "Battle of Verdun",
+          "Gallipoli campaign",
+          "Battle of Antietam",
+          "Battle of Saratoga",
+          "Battle of the Little Bighorn",
+          "Battle of Marathon",
+          "Battle of Okinawa",
+          "Battle of Dunkirk",
+          "Battle of Tours",
+          "Battle of Bannockburn",
+          "Battle of Austerlitz",
+          "Battle of Cannae",
+          "Battle of Gaugamela",
+          "Battle of Kursk",
+          "Battle of Fredericksburg",
+          "First Battle of Bull Run"
+        ],
+        "deep_cut": [
+          "Battle of Actium",
+          "Battle of Lepanto",
+          "Battle of Jutland",
+          "Battle of Tsushima",
+          "Battle of Leyte Gulf",
+          "Battle of the Coral Sea",
+          "Battle of Guadalcanal",
+          "Battle of Monte Cassino",
+          "Battle of Ypres",
+          "First Battle of the Marne",
+          "Battle of Tannenberg",
+          "Battle of Borodino",
+          "Battle of Leipzig",
+          "Battle of Blenheim",
+          "Battle of Culloden",
+          "Battle of Bosworth Field",
+          "Battle of Crécy",
+          "Battle of Stirling Bridge",
+          "Battle of Manzikert",
+          "Battle of Ain Jalut",
+          "Battle of Plassey",
+          "Battle of Isandlwana",
+          "Battle of Adwa",
+          "Battle of Dien Bien Phu",
+          "Battle of Inchon",
+          "Battle of Shiloh",
+          "Siege of Vicksburg",
+          "Battle of New Orleans",
+          "Battle of Red Cliffs"
+        ]
+      },
+      "aliases": {
+        "D-Day": [
+          "Normandy landings",
+          "Battle of Normandy",
+          "Operation Overlord"
+        ],
+        "Pearl Harbor": [
+          "Attack on Pearl Harbor"
+        ],
+        "Battle of the Little Bighorn": [
+          "Custer's Last Stand",
+          "Little Bighorn"
+        ],
+        "Gallipoli campaign": [
+          "Gallipoli"
+        ],
+        "First Battle of Bull Run": [
+          "Bull Run",
+          "Manassas"
+        ],
+        "Siege of Vicksburg": [
+          "Vicksburg"
+        ],
+        "Battles of Lexington and Concord": [
+          "Lexington and Concord"
+        ],
+        "First Battle of the Marne": [
+          "Marne"
+        ],
+        "Battle of Salamis": [
+          "Salamis"
+        ],
+        "Battle of Thermopylae": [
+          "Thermopylae"
+        ],
+        "Battle of Gettysburg": [
+          "Gettysburg"
+        ],
+        "Battle of Waterloo": [
+          "Waterloo"
+        ],
+        "Battle of Hastings": [
+          "Hastings"
+        ],
+        "Battle of Stalingrad": [
+          "Stalingrad"
+        ],
+        "Battle of the Bulge": [
+          "Bulge"
+        ],
+        "Battle of Midway": [
+          "Midway"
+        ],
+        "Battle of Britain": [
+          "Britain"
+        ],
+        "Battle of Iwo Jima": [
+          "Iwo Jima"
+        ],
+        "Battle of Bunker Hill": [
+          "Bunker Hill"
+        ],
+        "Battle of the Alamo": [
+          "Alamo"
+        ],
+        "Battle of Yorktown": [
+          "Yorktown"
+        ],
+        "Battle of Agincourt": [
+          "Agincourt"
+        ],
+        "Battle of Trafalgar": [
+          "Trafalgar"
+        ],
+        "Battle of the Somme": [
+          "Somme"
+        ],
+        "Battle of Verdun": [
+          "Verdun"
+        ],
+        "Battle of Antietam": [
+          "Antietam"
+        ],
+        "Battle of Saratoga": [
+          "Saratoga"
+        ],
+        "Battle of Marathon": [
+          "Marathon"
+        ],
+        "Battle of Okinawa": [
+          "Okinawa"
+        ],
+        "Battle of Dunkirk": [
+          "Dunkirk"
+        ],
+        "Battle of Tours": [
+          "Tours"
+        ],
+        "Battle of Bannockburn": [
+          "Bannockburn"
+        ],
+        "Battle of Austerlitz": [
+          "Austerlitz"
+        ],
+        "Battle of Cannae": [
+          "Cannae"
+        ],
+        "Battle of Gaugamela": [
+          "Gaugamela"
+        ],
+        "Battle of Kursk": [
+          "Kursk"
+        ],
+        "Battle of Fredericksburg": [
+          "Fredericksburg"
+        ],
+        "Battle of Actium": [
+          "Actium"
+        ],
+        "Battle of Lepanto": [
+          "Lepanto"
+        ],
+        "Battle of Jutland": [
+          "Jutland"
+        ],
+        "Battle of Tsushima": [
+          "Tsushima"
+        ],
+        "Battle of Leyte Gulf": [
+          "Leyte Gulf"
+        ],
+        "Battle of the Coral Sea": [
+          "Coral Sea"
+        ],
+        "Battle of Guadalcanal": [
+          "Guadalcanal"
+        ],
+        "Battle of Monte Cassino": [
+          "Monte Cassino"
+        ],
+        "Battle of Ypres": [
+          "Ypres"
+        ],
+        "Battle of Tannenberg": [
+          "Tannenberg"
+        ],
+        "Battle of Borodino": [
+          "Borodino"
+        ],
+        "Battle of Leipzig": [
+          "Leipzig"
+        ],
+        "Battle of Blenheim": [
+          "Blenheim"
+        ],
+        "Battle of Culloden": [
+          "Culloden"
+        ],
+        "Battle of Bosworth Field": [
+          "Bosworth Field"
+        ],
+        "Battle of Crécy": [
+          "Crécy"
+        ],
+        "Battle of Stirling Bridge": [
+          "Stirling Bridge"
+        ],
+        "Battle of Manzikert": [
+          "Manzikert"
+        ],
+        "Battle of Ain Jalut": [
+          "Ain Jalut"
+        ],
+        "Battle of Plassey": [
+          "Plassey"
+        ],
+        "Battle of Isandlwana": [
+          "Isandlwana"
+        ],
+        "Battle of Adwa": [
+          "Adwa"
+        ],
+        "Battle of Dien Bien Phu": [
+          "Dien Bien Phu"
+        ],
+        "Battle of Inchon": [
+          "Inchon"
+        ],
+        "Battle of Shiloh": [
+          "Shiloh"
+        ],
+        "Battle of New Orleans": [
+          "New Orleans"
+        ],
+        "Battle of Red Cliffs": [
+          "Red Cliffs"
+        ]
+      }
+    }
+  ]
+}
