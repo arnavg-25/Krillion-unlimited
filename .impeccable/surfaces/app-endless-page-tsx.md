@@ -1,11 +1,11 @@
 ---
 version: 1
-slug: "app-unlimited-page-tsx"
-primary_target: "app/unlimited/page.tsx"
+slug: "app-endless-page-tsx"
+primary_target: "app/endless/page.tsx"
 related_targets: ["app/page.tsx"]
 ---
 
-# Unlimited + Home (Phase 4) — shape brief
+# Endless (built as Unlimited) + Home (Phase 4) — shape brief
 
 - **Job & audience:** college friends on phones, solo, killing a few minutes. Mode: Experience (game). Home IS the game menu: a big Daily Dive buoy plus mode signposts on a sounding chart. Unbuilt modes show as "uncharted" signposts and light up per phase.
 - **Round flow (SPEC §2):** 3 s read window → 25 s timer → server scores → sink animation → reveal (tier fish, depth gained, crowd % only with ≥30 real plays, top 5 answers, the Leviathan gem) → next. Timeout or invalid = "Not on the chart", reveal still shows. Rejected input offers "Think this should count?".

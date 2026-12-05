@@ -11,8 +11,8 @@ export type { Bank, PromptCard } from "./types";
 export function supabaseConfigured(): boolean {
   return Boolean(
     process.env.NEXT_PUBLIC_SUPABASE_URL &&
-      process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
-      process.env.SUPABASE_SERVICE_ROLE_KEY,
+    process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY &&
+    process.env.SUPABASE_SERVICE_ROLE_KEY,
   );
 }
 
@@ -22,14 +22,17 @@ export function getBank(): Bank {
 }
 
 // Kept on globalThis so dev hot reloads don't invalidate rounds in flight.
-const holder = globalThis as typeof globalThis & { __fathomRoundSecret?: string };
+const holder = globalThis as typeof globalThis & {
+  __fathomRoundSecret?: string;
+};
 
 /**
  * Secret for round tokens. ROUND_TOKEN_SECRET if set; otherwise derived from
  * the service-role key; otherwise (practice mode) a per-process random value.
  */
 export function roundSecret(): string {
-  const explicit = process.env.ROUND_TOKEN_SECRET ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const explicit =
+    process.env.ROUND_TOKEN_SECRET ?? process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (explicit) return `fathom-round:${explicit}`;
   holder.__fathomRoundSecret ??= randomBytes(32).toString("hex");
   return holder.__fathomRoundSecret;

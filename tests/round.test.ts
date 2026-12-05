@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { ANSWER_MS, GRACE_MS, READ_MS, signRound, verifyRound } from "@/lib/round";
+import { ANSWER_MS, GRACE_MS, PARTY_TOKEN_MS, READ_MS, signRound, verifyPartyToken, verifyRound } from "@/lib/round";
 
 const SECRET = "test-secret";
 const claims = { p: "pasta-dish", t: 1_000_000, n: "abc" };
@@ -41,5 +41,19 @@ describe("round tokens", () => {
     expect(verifyRound(undefined, SECRET, 0)).toEqual({ ok: false, reason: "malformed" });
     expect(verifyRound("nodot", SECRET, 0)).toEqual({ ok: false, reason: "malformed" });
     expect(verifyRound("x".repeat(600), SECRET, 0)).toEqual({ ok: false, reason: "malformed" });
+  });
+
+  it("keeps party tokens and timed tokens apart", () => {
+    const party = signRound({ ...claims, k: "party" }, SECRET);
+    const timed = signRound(claims, SECRET);
+    expect(verifyRound(party, SECRET, claims.t + 1_000)).toEqual({ ok: false, reason: "malformed" });
+    expect(verifyPartyToken(timed, SECRET, claims.t + 1_000)).toEqual({ ok: false, reason: "malformed" });
+    expect(verifyPartyToken(party, SECRET, claims.t + 20 * 60_000)).toEqual({
+      ok: true,
+      claims: { ...claims, k: "party" },
+      late: false,
+    });
+    expect(verifyPartyToken(party, SECRET, claims.t + PARTY_TOKEN_MS + 1)).toEqual({ ok: false, reason: "expired" });
+    expect(verifyPartyToken(party, "other", claims.t + 1_000)).toEqual({ ok: false, reason: "bad_signature" });
   });
 });

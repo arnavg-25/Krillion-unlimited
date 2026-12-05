@@ -22,7 +22,11 @@ export function isDailyDate(s: unknown): s is string {
   if (typeof s !== "string" || !DATE_RE.test(s)) return false;
   const [y, m, d] = s.split("-").map(Number);
   const t = new Date(Date.UTC(y, m - 1, d));
-  return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d;
+  return (
+    t.getUTCFullYear() === y &&
+    t.getUTCMonth() === m - 1 &&
+    t.getUTCDate() === d
+  );
 }
 
 function toUtc(date: string): number {
@@ -53,8 +57,13 @@ const chicagoParts = new Intl.DateTimeFormat("en-CA", {
 });
 
 function partsAt(now: number) {
-  const parts = Object.fromEntries(chicagoParts.formatToParts(now).map((p) => [p.type, p.value]));
-  return { date: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) };
+  const parts = Object.fromEntries(
+    chicagoParts.formatToParts(now).map((p) => [p.type, p.value]),
+  );
+  return {
+    date: `${parts.year}-${parts.month}-${parts.day}`,
+    hour: Number(parts.hour),
+  };
 }
 
 /** The daily date (YYYY-MM-DD in Chicago) at this instant. */
@@ -144,7 +153,9 @@ export function pickDailySet(
   lastUsed: ReadonlyMap<string, string>,
 ): string[] {
   const random = seededRandom(`fathom-daily:${date}`);
-  const sorted = [...pool].sort((a, b) => (a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0));
+  const sorted = [...pool].sort((a, b) =>
+    a.slug < b.slug ? -1 : a.slug > b.slug ? 1 : 0,
+  );
   const cutoff = addDays(date, -NO_REPEAT_DAYS);
   const isFresh = (c: DailyCandidate) => {
     const used = lastUsed.get(c.slug);
@@ -173,7 +184,11 @@ export function pickDailySet(
       .sort((a, b) => {
         const ua = lastUsed.get(a.slug) ?? "";
         const ub = lastUsed.get(b.slug) ?? "";
-        return ua < ub ? -1 : ua > ub ? 1 : rank.get(a.slug)! - rank.get(b.slug)!;
+        return ua < ub
+          ? -1
+          : ua > ub
+            ? 1
+            : rank.get(a.slug)! - rank.get(b.slug)!;
       });
     for (const c of stale) {
       if (picked.length === DAILY_SIZE) break;
@@ -191,7 +206,10 @@ export function pickDailySet(
  * Every set from DAILY_EPOCH through `through`, each picked with the sets
  * before it as history. Used when there is no database to store sets in.
  */
-export function buildSchedule(pool: readonly DailyCandidate[], through: string): Map<string, string[]> {
+export function buildSchedule(
+  pool: readonly DailyCandidate[],
+  through: string,
+): Map<string, string[]> {
   const schedule = new Map<string, string[]>();
   const lastUsed = new Map<string, string>();
   for (let date = DAILY_EPOCH; date <= through; date = addDays(date, 1)) {
@@ -220,6 +238,11 @@ export function shareSquares(tiers: readonly (TierKey | null)[]): string {
 }
 
 /** "Fathom #4 · 3,150 m", the squares, then the link. Never the words. */
-export function shareText(opts: { number: number; depth: number; tiers: readonly (TierKey | null)[]; url: string }): string {
+export function shareText(opts: {
+  number: number;
+  depth: number;
+  tiers: readonly (TierKey | null)[];
+  url: string;
+}): string {
   return `Fathom #${opts.number} · ${opts.depth.toLocaleString("en-US")} m\n${shareSquares(opts.tiers)}\n${opts.url}`;
 }

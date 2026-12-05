@@ -10,7 +10,7 @@ const body = z.object({
 });
 
 /**
- * Serve the next Unlimited prompt (text only, never answers) with a signed
+ * Serve the next Endless prompt (text only, never answers) with a signed
  * round token. The client sends the slugs it has already seen; once the
  * pool is exhausted the server starts it over and says so.
  */

@@ -1,11 +1,21 @@
 import "server-only";
 
-import { addDays, NO_REPEAT_DAYS, pickDailySet, type DailyCandidate } from "@/lib/daily";
+import {
+  addDays,
+  NO_REPEAT_DAYS,
+  pickDailySet,
+  type DailyCandidate,
+} from "@/lib/daily";
 import { PACKS } from "@/lib/seed/schema";
 import { getSupabaseAdminClient } from "@/lib/supabase/server";
 import { isTierKey } from "@/lib/tiers";
 import type { RevealAnswer } from "@/lib/reveal";
-import { AlreadyPlayedError, type Bank, type DailyPlay, type PromptCard } from "./types";
+import {
+  AlreadyPlayedError,
+  type Bank,
+  type DailyPlay,
+  type PromptCard,
+} from "./types";
 
 function packName(slug: string): string {
   return (PACKS as Record<string, string>)[slug] ?? slug;
@@ -32,7 +42,12 @@ async function promptRow(slug: string): Promise<PromptRow | null> {
   return data;
 }
 
-const toCard = (r: PromptRow): PromptCard => ({ slug: r.slug, text: r.text, pack: r.pack, packName: packName(r.pack) });
+const toCard = (r: PromptRow): PromptCard => ({
+  slug: r.slug,
+  text: r.text,
+  pack: r.pack,
+  packName: packName(r.pack),
+});
 
 async function storedDailyIds(date: string): Promise<number[] | null> {
   const { data, error } = await getSupabaseAdminClient()
@@ -52,7 +67,9 @@ async function createDailySet(date: string): Promise<number[] | null> {
       .from("prompts")
       .select("id, slug, pack, difficulty")
       .eq("is_daily_eligible", true)
-      .returns<{ id: number; slug: string; pack: string; difficulty: number }[]>(),
+      .returns<
+        { id: number; slug: string; pack: string; difficulty: number }[]
+      >(),
     admin
       .from("daily_sets")
       .select("date, prompt_ids")
@@ -74,14 +91,21 @@ async function createDailySet(date: string): Promise<number[] | null> {
       if (slug) lastUsed.set(slug, set.date);
     }
   }
-  const candidates: DailyCandidate[] = rows.map((r) => ({ slug: r.slug, pack: r.pack, difficulty: r.difficulty }));
+  const candidates: DailyCandidate[] = rows.map((r) => ({
+    slug: r.slug,
+    pack: r.pack,
+    difficulty: r.difficulty,
+  }));
   const slugs = pickDailySet(date, candidates, lastUsed);
   if (slugs.length < 7) return null;
 
   // Two requests may race to create the same day: the first insert wins, both read it back.
   const { error } = await admin
     .from("daily_sets")
-    .upsert({ date, prompt_ids: slugs.map((s) => idBySlug.get(s)!) }, { onConflict: "date", ignoreDuplicates: true });
+    .upsert(
+      { date, prompt_ids: slugs.map((s) => idBySlug.get(s)!) },
+      { onConflict: "date", ignoreDuplicates: true },
+    );
   if (error) fail("save daily set", error);
   return storedDailyIds(date);
 }
@@ -90,7 +114,9 @@ async function createDailySet(date: string): Promise<number[] | null> {
 export const supabaseBank: Bank = {
   kind: "supabase",
   async listPrompts(pack) {
-    let q = getSupabaseAdminClient().from("prompts").select("id, slug, text, pack");
+    let q = getSupabaseAdminClient()
+      .from("prompts")
+      .select("id, slug, text, pack");
     if (pack) q = q.eq("pack", pack);
     const { data, error } = await q.returns<PromptRow[]>();
     if (error) fail("list prompts", error);
@@ -105,10 +131,19 @@ export const supabaseBank: Bank = {
     if (!row) return null;
     const { data, error } = await getSupabaseAdminClient()
       .from("answers")
-      .select("id, canonical, seed_tier, is_gem, is_red_herring, aliases(alias)")
+      .select(
+        "id, canonical, seed_tier, is_gem, is_red_herring, aliases(alias)",
+      )
       .eq("prompt_id", row.id)
       .returns<
-        { id: number; canonical: string; seed_tier: string; is_gem: boolean; is_red_herring: boolean; aliases: { alias: string }[] }[]
+        {
+          id: number;
+          canonical: string;
+          seed_tier: string;
+          is_gem: boolean;
+          is_red_herring: boolean;
+          aliases: { alias: string }[];
+        }[]
       >();
     if (error) fail("load answers", error);
     return (data ?? []).flatMap((a): RevealAnswer[] =>
@@ -136,21 +171,26 @@ export const supabaseBank: Bank = {
       .returns<{ answer_id: number; plays: number; prompt_total: number }[]>();
     if (error) fail("load crowd stats", error);
     const rows = data ?? [];
-    return { total: rows[0]?.prompt_total ?? 0, byAnswer: new Map(rows.map((r) => [r.answer_id, r.plays])) };
+    return {
+      total: rows[0]?.prompt_total ?? 0,
+      byAnswer: new Map(rows.map((r) => [r.answer_id, r.plays])),
+    };
   },
   async recordPlay(play) {
     const row = await promptRow(play.promptSlug);
     if (!row) return;
-    const { error } = await getSupabaseAdminClient().from("plays").insert({
-      user_id: play.userId,
-      prompt_id: row.id,
-      answer_id: play.answerId,
-      raw_input: play.rawInput,
-      tier: play.tier,
-      points: play.points,
-      mode: play.mode ?? "unlimited",
-      daily_date: play.dailyDate ?? null,
-    });
+    const { error } = await getSupabaseAdminClient()
+      .from("plays")
+      .insert({
+        user_id: play.userId,
+        prompt_id: row.id,
+        answer_id: play.answerId,
+        raw_input: play.rawInput,
+        tier: play.tier,
+        points: play.points,
+        mode: play.mode ?? "unlimited",
+        daily_date: play.dailyDate ?? null,
+      });
     if (error?.code === "23505") throw new AlreadyPlayedError();
     if (error) fail("save play", error);
   },
@@ -178,7 +218,13 @@ export const supabaseBank: Bank = {
       .eq("mode", "daily")
       .eq("daily_date", date)
       .returns<
-        { raw_input: string; tier: string | null; points: number; prompts: { slug: string } | null; answers: { canonical: string } | null }[]
+        {
+          raw_input: string;
+          tier: string | null;
+          points: number;
+          prompts: { slug: string } | null;
+          answers: { canonical: string } | null;
+        }[]
       >();
     if (error) fail("load daily plays", error);
     return (data ?? []).flatMap((r): DailyPlay[] =>

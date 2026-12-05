@@ -69,6 +69,56 @@ async function playDaily(page: Page, prefix: string, book: Map<string, string[]>
   await shot(page, `${prefix}-home-after-daily`);
 }
 
+/** Any plankton answer for a prompt, for Puffer Party passes. */
+function easyAnswer(book: Map<string, string[]>, text: string, n: number): string {
+  return book.get(text)?.[n % 2 === 0 ? 0 : 1] ?? "";
+}
+
+async function playParty(page: Page, prefix: string, book: Map<string, string[]>) {
+  await page.goto(`${BASE}/party`);
+  await page.evaluate(() => window.localStorage.removeItem("fathom:party"));
+  await page.reload();
+  await page.getByLabel("Player 1 name").fill("Ana");
+  await page.getByLabel("Player 2 name").fill("Bo");
+  await page.getByRole("button", { name: "Add a player" }).click();
+  await page.getByLabel("Player 3 name").fill("Cyrus");
+  await page.getByRole("button", { name: "One fewer life" }).click();
+  await page.getByRole("button", { name: "One fewer life" }).click();
+  await page.waitForTimeout(300);
+  await shot(page, `${prefix}-party-setup`);
+  await page.getByRole("button", { name: "Start with 3" }).click();
+  await page.getByRole("heading", { name: /Pass the phone to Ana/ }).waitFor();
+  await shot(page, `${prefix}-party-handoff`);
+  await page.getByRole("button", { name: "Ana: start" }).click();
+  const prompt = page.locator("h1#party-prompt");
+  await prompt.waitFor();
+  const text = (await prompt.textContent()) ?? "";
+  await page.waitForTimeout(400);
+  await shot(page, `${prefix}-party-playing`);
+  await page.locator("#party-answer").fill("zzzz qqq");
+  await page.getByRole("button", { name: "Drop" }).click();
+  await page.getByText("Not on the chart").waitFor();
+  await shot(page, `${prefix}-party-nope`);
+  await page.locator("#party-answer").fill(easyAnswer(book, text, 0));
+  await page.getByRole("button", { name: "Drop" }).click();
+  await page.getByText(/\+\d+$/).first().waitFor();
+  await page.waitForTimeout(250);
+  await shot(page, `${prefix}-party-pass`);
+  // Let the fuse burn down: the swollen puffer, then the pop.
+  await page.waitForFunction(() => document.querySelector("[class*=puffer-jitter]") !== null, null, { timeout: 40_000 });
+  await shot(page, `${prefix}-party-swollen`);
+  await page.getByRole("heading", { name: /Pop!/ }).waitFor({ timeout: 40_000 });
+  await page.waitForTimeout(500);
+  await shot(page, `${prefix}-party-pop`);
+  // One more pop ends it (one life each).
+  await page.getByRole("button", { name: /: next prompt$/ }).click();
+  await page.getByRole("heading", { name: /Pop!/ }).waitFor({ timeout: 40_000 });
+  await page.getByRole("button", { name: "See who won" }).click();
+  await page.getByRole("heading", { name: /wins$/ }).waitFor();
+  await page.waitForTimeout(600);
+  await shot(page, `${prefix}-party-winner`);
+}
+
 async function main() {
   const book = answerBook();
   mkdirSync(OUT, { recursive: true });
@@ -82,9 +132,15 @@ async function main() {
     await page.waitForLoadState("networkidle");
     await shot(page, `${size.name}-home`);
 
-    await page.goto(`${BASE}/unlimited`);
+    if (process.env.ONLY_PARTY === "1") {
+      await playParty(page, size.name, book);
+      await ctx.close();
+      continue;
+    }
+
+    await page.goto(`${BASE}/endless`);
     await page.waitForLoadState("networkidle");
-    await shot(page, `${size.name}-unlimited-setup`);
+    await shot(page, `${size.name}-endless-setup`);
 
     await page.getByRole("button", { name: /start diving|keep diving/i }).click();
     await page.getByRole("heading", { level: 1 }).waitFor();
@@ -98,6 +154,7 @@ async function main() {
     await page.waitForTimeout(1400);
     await shot(page, `${size.name}-reveal`);
 
+    if (process.env.SKIP_PARTY !== "1") await playParty(page, size.name, book);
     if (process.env.SKIP_DAILY !== "1") await playDaily(page, size.name, book);
     await ctx.close();
   }

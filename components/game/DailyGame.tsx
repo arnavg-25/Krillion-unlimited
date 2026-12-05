@@ -729,10 +729,10 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
         </ol>
 
         <Link
-          href="/unlimited"
+          href="/endless"
           className="mt-5 inline-flex min-h-11 items-center gap-2 font-semibold text-paper underline decoration-2 underline-offset-4 hover:decoration-buoy"
         >
-          Keep diving in Unlimited
+          Keep diving in Endless
           <ArrowRight size={14} />
         </Link>
 

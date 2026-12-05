@@ -14,7 +14,12 @@ import { TIERS, depthMeters, type TierKey } from "@/lib/tiers";
 export const CROWD_MIN_PLAYS = 30;
 
 /** Crowd tiers, shallow → deep. Gems and red herrings are curated-only. */
-export const CROWD_LADDER = ["plankton", "shoal", "rare_catch", "deep_cut"] as const;
+export const CROWD_LADDER = [
+  "plankton",
+  "shoal",
+  "rare_catch",
+  "deep_cut",
+] as const;
 export type CrowdTier = (typeof CROWD_LADDER)[number];
 
 /** Share thresholds as whole percentages so boundaries are exact (no float error). */
@@ -46,11 +51,26 @@ export interface Score {
   observedTier?: CrowdTier;
 }
 
-const NOT_ON_THE_CHART: Score = { tier: null, points: 0, depth: 0, source: "none" };
+const NOT_ON_THE_CHART: Score = {
+  tier: null,
+  points: 0,
+  depth: 0,
+  source: "none",
+};
 
-function score(tier: TierKey, source: ScoreSource, observedTier?: CrowdTier): Score {
+function score(
+  tier: TierKey,
+  source: ScoreSource,
+  observedTier?: CrowdTier,
+): Score {
   const points = TIERS[tier].points;
-  return { tier, points, depth: depthMeters(points), source, ...(observedTier ? { observedTier } : {}) };
+  return {
+    tier,
+    points,
+    depth: depthMeters(points),
+    source,
+    ...(observedTier ? { observedTier } : {}),
+  };
 }
 
 function wholeCount(n: number): number {
@@ -69,7 +89,10 @@ export function seedOnLadder(seedTier: TierKey): CrowdTier {
 }
 
 /** Tier the crowd alone would give, from this answer's share of plays. */
-export function observedTier(answerPlays: number, promptPlays: number): CrowdTier {
+export function observedTier(
+  answerPlays: number,
+  promptPlays: number,
+): CrowdTier {
   const a = wholeCount(answerPlays);
   const p = wholeCount(promptPlays);
   if (p === 0) return "deep_cut";
@@ -92,7 +115,10 @@ export function clampToSeed(observed: CrowdTier, seed: CrowdTier): CrowdTier {
  * Score one submission. Pass `null` for a timeout or an unmatched answer.
  * Counts are the prompt's valid plays as the server sees them for this round.
  */
-export function scoreAnswer(answer: ScoredAnswer | null, counts: CrowdCounts): Score {
+export function scoreAnswer(
+  answer: ScoredAnswer | null,
+  counts: CrowdCounts,
+): Score {
   if (!answer) return NOT_ON_THE_CHART;
   if (answer.isGem) return score("leviathan", "gem");
   if (answer.isRedHerring) return score("red_herring", "red_herring");

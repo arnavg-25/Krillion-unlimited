@@ -233,6 +233,20 @@ body {
 }
 
 /* The anglerfish lure breathes. */
+/* Puffer Party: the puffer trembles when the fuse is nearly gone. */
+.puffer-jitter {
+  animation: puffer-jitter 140ms steps(2) infinite;
+}
+
+@keyframes puffer-jitter {
+  0% {
+    translate: -2px 0;
+  }
+  100% {
+    translate: 2px 1px;
+  }
+}
+
 .lure {
   animation: lure-glow 2.4s ease-in-out infinite;
 }
@@ -247,7 +261,8 @@ body {
   .caustics,
   .bubble,
   .drifter,
-  .lure {
+  .lure,
+  .puffer-jitter {
     animation: none !important;
   }
   .bubble,

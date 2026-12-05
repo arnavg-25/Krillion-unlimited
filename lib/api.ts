@@ -2,7 +2,10 @@
 
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 
-const supabaseOn = Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+const supabaseOn = Boolean(
+  process.env.NEXT_PUBLIC_SUPABASE_URL &&
+  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
+);
 
 /** With Supabase on, every player gets an anonymous session before their first dive. */
 export async function ensurePlayer(): Promise<void> {
@@ -24,7 +27,11 @@ export class ApiError extends Error {
 }
 
 /** POST JSON; signs in anonymously and retries once on 401. */
-export async function postJson<T>(url: string, body: unknown, retried = false): Promise<T> {
+export async function postJson<T>(
+  url: string,
+  body: unknown,
+  retried = false,
+): Promise<T> {
   let res: Response;
   try {
     res = await fetch(url, {

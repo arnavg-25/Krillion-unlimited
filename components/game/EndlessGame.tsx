@@ -2,7 +2,14 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
-import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+} from "react";
 import { DepthGauge } from "@/components/ocean/DepthGauge";
 import { OceanBackdrop } from "@/components/ocean/OceanBackdrop";
 import { ArrowLeft } from "@/components/ui/icons";
@@ -14,7 +21,13 @@ import type { Reveal } from "@/lib/reveal";
 import { play, preloadSounds, TIER_SOUND } from "@/lib/sound";
 import type { TierKey } from "@/lib/tiers";
 import { RevealCard } from "./RevealCard";
-import { AnswerDock, PromptStage, useRoundClock, type DockState, type Round } from "./Round";
+import {
+  AnswerDock,
+  PromptStage,
+  useRoundClock,
+  type DockState,
+  type Round,
+} from "./Round";
 
 type Phase =
   | { kind: "setup" }
@@ -27,7 +40,12 @@ type Phase =
 interface Logbook {
   depth: number;
   dives: number;
-  best: { points: number; tier: TierKey; answer: string; prompt: string } | null;
+  best: {
+    points: number;
+    tier: TierKey;
+    answer: string;
+    prompt: string;
+  } | null;
   /** Answers in a row that weren't plankton (or a miss). */
   streak: number;
   /** Slugs seen per pack filter ("all" for no filter). */
@@ -35,8 +53,15 @@ interface Logbook {
   pack: string | null;
 }
 
-const EMPTY_LOG: Logbook = { depth: 0, dives: 0, best: null, streak: 0, seen: {}, pack: null };
-const logStore = localStore<Logbook>("fathom:unlimited", EMPTY_LOG);
+const EMPTY_LOG: Logbook = {
+  depth: 0,
+  dives: 0,
+  best: null,
+  streak: 0,
+  seen: {},
+  pack: null,
+};
+const logStore = localStore<Logbook>("fathom:endless", EMPTY_LOG);
 /** Depth at which the sea is fully dark. */
 const DARK_AT = 8000;
 
@@ -54,8 +79,16 @@ const ERRORS: Record<string, string> = {
   signed_out: "Couldn't get you aboard. Try again in a moment.",
 };
 
-export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }[] }) {
-  const stored = useSyncExternalStore(logStore.subscribe, logStore.get, logStore.getServer);
+export function EndlessGame({
+  packs,
+}: {
+  packs: { slug: string; name: string }[];
+}) {
+  const stored = useSyncExternalStore(
+    logStore.subscribe,
+    logStore.get,
+    logStore.getServer,
+  );
   const log = useMemo<Logbook>(() => ({ ...EMPTY_LOG, ...stored }), [stored]);
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
   const [input, setInput] = useState("");
@@ -79,19 +112,34 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
     setInput("");
     try {
       await ensurePlayer();
-      const res = await postJson<{ prompt: PromptCard; token: string; restarted: boolean; practice: boolean }>(
-        "/api/unlimited/next",
-        { pack: log.pack, exclude: log.seen[packKey] ?? [] },
-      );
+      const res = await postJson<{
+        prompt: PromptCard;
+        token: string;
+        restarted: boolean;
+        practice: boolean;
+      }>("/api/endless/next", {
+        pack: log.pack,
+        exclude: log.seen[packKey] ?? [],
+      });
       setPractice(res.practice);
       const seen = res.restarted ? [] : (log.seen[packKey] ?? []);
-      saveLog({ ...log, seen: { ...log.seen, [packKey]: [...seen, res.prompt.slug] } });
+      saveLog({
+        ...log,
+        seen: { ...log.seen, [packKey]: [...seen, res.prompt.slug] },
+      });
       submitting.current = false;
-      setPhase({ kind: "playing", round: { prompt: res.prompt, token: res.token, servedAt: Date.now() } });
+      setPhase({
+        kind: "playing",
+        round: { prompt: res.prompt, token: res.token, servedAt: Date.now() },
+      });
       void play("drop");
     } catch (err) {
       const code = err instanceof ApiError ? err.code : "server_error";
-      setPhase({ kind: "error", message: ERRORS[code] ?? "The chart room jammed. Try again.", retry: "next" });
+      setPhase({
+        kind: "error",
+        message: ERRORS[code] ?? "The chart room jammed. Try again.",
+        retry: "next",
+      });
     }
   }, [log, packKey, saveLog]);
 
@@ -101,22 +149,34 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
       submitting.current = true;
       setPhase({ kind: "scoring", round });
       try {
-        const { reveal, practice: p } = await postJson<{ reveal: Reveal; practice: boolean }>("/api/unlimited/answer", {
+        const { reveal, practice: p } = await postJson<{
+          reveal: Reveal;
+          practice: boolean;
+        }>("/api/endless/answer", {
           token: round.token,
           input,
           timedOut,
         });
         setPractice(p);
         const prev = readLog();
-        const better = reveal.tier && reveal.answer && (!prev.best || reveal.points > prev.best.points);
+        const better =
+          reveal.tier &&
+          reveal.answer &&
+          (!prev.best || reveal.points > prev.best.points);
         saveLog({
           ...prev,
           depth: prev.depth + reveal.depth,
           dives: prev.dives + 1,
           best: better
-            ? { points: reveal.points, tier: reveal.tier!, answer: reveal.answer!, prompt: round.prompt.text }
+            ? {
+                points: reveal.points,
+                tier: reveal.tier!,
+                answer: reveal.answer!,
+                prompt: round.prompt.text,
+              }
             : prev.best,
-          streak: reveal.tier && reveal.tier !== "plankton" ? prev.streak + 1 : 0,
+          streak:
+            reveal.tier && reveal.tier !== "plankton" ? prev.streak + 1 : 0,
         });
         setRunDepth((d) => d + reveal.depth);
         setPhase({ kind: "reveal", round, reveal, gained: reveal.depth });
@@ -128,7 +188,11 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
           void nextDive();
           return;
         }
-        setPhase({ kind: "error", message: ERRORS[code] ?? "The chart room jammed. Try again.", retry: "submit" });
+        setPhase({
+          kind: "error",
+          message: ERRORS[code] ?? "The chart room jammed. Try again.",
+          retry: "submit",
+        });
       }
     },
     [input, nextDive, saveLog],
@@ -147,7 +211,11 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
   useEffect(() => {
     if (phase.kind !== "reveal") return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Enter" && !(e.target instanceof HTMLButtonElement) && !(e.target instanceof HTMLInputElement)) {
+      if (
+        e.key === "Enter" &&
+        !(e.target instanceof HTMLButtonElement) &&
+        !(e.target instanceof HTMLInputElement)
+      ) {
         e.preventDefault();
         void nextDive();
       }
@@ -156,8 +224,14 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
     return () => window.removeEventListener("keydown", onKey);
   }, [phase.kind, nextDive]);
 
-  const round = phase.kind === "playing" || phase.kind === "scoring" || phase.kind === "reveal" ? phase.round : null;
-  const shake = phase.kind === "reveal" && phase.reveal.tier === "leviathan" && !reduced;
+  const round =
+    phase.kind === "playing" ||
+    phase.kind === "scoring" ||
+    phase.kind === "reveal"
+      ? phase.round
+      : null;
+  const shake =
+    phase.kind === "reveal" && phase.reveal.tier === "leviathan" && !reduced;
   const dockState: DockState =
     phase.kind === "reveal" || phase.kind === "setup"
       ? "hidden"
@@ -187,8 +261,12 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
             <ArrowLeft size={14} />
             Menu
           </Link>
-          <span className="ml-auto text-paper" aria-label={`This run: ${fmt(runDepth)} metres`}>
-            <span className="font-pixel text-sm">{fmt(runDepth)}</span> <span className="text-sm font-semibold">m</span>
+          <span
+            className="ml-auto text-paper"
+            aria-label={`This run: ${fmt(runDepth)} metres`}
+          >
+            <span className="font-pixel text-sm">{fmt(runDepth)}</span>{" "}
+            <span className="text-sm font-semibold">m</span>
           </span>
           <MuteToggle />
         </header>
@@ -208,7 +286,10 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
             <p className="font-pixel text-sm text-foam" role="status">
               Lowering the line…
             </p>
-            <div className="mt-4 h-[4.3rem] w-4/5 border-l-2 border-dashed border-foam/50" aria-hidden />
+            <div
+              className="mt-4 h-[4.3rem] w-4/5 border-l-2 border-dashed border-foam/50"
+              aria-hidden
+            />
           </section>
         ) : null}
 
@@ -219,7 +300,8 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
               type="button"
               className="btn btn-coral mt-4"
               onClick={() => {
-                if (phase.retry === "submit" && round) void submit(round, false);
+                if (phase.retry === "submit" && round)
+                  void submit(round, false);
                 else void nextDive();
               }}
             >
@@ -294,14 +376,24 @@ function Setup({
   onPack: (pack: string | null) => void;
   onStart: () => void;
 }) {
-  const options = [{ slug: null as string | null, name: "All waters" }, ...packs];
+  const options = [
+    { slug: null as string | null, name: "All waters" },
+    ...packs,
+  ];
   return (
-    <section aria-labelledby="unlimited-title" className="flex flex-1 flex-col pt-8 pb-8">
-      <h1 id="unlimited-title" className="font-pixel text-4xl leading-none text-paper">
-        Unlimited
+    <section
+      aria-labelledby="endless-title"
+      className="flex flex-1 flex-col pt-8 pb-8"
+    >
+      <h1
+        id="endless-title"
+        className="font-pixel text-4xl leading-none text-paper"
+      >
+        Endless
       </h1>
       <p className="mt-4 max-w-[34ch] text-lg leading-snug text-foam">
-        Endless prompts. Name the thing nobody else would, and keep sinking.
+        Prompt after prompt, no cap. Name the thing nobody else would, and keep
+        sinking.
       </p>
 
       <fieldset className="mt-8">
@@ -335,23 +427,35 @@ function Setup({
               ["All-time", `${fmt(log.depth)} m`],
               ["Streak", fmt(log.streak)],
             ].map(([k, v]) => (
-              <div key={k} className="flex flex-col-reverse gap-1 border-foam/40 px-3 py-2.5 not-first:border-l-2">
+              <div
+                key={k}
+                className="flex flex-col-reverse gap-1 border-foam/40 px-3 py-2.5 not-first:border-l-2"
+              >
                 <dt className="text-sm text-foam">{k}</dt>
-                <dd className="font-pixel text-lg leading-none text-paper">{v}</dd>
+                <dd className="font-pixel text-lg leading-none text-paper">
+                  {v}
+                </dd>
               </div>
             ))}
           </dl>
           {log.best ? (
             <p className="mt-3 text-foam">
-              Deepest single dive: <span className="font-semibold text-paper">{log.best.answer}</span>,{" "}
-              {fmt(log.best.points * 10)} m
+              Deepest single dive:{" "}
+              <span className="font-semibold text-paper">
+                {log.best.answer}
+              </span>
+              , {fmt(log.best.points * 10)} m
             </p>
           ) : null}
         </section>
       ) : null}
 
       <div className="mt-auto pt-10">
-        <button type="button" className="btn btn-buoy w-full text-lg" onClick={onStart}>
+        <button
+          type="button"
+          className="btn btn-buoy w-full text-lg"
+          onClick={onStart}
+        >
           {log.dives > 0 ? "Keep diving" : "Start diving"}
         </button>
       </div>

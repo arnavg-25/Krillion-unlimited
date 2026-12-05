@@ -33,8 +33,15 @@ export const seedPromptSchema = z
       .string()
       .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "kebab-case, e.g. pasta-shape")
       .max(60)
-      .describe("Stable id used for idempotent upserts. Never change it once seeded."),
-    text: z.string().trim().min(3).max(140).describe('What the player sees, e.g. "Name a pasta shape"'),
+      .describe(
+        "Stable id used for idempotent upserts. Never change it once seeded.",
+      ),
+    text: z
+      .string()
+      .trim()
+      .min(3)
+      .max(140)
+      .describe('What the player sees, e.g. "Name a pasta shape"'),
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     dailyEligible: z.boolean().default(true),
     gem: answerText.describe("The one hand-picked Leviathan answer"),

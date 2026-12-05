@@ -93,7 +93,7 @@ answer_suggestions(id, prompt_id, raw_input, user_id, created_at, resolved bool)
 ```
 
 - Row Level Security on every table. Users insert/read only their own plays. Room data is readable by room members.
-- One daily play per user per daily set (unique constraint). Unlimited and party modes have **no limits**.
+- One daily play per user per daily set (unique constraint). Endless and party modes have **no limits**.
 - Basic rate limit: max 1 scored submission per user per 2 seconds.
 
 ---
@@ -117,7 +117,7 @@ answer_suggestions(id, prompt_id, raw_input, user_id, created_at, resolved bool)
 - One attempt per day. Progress survives refresh.
 - End screen: total depth, per-prompt tiers, and a **share card** that is text + emoji tier squares with depth, without revealing the words. Copy-to-clipboard + native share.
 
-### Unlimited
+### Endless (formerly "Unlimited")
 - Endless random prompts, optional pack filter, no cap. Never repeat a prompt until the pool is exhausted for that user.
 - Tracks session depth, best single dive, and current "streak" of non-plankton answers.
 
@@ -191,7 +191,7 @@ Impeccable is installed in this project. Use it like this:
 ## 7. Project structure
 
 ```
-app/                 routes: /, /daily, /unlimited, /party, /versus, /r/[code], /archive, /friends, /me, /admin
+app/                 routes: /, /daily, /endless, /party, /versus, /r/[code], /archive, /friends, /me, /admin
 components/          game/, fish/, ocean/, ui/
 lib/                 scoring.ts, match.ts, daily.ts, supabase/{client,server}.ts, sound.ts
 supabase/migrations/
@@ -209,7 +209,7 @@ Also create a short `CLAUDE.md` at the repo root summarizing: stack, commands, t
 1. **Scaffold**: Next.js + Tailwind + fonts + palette, `.gitignore`/`.env.example`, `CLAUDE.md`, Supabase client setup, first migration. git init + first commit (verify no secrets staged).
 2. **Brain**: `match.ts` + `scoring.ts` with full Vitest suites. No UI yet.
 3. **Content**: seed JSON schema, generate the first 30 prompts across packs, validator + seed script. Then continue generating to 150+ in batches.
-4. **Unlimited mode** end-to-end with the full visual design, fish icons, depth gauge, reveal, and sound. Run screenshots and polish. This sets the visual bar for everything else.
+4. **Endless mode** (built as "Unlimited") end-to-end with the full visual design, fish icons, depth gauge, reveal, and sound. Run screenshots and polish. This sets the visual bar for everything else.
 5. **Daily Dive** + share card + daily rotation.
 6. **Puffer Party** (local pass-and-play).
 7. **Versus** with Realtime rooms, server-synced timers, simultaneous reveal, rematch, reconnect.

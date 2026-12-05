@@ -22,7 +22,10 @@ export type SpriteName =
   | "deep_cut"
   | "leviathan"
   | "boot"
-  | "sub";
+  | "sub"
+  | "puffer"
+  | "puffed"
+  | "burst";
 
 export const SPRITES: Record<SpriteName, readonly string[]> = {
   // A copepod: twitchy antennae, one bright eye.
@@ -174,6 +177,63 @@ export const SPRITES: Record<SpriteName, readonly string[]> = {
     "................",
     "................",
     "................",
+    "................",
+    "................",
+  ],
+  // Puffer Party's pufferfish, calm: buoy body, paper belly, coral tail.
+  puffer: [
+    "................",
+    "................",
+    "................",
+    "................",
+    "......kkkk......",
+    "....kkbbbbkk....",
+    "...kbbbbbbbbk.k.",
+    "..kbpkbbbbbbbkck",
+    "..kbkkbbbbbbbbck",
+    ".kkbbbbbbbbbbkck",
+    "..kpppppppppk.k.",
+    "...kkppppppkk...",
+    ".....kkkkkk.....",
+    "................",
+    "................",
+    "................",
+  ],
+  // The same puffer, swollen round with coral spines out.
+  puffed: [
+    "....c..c..c.....",
+    ".c..kkkkkkk..c..",
+    "...kbbbbbbbbk...",
+    "c.kbbbbbbbbbbk.c",
+    "..kbpkbbbbbbbk..",
+    "ckbbkkbbbbbbbbkc",
+    ".kbbbbbbbbbbbbk.",
+    "ckkbbbbbbbbbbbkc",
+    ".kbbbbbbbbbbbbk.",
+    "ckppppppppppppkc",
+    "..kppppppppppk..",
+    "c.kppppppppppk.c",
+    "...kppppppppk...",
+    ".c..kkkkkkkk.c..",
+    "....c..c..c.....",
+    "................",
+  ],
+  // Pop: what's left of the puffer.
+  burst: [
+    "................",
+    "..c.....b.....c.",
+    "...c....b....c..",
+    "....k.......k...",
+    "................",
+    ".b.....kk.....b.",
+    "bb..k.kbbk.k..bb",
+    "......kbbk......",
+    ".......kk.......",
+    "..p.k......k.p..",
+    "................",
+    "....c...b...c...",
+    "...c....b....c..",
+    "..c...........c.",
     "................",
     "................",
   ],

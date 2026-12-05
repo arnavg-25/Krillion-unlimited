@@ -12,7 +12,7 @@ Next.js (App Router) + TypeScript (strict) + Tailwind CSS; Supabase (Postgres, a
 
 ## Users
 
-College friends playing on their phones, casual but competitive. Common scenes: killing a few minutes solo (Daily Dive, Unlimited), a group passing one phone around a table or couch (Puffer Party), or friends each on their own phone in an online room (Versus). The product is public from day one, so strangers will also arrive via shared links and share cards.
+College friends playing on their phones, casual but competitive. Common scenes: killing a few minutes solo (Daily Dive, Endless), a group passing one phone around a table or couch (Puffer Party), or friends each on their own phone in an online room (Versus). The product is public from day one, so strangers will also arrive via shared links and share cards.
 
 ## Product Purpose
 
@@ -30,7 +30,7 @@ Rarity is the score. A valid-but-obscure answer beats an obvious one, using hand
 
 ## Capabilities and Constraints
 
-- Modes: Daily Dive (7 prompts, same for everyone, one attempt per day), Unlimited, Puffer Party (local pass-and-play, lives + hidden fuse), Versus (online rooms of 2–8, Go Deep / Go Shallow), Archive, Friends + Profile, Admin.
+- Modes: Daily Dive (7 prompts, same for everyone, one attempt per day), Endless, Puffer Party (local pass-and-play, lives + hidden fuse), Versus (online rooms of 2–8, Go Deep / Go Shallow), Archive, Friends + Profile, Admin.
 - Tiers (fixed vocabulary): Plankton 10, Red Herring 15, Shoal 30, Rare Catch 60, Deep Cut 85, Leviathan 100 points; 10 m of depth per point.
 - Scoring and answer matching are pure, tested functions; all scoring runs server-side. The client never decides points.
 - Prompts must have open but countable answer sets.

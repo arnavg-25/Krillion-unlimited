@@ -15,6 +15,10 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/**": ["./seed/packs/*.json"],
   },
+  // The Endless mode was called Unlimited before the game took that name.
+  async redirects() {
+    return [{ source: "/unlimited", destination: "/endless", permanent: true }];
+  },
   turbopack: {
     rules: {
       "*.css": {

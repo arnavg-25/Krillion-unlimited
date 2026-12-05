@@ -10,7 +10,10 @@ export type { DailyResult, DailyState };
  * Practice waters (no Supabase) can't keep daily progress on the server,
  * so this browser keeps it. With Supabase on, the server's plays win.
  */
-export const practiceDailyStore = localStore<{ date: string; results: DailyResult[] }>("fathom:daily", {
+export const practiceDailyStore = localStore<{
+  date: string;
+  results: DailyResult[];
+}>("fathom:daily", {
   date: "",
   results: [],
 });
@@ -37,4 +40,5 @@ export const TILE_BG: Record<TierKey | "miss", string> = {
   leviathan: "bg-buoy",
 };
 
-export const totalDepth = (results: readonly DailyResult[]) => results.reduce((sum, r) => sum + r.points * 10, 0);
+export const totalDepth = (results: readonly DailyResult[]) =>
+  results.reduce((sum, r) => sum + r.points * 10, 0);

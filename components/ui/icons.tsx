@@ -38,3 +38,22 @@ export const CopyBoxes = (p: { size?: number; className?: string }) => (
 export const Tick = (p: { size?: number; className?: string }) => (
   <Pixels {...p} d="M7 1h1v2H7zM6 3h1v1H6zM5 4h1v1H5zM4 5h1v1H4zM3 6h1v1H3zM2 5h1v1H2zM1 4h1v1H1zM0 3h1v1H0z" />
 );
+
+export const Pause = (p: { size?: number; className?: string }) => <Pixels {...p} d="M1 1h2v6H1zM5 1h2v6H5z" />;
+
+export const Play = (p: { size?: number; className?: string }) => (
+  <Pixels {...p} d="M2 1h1v6H2zM3 2h1v4H3zM4 3h1v2H4zM5 3h1v2H5z" />
+);
+
+export const Plus = (p: { size?: number; className?: string }) => <Pixels {...p} d="M3 1h2v6H3zM1 3h6v2H1z" />;
+
+export const Cross = (p: { size?: number; className?: string }) => (
+  <Pixels
+    {...p}
+    d="M1 1h2v1H1zM2 2h2v1H2zM3 3h2v2H3zM2 5h2v1H2zM1 6h2v1H1zM5 1h2v1H5zM4 2h2v1H4zM4 5h2v1H4zM5 6h2v1H5z"
+  />
+);
+
+export const Heart = (p: { size?: number; className?: string }) => (
+  <Pixels {...p} d="M1 1h2v1H1zM5 1h2v1H5zM0 2h8v2H0zM1 4h6v1H1zM2 5h4v1H2zM3 6h2v1H3z" />
+);

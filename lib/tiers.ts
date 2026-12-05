@@ -32,5 +32,8 @@ export function depthMeters(points: number): number {
 }
 
 export function isTierKey(value: unknown): value is TierKey {
-  return typeof value === "string" && (TIER_KEYS as readonly string[]).includes(value);
+  return (
+    typeof value === "string" &&
+    (TIER_KEYS as readonly string[]).includes(value)
+  );
 }

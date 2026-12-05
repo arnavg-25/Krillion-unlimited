@@ -6,7 +6,13 @@ import { TIERS, TIER_KEYS, depthMeters, type TierKey } from "@/lib/tiers";
  * what a dive could reach; on the reveal it marks the tier you landed. The
  * earned tier is named in text too, never by colour alone.
  */
-export function TierLadder({ active, label }: { active?: TierKey | null; label: string }) {
+export function TierLadder({
+  active,
+  label,
+}: {
+  active?: TierKey | null;
+  label: string;
+}) {
   return (
     <figure className="m-0">
       <figcaption className="font-pixel text-xs text-foam">{label}</figcaption>
@@ -15,15 +21,23 @@ export function TierLadder({ active, label }: { active?: TierKey | null; label: 
           const on = active === key;
           const dim = active !== undefined && !on;
           return (
-            <li key={key} className="flex flex-col items-center gap-1" aria-current={on ? "true" : undefined}>
+            <li
+              key={key}
+              className="flex flex-col items-center gap-1"
+              aria-current={on ? "true" : undefined}
+            >
               <span
                 className={`flex w-full justify-center border-2 p-1 ${
-                  on ? "border-ink bg-buoy shadow-[3px_3px_0_var(--ink)]" : "border-ink bg-deep"
+                  on
+                    ? "border-ink bg-buoy shadow-[3px_3px_0_var(--ink)]"
+                    : "border-ink bg-deep"
                 } ${dim ? "opacity-45" : ""}`}
               >
                 <TierFish tier={key} size={28} />
               </span>
-              <span className={`font-pixel text-[11px] leading-none ${on ? "text-buoy" : "text-foam"}`}>
+              <span
+                className={`font-pixel text-[11px] leading-none ${on ? "text-buoy" : "text-foam"}`}
+              >
                 {fmtShort(depthMeters(TIERS[key].points))}
               </span>
             </li>

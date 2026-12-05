@@ -35,7 +35,11 @@ export interface DailyContext {
 }
 
 /** Today's set and this player's plays on it. Null when no set can be made. */
-export async function loadDaily(bank: Bank, player: string, now: number): Promise<DailyContext | null> {
+export async function loadDaily(
+  bank: Bank,
+  player: string,
+  now: number,
+): Promise<DailyContext | null> {
   const date = chicagoDate(now);
   const set = await bank.getDailySet(date);
   if (!set) return null;
@@ -64,7 +68,11 @@ export function dailyResults(ctx: DailyContext): DailyResult[] {
   });
 }
 
-export function dailyState(ctx: DailyContext, bank: Bank, now: number): DailyState {
+export function dailyState(
+  ctx: DailyContext,
+  bank: Bank,
+  now: number,
+): DailyState {
   const results = dailyResults(ctx);
   return {
     date: ctx.date,

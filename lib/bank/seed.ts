@@ -13,7 +13,13 @@ import type { Bank, PromptCard } from "./types";
  * missing so the game is playable anyway. Scores use curated tiers only
  * (there is no crowd), and nothing is saved.
  */
-let cache: { cards: PromptCard[]; answers: Map<string, RevealAnswer[]>; daily: DailyCandidate[] } | undefined;
+let cache:
+  | {
+      cards: PromptCard[];
+      answers: Map<string, RevealAnswer[]>;
+      daily: DailyCandidate[];
+    }
+  | undefined;
 /** Daily sets from the epoch on, rebuilt only when a later date is asked for. */
 let schedule: { through: string; sets: Map<string, string[]> } | undefined;
 
@@ -27,17 +33,28 @@ function load() {
   const files = readdirSync(dir)
     .filter((n) => n.endsWith(".json"))
     .sort()
-    .map((name) => ({ name, data: JSON.parse(readFileSync(path.join(dir, name), "utf8")) as unknown }));
+    .map((name) => ({
+      name,
+      data: JSON.parse(readFileSync(path.join(dir, name), "utf8")) as unknown,
+    }));
   const report = validateSeedFiles(files);
   if (report.errors.length > 0) {
-    throw new Error(`seed/packs is invalid (${report.errors.length} errors); run npm run seed:validate`);
+    throw new Error(
+      `seed/packs is invalid (${report.errors.length} errors); run npm run seed:validate`,
+    );
   }
   const cards: PromptCard[] = [];
   const answers = new Map<string, RevealAnswer[]>();
   const daily: DailyCandidate[] = [];
   report.prompts.forEach((p: SeedPromptRows) => {
-    cards.push({ slug: p.slug, text: p.text, pack: p.pack, packName: packName(p.pack) });
-    if (p.dailyEligible) daily.push({ slug: p.slug, pack: p.pack, difficulty: p.difficulty });
+    cards.push({
+      slug: p.slug,
+      text: p.text,
+      pack: p.pack,
+      packName: packName(p.pack),
+    });
+    if (p.dailyEligible)
+      daily.push({ slug: p.slug, pack: p.pack, difficulty: p.difficulty });
     answers.set(
       p.slug,
       p.answers.map((a, i) => ({

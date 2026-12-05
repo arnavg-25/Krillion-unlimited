@@ -40,7 +40,11 @@ export async function play(name: SoundName): Promise<void> {
   let h = howls.get(name);
   if (!h) {
     const [dur, voice] = VOICES[name];
-    h = new howler.Howl({ src: [renderWav(dur, voice)], format: ["wav"], volume: 0.7 });
+    h = new howler.Howl({
+      src: [renderWav(dur, voice)],
+      format: ["wav"],
+      volume: 0.7,
+    });
     howls.set(name, h);
   }
   h.play();

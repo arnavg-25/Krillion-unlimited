@@ -23,7 +23,12 @@ export interface RoundClaims {
   n: string;
   /** Daily Dive date (YYYY-MM-DD, Chicago) when this round belongs to a daily set */
   d?: string;
+  /** "party": an untimed Puffer Party prompt (the fuse lives on the device). */
+  k?: "party";
 }
+
+/** A party prompt can be answered for this long; past it, fetch a new one. */
+export const PARTY_TOKEN_MS = 30 * 60_000;
 
 function b64url(s: string): string {
   return Buffer.from(s, "utf8").toString("base64url");
@@ -47,8 +52,48 @@ export type VerifyResult =
  * scores it as a timeout. Tokens older than a minute past the window are
  * refused outright.
  */
-export function verifyRound(token: unknown, secret: string, now: number): VerifyResult {
-  if (typeof token !== "string" || token.length > 512) return { ok: false, reason: "malformed" };
+export function verifyRound(
+  token: unknown,
+  secret: string,
+  now: number,
+): VerifyResult {
+  const read = readToken(token, secret);
+  if (!read.ok) return read;
+  // A party token has no answer window, so it never stands in for a timed round.
+  if (read.claims.k) return { ok: false, reason: "malformed" };
+  const elapsed = now - read.claims.t;
+  if (elapsed < 0 || elapsed > READ_MS + ANSWER_MS + GRACE_MS + 60_000)
+    return { ok: false, reason: "expired" };
+  return {
+    ok: true,
+    claims: read.claims,
+    late: elapsed > READ_MS + ANSWER_MS + GRACE_MS,
+  };
+}
+
+/** Verify a Puffer Party token: signed, party-kind, and under 30 minutes old. */
+export function verifyPartyToken(
+  token: unknown,
+  secret: string,
+  now: number,
+): VerifyResult {
+  const read = readToken(token, secret);
+  if (!read.ok) return read;
+  if (read.claims.k !== "party") return { ok: false, reason: "malformed" };
+  const elapsed = now - read.claims.t;
+  if (elapsed < 0 || elapsed > PARTY_TOKEN_MS)
+    return { ok: false, reason: "expired" };
+  return { ok: true, claims: read.claims, late: false };
+}
+
+function readToken(
+  token: unknown,
+  secret: string,
+):
+  | { ok: true; claims: RoundClaims }
+  | { ok: false; reason: "malformed" | "bad_signature" } {
+  if (typeof token !== "string" || token.length > 512)
+    return { ok: false, reason: "malformed" };
   const dot = token.indexOf(".");
   if (dot <= 0) return { ok: false, reason: "malformed" };
   const payload = token.slice(0, dot);
@@ -59,16 +104,29 @@ export function verifyRound(token: unknown, secret: string, now: number): Verify
   }
   let claims: RoundClaims;
   try {
-    const parsed = JSON.parse(Buffer.from(payload, "base64url").toString("utf8")) as Partial<RoundClaims>;
-    if (typeof parsed.p !== "string" || typeof parsed.t !== "number" || typeof parsed.n !== "string") {
+    const parsed = JSON.parse(
+      Buffer.from(payload, "base64url").toString("utf8"),
+    ) as Partial<RoundClaims>;
+    if (
+      typeof parsed.p !== "string" ||
+      typeof parsed.t !== "number" ||
+      typeof parsed.n !== "string"
+    ) {
       return { ok: false, reason: "malformed" };
     }
-    if (parsed.d !== undefined && typeof parsed.d !== "string") return { ok: false, reason: "malformed" };
-    claims = { p: parsed.p, t: parsed.t, n: parsed.n, ...(parsed.d ? { d: parsed.d } : {}) };
+    if (parsed.d !== undefined && typeof parsed.d !== "string")
+      return { ok: false, reason: "malformed" };
+    if (parsed.k !== undefined && parsed.k !== "party")
+      return { ok: false, reason: "malformed" };
+    claims = {
+      p: parsed.p,
+      t: parsed.t,
+      n: parsed.n,
+      ...(parsed.d ? { d: parsed.d } : {}),
+      ...(parsed.k ? { k: parsed.k } : {}),
+    };
   } catch {
     return { ok: false, reason: "malformed" };
   }
-  const elapsed = now - claims.t;
-  if (elapsed < 0 || elapsed > READ_MS + ANSWER_MS + GRACE_MS + 60_000) return { ok: false, reason: "expired" };
-  return { ok: true, claims, late: elapsed > READ_MS + ANSWER_MS + GRACE_MS };
+  return { ok: true, claims };
 }

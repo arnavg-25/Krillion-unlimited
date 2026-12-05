@@ -11,7 +11,7 @@ const body = z.object({
 });
 
 /**
- * Score one Unlimited answer. All scoring happens here; the client only
+ * Score one Endless answer. All scoring happens here; the client only
  * shows what comes back. A late answer (server clock) counts as a timeout.
  */
 export async function POST(request: Request) {

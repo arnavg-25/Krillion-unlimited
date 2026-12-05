@@ -1,7 +1,13 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { useEffect, useRef, useState, type ReactNode, type RefObject } from "react";
+import {
+  useEffect,
+  useRef,
+  useState,
+  type ReactNode,
+  type RefObject,
+} from "react";
 import type { PromptCard } from "@/lib/bank/types";
 import { MAX_INPUT_LENGTH } from "@/lib/match";
 import { ANSWER_MS, READ_MS } from "@/lib/round";
@@ -36,7 +42,10 @@ export interface RoundClock {
  * the read window + answer timer have run out; the server still decides
  * what counts as late. Plays the last-five-seconds tick.
  */
-export function useRoundClock(round: Round | null, onExpire: (round: Round) => void): RoundClock {
+export function useRoundClock(
+  round: Round | null,
+  onExpire: (round: Round) => void,
+): RoundClock {
   const [now, setNow] = useState(0);
   const expire = useRef(onExpire);
   useEffect(() => {
@@ -60,12 +69,20 @@ export function useRoundClock(round: Round | null, onExpire: (round: Round) => v
 
   const elapsed = round ? Math.max(0, now - round.servedAt) : 0;
   const reading = round !== null && elapsed < READ_MS;
-  const remainingMs = round ? Math.max(0, READ_MS + ANSWER_MS - elapsed) : ANSWER_MS;
+  const remainingMs = round
+    ? Math.max(0, READ_MS + ANSWER_MS - elapsed)
+    : ANSWER_MS;
   const secondsLeft = Math.ceil(remainingMs / 1000);
 
   const lastTick = useRef(0);
   useEffect(() => {
-    if (round && !reading && secondsLeft <= 5 && secondsLeft > 0 && lastTick.current !== secondsLeft) {
+    if (
+      round &&
+      !reading &&
+      secondsLeft <= 5 &&
+      secondsLeft > 0 &&
+      lastTick.current !== secondsLeft
+    ) {
       lastTick.current = secondsLeft;
       void play("tick");
     }
@@ -80,7 +97,13 @@ export function useRoundClock(round: Round | null, onExpire: (round: Round) => v
           ? `${secondsLeft} seconds left`
           : "";
 
-  return { elapsed, reading, remainingMs, readLeftMs: Math.max(0, READ_MS - elapsed), announce };
+  return {
+    elapsed,
+    reading,
+    remainingMs,
+    readLeftMs: Math.max(0, READ_MS - elapsed),
+    announce,
+  };
 }
 
 /** The prompt, a line of context under it, the timer, and the ladder of what this dive could reach. */
@@ -100,13 +123,18 @@ export function PromptStage({
 }) {
   const reduced = useReducedMotion();
   return (
-    <section aria-labelledby="prompt" className="flex flex-1 flex-col pt-6">
+    <section
+      aria-labelledby="prompt"
+      className="flex flex-1 flex-col pt-6 lg:flex-none"
+    >
       {above}
       <motion.h1
         id="prompt"
         key={round.prompt.slug + round.servedAt}
         initial={reduced ? false : { opacity: 0, y: 14 }}
-        animate={scoring && !reduced ? { opacity: 0, y: 60 } : { opacity: 1, y: 0 }}
+        animate={
+          scoring && !reduced ? { opacity: 0, y: 60 } : { opacity: 1, y: 0 }
+        }
         transition={{ duration: scoring ? 0.5 : 0.35, ease: [0.16, 1, 0.3, 1] }}
         className="text-balance text-[2rem] leading-[1.08] font-bold text-paper sm:text-[2.4rem]"
       >
@@ -114,19 +142,24 @@ export function PromptStage({
       </motion.h1>
       <p className="mt-3 text-sm text-foam">{meta}</p>
       <div className="mt-6">
-        <TimerBar reading={clock.reading} remainingMs={clock.remainingMs} readLeftMs={clock.readLeftMs} />
+        <TimerBar
+          reading={clock.reading}
+          remainingMs={clock.remainingMs}
+          readLeftMs={clock.readLeftMs}
+        />
         <p className="sr-only" aria-live="polite">
           {clock.announce}
         </p>
       </div>
-      <div className="mt-auto pt-10 pb-6 sm:mt-0 sm:pt-12">
+      <div className="mt-auto pt-10 pb-6 sm:mt-0 sm:pt-12 lg:pt-8 lg:pb-0">
         <TierLadder label="This dive could reach" />
       </div>
     </section>
   );
 }
 
-export type DockState = "hidden" | "loading" | "reading" | "answering" | "scoring";
+export type DockState =
+  "hidden" | "loading" | "reading" | "answering" | "scoring";
 
 /**
  * Answer field + Drop/Pass button, pinned above the keyboard. Stays mounted
@@ -154,7 +187,8 @@ export function AnswerDock({
       className={
         hidden
           ? "sr-only"
-          : "sticky bottom-0 mt-auto -mr-4 -ml-12 border-t-2 border-ink bg-ink/85 px-4 pt-3 pb-[max(env(safe-area-inset-bottom),12px)] pl-12 sm:-ml-4 sm:pl-4"
+          : // Phones: pinned above the keyboard. Computers: right under the round, no gap to cross.
+            "sticky bottom-0 mt-auto -mr-4 -ml-12 border-t-2 border-ink bg-ink/85 px-4 pt-3 pb-[max(env(safe-area-inset-bottom),12px)] pl-12 sm:-ml-4 sm:pl-4 lg:static lg:mx-0 lg:mt-8 lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10"
       }
       onSubmit={(e) => {
         e.preventDefault();

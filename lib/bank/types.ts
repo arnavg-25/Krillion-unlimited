@@ -59,5 +59,9 @@ export interface Bank {
    * recording now if it's the first time. The practice bank can't remember: now.
    */
   startDailyPrompt(userId: string, date: string, slug: string): Promise<number>;
-  suggest(s: { userId: string; promptSlug: string; rawInput: string }): Promise<void>;
+  suggest(s: {
+    userId: string;
+    promptSlug: string;
+    rawInput: string;
+  }): Promise<void>;
 }

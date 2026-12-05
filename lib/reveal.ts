@@ -24,7 +24,8 @@ export interface CrowdStats {
   byAnswer: ReadonlyMap<number, number>;
 }
 
-export type Outcome = "matched" | "no_match" | "ambiguous" | "empty" | "timeout";
+export type Outcome =
+  "matched" | "no_match" | "ambiguous" | "empty" | "timeout";
 
 export interface Reveal {
   outcome: Outcome;
@@ -77,9 +78,16 @@ export function buildReveal(opts: {
     commonSource = "crowd";
     common = [...stats.byAnswer.entries()]
       .filter(([id]) => byId.has(id))
-      .sort((a, b) => b[1] - a[1] || byId.get(a[0])!.canonical.localeCompare(byId.get(b[0])!.canonical))
+      .sort(
+        (a, b) =>
+          b[1] - a[1] ||
+          byId.get(a[0])!.canonical.localeCompare(byId.get(b[0])!.canonical),
+      )
       .slice(0, 5)
-      .map(([id, n]) => ({ answer: byId.get(id)!.canonical, pct: Math.round((n / stats.total) * 100) }));
+      .map(([id, n]) => ({
+        answer: byId.get(id)!.canonical,
+        pct: Math.round((n / stats.total) * 100),
+      }));
   } else {
     commonSource = "chart";
     common = answers
@@ -96,7 +104,10 @@ export function buildReveal(opts: {
     tier: score.tier,
     points: score.points,
     depth: score.depth,
-    sharePct: matched && crowdReady ? Math.round((answerPlays / stats.total) * 100) : null,
+    sharePct:
+      matched && crowdReady
+        ? Math.round((answerPlays / stats.total) * 100)
+        : null,
     crowdPlays: stats.total,
     common,
     commonSource,

@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
-import { UnlimitedGame } from "@/components/game/UnlimitedGame";
+import { PartyGame } from "@/components/game/PartyGame";
 import { PACKS } from "@/lib/seed/schema";
 
 export const metadata: Metadata = {
-  title: "Unlimited · Fathom",
+  title: "Puffer Party · Fathom",
 };
 
 const packs = Object.entries(PACKS).map(([slug, name]) => ({ slug, name }));
 
-export default function UnlimitedPage() {
-  return <UnlimitedGame packs={packs} />;
+export default function PartyPage() {
+  return <PartyGame packs={packs} />;
 }

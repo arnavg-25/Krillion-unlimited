@@ -7,14 +7,10 @@ import { TIERS, TIER_KEYS, depthMeters } from "@/lib/tiers";
 
 /*
  * Home is the game menu (SPEC.md §6): today's Daily Dive is the big buoy,
- * Unlimited sits under it, and the modes still to come wait further down the
+ * Endless and Puffer Party sit under it, and the modes still to come wait further down the
  * sounding line, marked uncharted until their phase lands (SPEC.md §8).
  */
 const MODES: { name: string; line: string }[] = [
-  {
-    name: "Puffer Party",
-    line: "Pass one phone around before the puffer pops.",
-  },
   {
     name: "Versus",
     line: "Same prompt, friends on their own phones. Who dives deeper?",
@@ -79,12 +75,23 @@ export default function Home() {
         <DailyBuoy />
 
         <Link
-          href="/unlimited"
+          href="/endless"
           className="btn btn-paper mt-4 w-full justify-between text-lg"
         >
-          Unlimited
+          Endless
           <span className="flex items-center gap-2 font-sans text-base font-semibold tracking-normal">
-            Endless prompts
+            Prompt after prompt
+            <ArrowRight size={16} />
+          </span>
+        </Link>
+
+        <Link
+          href="/party"
+          className="btn btn-paper mt-4 w-full justify-between text-lg"
+        >
+          <span className="whitespace-nowrap">Puffer Party</span>
+          <span className="flex items-center gap-2 whitespace-nowrap font-sans text-base font-semibold tracking-normal">
+            Pass the phone
             <ArrowRight size={16} />
           </span>
         </Link>

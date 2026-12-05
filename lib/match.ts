@@ -27,8 +27,17 @@ export interface AnswerIndex {
 }
 
 export type MatchResult =
-  | { matched: true; answerId: number; method: "exact" | "plural" | "fuzzy"; distance: number }
-  | { matched: false; reason: "empty" | "no_match" | "ambiguous"; candidates: number[] };
+  | {
+      matched: true;
+      answerId: number;
+      method: "exact" | "plural" | "fuzzy";
+      distance: number;
+    }
+  | {
+      matched: false;
+      reason: "empty" | "no_match" | "ambiguous";
+      candidates: number[];
+    };
 
 /** Letters NFKD does not decompose into a base letter + mark. */
 const SPECIAL_LETTERS: Record<string, string> = {
@@ -51,12 +60,17 @@ const LEADING_ARTICLE = /^(?:the|a|an) (?=\S)/;
  * whitespace collapsed.
  */
 export function normalize(raw: string): string {
-  let s = raw.slice(0, MAX_INPUT_LENGTH * 2).normalize("NFKD").toLowerCase();
+  let s = raw
+    .slice(0, MAX_INPUT_LENGTH * 2)
+    .normalize("NFKD")
+    .toLowerCase();
   s = s.replace(/\p{M}+/gu, "");
   s = s.replace(/[ßæœøłđðþı]/g, (ch) => SPECIAL_LETTERS[ch] ?? ch);
   s = s.replace(/&/g, " and ");
   // "C#", "C++", "A+": a sharp or plus straight after a letter is part of the name.
-  s = s.replace(/(?<=\p{L})#/gu, " sharp").replace(/(?<=\p{L})(\+{1,2})/gu, (m) => " plus".repeat(m.length));
+  s = s
+    .replace(/(?<=\p{L})#/gu, " sharp")
+    .replace(/(?<=\p{L})(\+{1,2})/gu, (m) => " plus".repeat(m.length));
   // Apostrophes join words ("McDonald's" → "mcdonalds"); other punctuation separates.
   s = s.replace(/['’‘`´ʼ]/g, "");
   s = s.replace(/[^\p{L}\p{N}]+/gu, " ");
@@ -88,7 +102,8 @@ export function buildAnswerIndex(entries: readonly AnswerEntry[]): AnswerIndex {
 function pluralVariants(key: string): string[] {
   const out: string[] = [];
   if (key.length > 3 && key.endsWith("es")) out.push(key.slice(0, -2));
-  if (key.length > 2 && key.endsWith("s") && !key.endsWith("ss")) out.push(key.slice(0, -1));
+  if (key.length > 2 && key.endsWith("s") && !key.endsWith("ss"))
+    out.push(key.slice(0, -1));
   out.push(`${key}s`, `${key}es`);
   return out;
 }
@@ -115,7 +130,9 @@ export function damerauLevenshtein(a: string, b: string): number {
   const INF = n + m;
   const lastRow = new Map<string, number>();
   // (n+2) x (m+2) matrix with a sentinel border.
-  const d: number[][] = Array.from({ length: n + 2 }, () => new Array<number>(m + 2).fill(0));
+  const d: number[][] = Array.from({ length: n + 2 }, () =>
+    new Array<number>(m + 2).fill(0),
+  );
   d[0][0] = INF;
   for (let i = 0; i <= n; i++) {
     d[i + 1][0] = INF;
@@ -167,7 +184,12 @@ export function matchAnswer(input: string, index: AnswerIndex): MatchResult {
     for (const id of index.byKey.get(variant) ?? []) pluralIds.add(id);
   }
   if (pluralIds.size === 1) {
-    return { matched: true, answerId: [...pluralIds][0], method: "plural", distance: 0 };
+    return {
+      matched: true,
+      answerId: [...pluralIds][0],
+      method: "plural",
+      distance: 0,
+    };
   }
   if (pluralIds.size > 1) {
     return { matched: false, reason: "ambiguous", candidates: [...pluralIds] };
@@ -175,13 +197,15 @@ export function matchAnswer(input: string, index: AnswerIndex): MatchResult {
 
   // 3. Fuzzy. Never under 4 characters, on either side.
   const inputLength = codePointLength(key);
-  if (inputLength < 4) return { matched: false, reason: "no_match", candidates: [] };
+  if (inputLength < 4)
+    return { matched: false, reason: "no_match", candidates: [] };
 
   const best = new Map<number, number>(); // answerId → closest distance
   for (const [candidateKey, ids] of index.byKey) {
     const candidateLength = codePointLength(candidateKey);
     const limit = fuzzyThreshold(Math.min(inputLength, candidateLength));
-    if (limit === 0 || Math.abs(candidateLength - inputLength) > limit) continue;
+    if (limit === 0 || Math.abs(candidateLength - inputLength) > limit)
+      continue;
     const distance = damerauLevenshtein(key, candidateKey);
     if (distance > limit) continue;
     for (const id of ids) {
@@ -190,9 +214,15 @@ export function matchAnswer(input: string, index: AnswerIndex): MatchResult {
     }
   }
 
-  if (best.size === 0) return { matched: false, reason: "no_match", candidates: [] };
+  if (best.size === 0)
+    return { matched: false, reason: "no_match", candidates: [] };
   // 4. Two different answers within distance: don't guess.
-  if (best.size > 1) return { matched: false, reason: "ambiguous", candidates: [...best.keys()] };
+  if (best.size > 1)
+    return {
+      matched: false,
+      reason: "ambiguous",
+      candidates: [...best.keys()],
+    };
   const [[answerId, distance]] = [...best];
   return { matched: true, answerId, method: "fuzzy", distance };
 }
