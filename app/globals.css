@@ -346,3 +346,8 @@ body {
   color: var(--ink);
   box-shadow: var(--shadow-hard-sm);
 }
+
+/* Secondary action on the sea: paper, still stamped. */
+.btn-paper {
+  background: var(--paper);
+}

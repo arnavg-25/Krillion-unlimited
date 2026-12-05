@@ -27,6 +27,22 @@ export async function GET() {
         { status: 503 },
       );
     }
+    // Each later migration adds something to look for.
+    const later = [
+      { migration: "20261205000000_prompt_slug.sql", table: "prompts", column: "slug" },
+      { migration: "20261206000000_daily_starts.sql", table: "daily_starts", column: "started_at" },
+    ];
+    const missing: string[] = [];
+    for (const m of later) {
+      const { error: e } = await admin.from(m.table).select(m.column, { head: true, count: "exact" });
+      if (e) missing.push(m.migration);
+    }
+    if (missing.length > 0) {
+      return Response.json(
+        { ok: false, env, database: "connected, but some migrations are missing", missing },
+        { status: 503 },
+      );
+    }
     return Response.json({ ok: true, env, database: "connected, schema present" });
   } catch (err) {
     return Response.json(

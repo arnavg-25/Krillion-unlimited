@@ -10,21 +10,11 @@ import { MuteToggle } from "@/components/ui/MuteToggle";
 import { ApiError, ensurePlayer, postJson } from "@/lib/api";
 import type { PromptCard } from "@/lib/bank/types";
 import { localStore } from "@/lib/local-store";
-import { MAX_INPUT_LENGTH } from "@/lib/match";
 import type { Reveal } from "@/lib/reveal";
-import { ANSWER_MS, READ_MS } from "@/lib/round";
 import { play, preloadSounds, TIER_SOUND } from "@/lib/sound";
 import type { TierKey } from "@/lib/tiers";
 import { RevealCard } from "./RevealCard";
-import { TierLadder } from "./TierLadder";
-import { TimerBar } from "./TimerBar";
-
-interface Round {
-  prompt: PromptCard;
-  token: string;
-  /** Client clock when the prompt arrived. The server keeps the real clock. */
-  servedAt: number;
-}
+import { AnswerDock, PromptStage, useRoundClock, type DockState, type Round } from "./Round";
 
 type Phase =
   | { kind: "setup" }
@@ -69,7 +59,6 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
   const log = useMemo<Logbook>(() => ({ ...EMPTY_LOG, ...stored }), [stored]);
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
   const [input, setInput] = useState("");
-  const [now, setNow] = useState(0);
   const [practice, setPractice] = useState(false);
   /** This run's depth: drives the sea and the gauge, and resets each visit. The logbook keeps the lifetime total. */
   const [runDepth, setRunDepth] = useState(0);
@@ -98,7 +87,6 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
       const seen = res.restarted ? [] : (log.seen[packKey] ?? []);
       saveLog({ ...log, seen: { ...log.seen, [packKey]: [...seen, res.prompt.slug] } });
       submitting.current = false;
-      setNow(Date.now());
       setPhase({ kind: "playing", round: { prompt: res.prompt, token: res.token, servedAt: Date.now() } });
       void play("drop");
     } catch (err) {
@@ -148,36 +136,12 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
 
   // Round clock (display only; the server decides what counts as late).
   const playing = phase.kind === "playing" ? phase.round : null;
-  const submitRef = useRef(submit);
-  useEffect(() => {
-    submitRef.current = submit;
-  }, [submit]);
-  useEffect(() => {
-    if (!playing) return;
-    const id = window.setInterval(() => {
-      const t = Date.now();
-      setNow(t);
-      if (t - playing.servedAt >= READ_MS + ANSWER_MS) void submitRef.current(playing, true);
-    }, 100);
-    return () => window.clearInterval(id);
-  }, [playing]);
-
-  const elapsed = playing ? now - playing.servedAt : 0;
-  const reading = playing !== null && elapsed < READ_MS;
-  const remainingMs = playing ? Math.max(0, READ_MS + ANSWER_MS - elapsed) : ANSWER_MS;
+  const clock = useRoundClock(playing, (r) => void submit(r, true));
+  const reading = clock.reading;
 
   useEffect(() => {
     if (playing && !reading) inputRef.current?.focus();
   }, [playing, reading]);
-
-  const secondsLeft = Math.ceil(remainingMs / 1000);
-  const lastTick = useRef(0);
-  useEffect(() => {
-    if (playing && !reading && secondsLeft <= 5 && secondsLeft > 0 && lastTick.current !== secondsLeft) {
-      lastTick.current = secondsLeft;
-      void play("tick");
-    }
-  }, [playing, reading, secondsLeft]);
 
   // Enter on the reveal = next dive.
   useEffect(() => {
@@ -192,15 +156,18 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
     return () => window.removeEventListener("keydown", onKey);
   }, [phase.kind, nextDive]);
 
-  const announce = !playing || reading
-    ? ""
-    : secondsLeft >= 24
-      ? "Go"
-      : secondsLeft === 10 || secondsLeft === 5
-        ? `${secondsLeft} seconds left`
-        : "";
   const round = phase.kind === "playing" || phase.kind === "scoring" || phase.kind === "reveal" ? phase.round : null;
   const shake = phase.kind === "reveal" && phase.reveal.tier === "leviathan" && !reduced;
+  const dockState: DockState =
+    phase.kind === "reveal" || phase.kind === "setup"
+      ? "hidden"
+      : phase.kind === "scoring"
+        ? "scoring"
+        : phase.kind === "loading"
+          ? "loading"
+          : reading
+            ? "reading"
+            : "answering";
 
   return (
     <div className="relative flex min-h-dvh flex-col">
@@ -262,42 +229,28 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
         ) : null}
 
         {round && phase.kind !== "reveal" ? (
-          <section aria-labelledby="prompt" className="flex flex-1 flex-col pt-6">
-            <motion.h1
-              id="prompt"
-              key={round.prompt.slug + round.servedAt}
-              initial={reduced ? false : { opacity: 0, y: 14 }}
-              animate={phase.kind === "scoring" && !reduced ? { opacity: 0, y: 60 } : { opacity: 1, y: 0 }}
-              transition={{ duration: phase.kind === "scoring" ? 0.5 : 0.35, ease: [0.16, 1, 0.3, 1] }}
-              className="text-balance text-[2rem] leading-[1.08] font-bold text-paper sm:text-[2.4rem]"
-            >
-              {round.prompt.text}
-            </motion.h1>
-            <p className="mt-3 text-sm text-foam">
-              {round.prompt.packName}
-              {phase.kind === "playing" ? (
-                <>
-                  {" · "}
-                  <button
-                    type="button"
-                    className="underline decoration-2 underline-offset-4 hover:text-paper"
-                    onClick={() => setPhase({ kind: "setup" })}
-                  >
-                    change waters
-                  </button>
-                </>
-              ) : null}
-            </p>
-            <div className="mt-6">
-              <TimerBar reading={reading} remainingMs={remainingMs} readLeftMs={Math.max(0, READ_MS - elapsed)} />
-              <p className="sr-only" aria-live="polite">
-                {announce}
-              </p>
-            </div>
-            <div className="mt-auto pt-10 pb-6 sm:mt-0 sm:pt-12">
-              <TierLadder label="This dive could reach" />
-            </div>
-          </section>
+          <PromptStage
+            round={round}
+            scoring={phase.kind === "scoring"}
+            clock={clock}
+            meta={
+              <>
+                {round.prompt.packName}
+                {phase.kind === "playing" ? (
+                  <>
+                    {" · "}
+                    <button
+                      type="button"
+                      className="underline decoration-2 underline-offset-4 hover:text-paper"
+                      onClick={() => setPhase({ kind: "setup" })}
+                    >
+                      change waters
+                    </button>
+                  </>
+                ) : null}
+              </>
+            }
+          />
         ) : null}
 
         {phase.kind === "reveal" ? (
@@ -312,58 +265,16 @@ export function UnlimitedGame({ packs }: { packs: { slug: string; name: string }
         ) : null}
 
         {phase.kind !== "error" ? (
-          <form
-            className={
-              phase.kind === "reveal" || phase.kind === "setup"
-                ? "sr-only"
-                : "sticky bottom-0 mt-auto -mr-4 -ml-12 border-t-2 border-ink bg-ink/85 px-4 pt-3 pb-[max(env(safe-area-inset-bottom),12px)] pl-12 sm:-ml-4 sm:pl-4"
-            }
-            onSubmit={(e) => {
-              e.preventDefault();
-              if (phase.kind === "playing" && !reading) void submit(phase.round, false);
+          <AnswerDock
+            state={dockState}
+            clock={clock}
+            input={input}
+            onInput={setInput}
+            onSubmit={() => {
+              if (phase.kind === "playing") void submit(phase.round, false);
             }}
-          >
-            <label htmlFor="answer" className="sr-only">
-              Your answer
-            </label>
-            <div className="flex gap-2">
-              <input
-                ref={inputRef}
-                id="answer"
-                className="field min-w-0 flex-1"
-                value={input}
-                onChange={(e) => {
-                  // Not readOnly while waiting: iOS only keeps the keyboard up for an editable field.
-                  if (phase.kind === "playing" && !reading) setInput(e.target.value.slice(0, MAX_INPUT_LENGTH));
-                }}
-                tabIndex={phase.kind === "reveal" || phase.kind === "setup" ? -1 : undefined}
-                aria-disabled={reading || phase.kind !== "playing"}
-                placeholder={reading ? "Read the prompt…" : "Your answer"}
-                autoComplete="off"
-                autoCorrect="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                enterKeyHint="send"
-                maxLength={MAX_INPUT_LENGTH}
-              />
-              <button
-                type="submit"
-                className={`btn min-w-[6.5rem] shrink-0 ${phase.kind === "playing" && !reading ? "btn-coral" : "btn-wait"}`}
-                disabled={phase.kind !== "playing" || reading}
-                tabIndex={phase.kind === "reveal" || phase.kind === "setup" ? -1 : undefined}
-              >
-                {phase.kind === "scoring"
-                  ? "Sinking…"
-                  : phase.kind === "loading"
-                    ? "…"
-                    : reading
-                      ? `${Math.ceil(Math.max(0, READ_MS - elapsed) / 1000)}…`
-                      : input.trim()
-                        ? "Drop"
-                        : "Pass"}
-              </button>
-            </div>
-          </form>
+            inputRef={inputRef}
+          />
         ) : null}
       </motion.main>
     </div>

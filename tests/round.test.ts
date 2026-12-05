@@ -18,6 +18,11 @@ describe("round tokens", () => {
     expect(verifyRound(token, SECRET, edge + 1)).toMatchObject({ ok: true, late: true });
   });
 
+  it("carries the daily date when there is one", () => {
+    const daily = { ...claims, d: "2026-12-05" };
+    expect(verifyRound(signRound(daily, SECRET), SECRET, claims.t + 1_000)).toEqual({ ok: true, claims: daily, late: false });
+  });
+
   it("refuses very old and future tokens", () => {
     const token = signRound(claims, SECRET);
     expect(verifyRound(token, SECRET, claims.t + 10 * 60_000)).toEqual({ ok: false, reason: "expired" });

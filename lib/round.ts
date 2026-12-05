@@ -21,6 +21,8 @@ export interface RoundClaims {
   t: number;
   /** random nonce so two tokens for the same prompt differ */
   n: string;
+  /** Daily Dive date (YYYY-MM-DD, Chicago) when this round belongs to a daily set */
+  d?: string;
 }
 
 function b64url(s: string): string {
@@ -61,7 +63,8 @@ export function verifyRound(token: unknown, secret: string, now: number): Verify
     if (typeof parsed.p !== "string" || typeof parsed.t !== "number" || typeof parsed.n !== "string") {
       return { ok: false, reason: "malformed" };
     }
-    claims = { p: parsed.p, t: parsed.t, n: parsed.n };
+    if (parsed.d !== undefined && typeof parsed.d !== "string") return { ok: false, reason: "malformed" };
+    claims = { p: parsed.p, t: parsed.t, n: parsed.n, ...(parsed.d ? { d: parsed.d } : {}) };
   } catch {
     return { ok: false, reason: "malformed" };
   }
