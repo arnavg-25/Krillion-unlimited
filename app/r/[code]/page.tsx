@@ -6,7 +6,7 @@ import { normalizeCode } from "@/lib/rooms/code";
 import { PACKS } from "@/lib/seed/schema";
 
 export const metadata: Metadata = {
-  title: "Room · Fathom",
+  title: "Room · Krill",
 };
 
 const packs = Object.entries(PACKS).map(([slug, name]) => ({ slug, name }));

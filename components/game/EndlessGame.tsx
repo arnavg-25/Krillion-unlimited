@@ -12,7 +12,7 @@ import {
 } from "react";
 import { DepthGauge } from "@/components/ocean/DepthGauge";
 import { OceanBackdrop } from "@/components/ocean/OceanBackdrop";
-import { ArrowLeft } from "@/components/ui/icons";
+import { ArrowLeft, ChevronDown } from "@/components/ui/icons";
 import { MuteToggle } from "@/components/ui/MuteToggle";
 import { ApiError, ensurePlayer, postJson } from "@/lib/api";
 import type { PromptCard } from "@/lib/bank/types";
@@ -25,6 +25,7 @@ import { RevealCard } from "./RevealCard";
 import {
   AnswerDock,
   PromptStage,
+  RETRY_LINE,
   useRoundClock,
   type DockState,
   type Round,
@@ -109,9 +110,16 @@ export function EndlessGame({
   const [runDepth, setRunDepth] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const submitting = useRef(false);
+  const [checking, setChecking] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
   const reduced = useReducedMotion();
 
   useEffect(() => preloadSounds(), []);
+  // Every visit starts on everything, mixed; the dropdown narrows it for this visit.
+  useEffect(() => {
+    const saved = readLog();
+    if (saved.packs.length) logStore.set({ ...saved, packs: [] });
+  }, []);
 
   const saveLog = useCallback((next: Logbook) => logStore.set(next), []);
 
@@ -122,6 +130,7 @@ export function EndlessGame({
     inputRef.current?.focus({ preventScroll: true });
     setPhase({ kind: "loading" });
     setInput("");
+    setNotice(null);
     try {
       await ensurePlayer();
       const res = await postJson<{
@@ -161,16 +170,26 @@ export function EndlessGame({
     async (round: Round, timedOut: boolean) => {
       if (submitting.current) return;
       submitting.current = true;
-      setPhase({ kind: "scoring", round });
+      setChecking(true);
       try {
-        const { reveal, practice: p } = await postJson<{
-          reveal: Reveal;
-          practice: boolean;
-        }>("/api/endless/answer", {
+        const res = await postJson<
+          | { reveal: Reveal; practice: boolean }
+          | { retry: "not_an_answer" | "ambiguous" }
+        >("/api/endless/answer", {
           token: round.token,
           input,
           timedOut,
         });
+        if ("retry" in res) {
+          // Not on the chart: the clock keeps running, try again.
+          submitting.current = false;
+          setChecking(false);
+          setNotice(RETRY_LINE[res.retry]);
+          void play("nope");
+          window.setTimeout(() => inputRef.current?.select(), 0);
+          return;
+        }
+        const { reveal, practice: p } = res;
         setPractice(p);
         const prev = readLog();
         const better =
@@ -193,11 +212,18 @@ export function EndlessGame({
             reveal.tier && reveal.tier !== "plankton" ? prev.streak + 1 : 0,
         });
         setRunDepth((d) => d + reveal.depth);
+        setChecking(false);
+        setNotice(null);
         setPhase({ kind: "reveal", round, reveal, gained: reveal.depth });
         void play(reveal.tier ? TIER_SOUND[reveal.tier] : "miss");
       } catch (err) {
         submitting.current = false;
+        setChecking(false);
         const code = err instanceof ApiError ? err.code : "server_error";
+        if (code === "rate_limited" && !timedOut) {
+          setNotice("Easy there. One guess at a time.");
+          return;
+        }
         if (code === "round_expired" || code === "round_bad_signature") {
           void nextDive();
           return;
@@ -249,7 +275,7 @@ export function EndlessGame({
   const dockState: DockState =
     phase.kind === "reveal" || phase.kind === "setup"
       ? "hidden"
-      : phase.kind === "scoring"
+      : phase.kind === "scoring" || checking
         ? "scoring"
         : phase.kind === "loading"
           ? "loading"
@@ -329,23 +355,6 @@ export function EndlessGame({
             round={round}
             scoring={phase.kind === "scoring"}
             clock={clock}
-            meta={
-              <>
-                {round.prompt.packName}
-                {phase.kind === "playing" ? (
-                  <>
-                    {" · "}
-                    <button
-                      type="button"
-                      className="underline decoration-2 underline-offset-4 hover:text-paper"
-                      onClick={() => setPhase({ kind: "setup" })}
-                    >
-                      change categories
-                    </button>
-                  </>
-                ) : null}
-              </>
-            }
           />
         ) : null}
 
@@ -365,7 +374,11 @@ export function EndlessGame({
             state={dockState}
             clock={clock}
             input={input}
-            onInput={setInput}
+            notice={notice}
+            onInput={(v) => {
+              setInput(v);
+              setNotice(null);
+            }}
             onSubmit={() => {
               if (phase.kind === "playing") void submit(phase.round, false);
             }}
@@ -406,9 +419,34 @@ function Setup({
         sinking.
       </p>
 
-      <div className="mt-8">
-        <CategoryPicker packs={packs} selected={selected} onChange={onPacks} />
-      </div>
+      <details className="group mt-8 border-2 border-foam/70">
+        <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-3 px-4 py-2 [&::-webkit-details-marker]:hidden">
+          <span>
+            <span className="font-pixel text-sm text-paper">Categories</span>
+            <span className="ml-3 text-foam">
+              {selected.length === 0
+                ? "Everything"
+                : selected
+                    .map((s) => packs.find((p) => p.slug === s)?.name ?? s)
+                    .join(", ")}
+            </span>
+          </span>
+          <span
+            aria-hidden
+            className="text-paper transition-transform group-open:rotate-180"
+          >
+            <ChevronDown size={14} />
+          </span>
+        </summary>
+        <div className="border-t-2 border-foam/40 px-4 pt-3 pb-4">
+          <CategoryPicker
+            packs={packs}
+            selected={selected}
+            onChange={onPacks}
+            legend="Pick specific categories"
+          />
+        </div>
+      </details>
 
       {log.dives > 0 ? (
         <section aria-labelledby="logbook" className="mt-8">

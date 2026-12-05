@@ -16,7 +16,7 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Fathom",
+  title: "Krill (Arnav's version)",
   description: "Name the thing nobody else would. The rarer your answer, the deeper you dive.",
 };
 

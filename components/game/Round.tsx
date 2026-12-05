@@ -12,7 +12,6 @@ import type { PromptCard } from "@/lib/bank/types";
 import { MAX_INPUT_LENGTH } from "@/lib/match";
 import { ANSWER_MS, READ_MS } from "@/lib/round";
 import { play } from "@/lib/sound";
-import { TierLadder } from "./TierLadder";
 import { TimerBar } from "./TimerBar";
 
 /*
@@ -106,7 +105,7 @@ export function useRoundClock(
   };
 }
 
-/** The prompt, a line of context under it, the timer, and the ladder of what this dive could reach. */
+/** Just the round: the prompt, the seconds left, and (optionally) a small line of context. */
 export function PromptStage({
   round,
   scoring,
@@ -117,7 +116,7 @@ export function PromptStage({
   round: Round;
   scoring: boolean;
   clock: RoundClock;
-  meta: ReactNode;
+  meta?: ReactNode;
   /** Optional strip above the prompt (Daily: the 7-dive progress). */
   above?: ReactNode;
 }) {
@@ -136,12 +135,12 @@ export function PromptStage({
           scoring && !reduced ? { opacity: 0, y: 60 } : { opacity: 1, y: 0 }
         }
         transition={{ duration: scoring ? 0.5 : 0.35, ease: [0.16, 1, 0.3, 1] }}
-        className="text-balance text-[2rem] leading-[1.08] font-bold text-paper sm:text-[2.4rem]"
+        className="text-balance text-[2.25rem] leading-[1.05] font-bold text-paper sm:text-[2.75rem]"
       >
         {round.prompt.text}
       </motion.h1>
-      <p className="mt-3 text-sm text-foam">{meta}</p>
-      <div className="mt-6">
+      {meta ? <p className="mt-3 text-sm text-foam">{meta}</p> : null}
+      <div className="mt-8">
         <TimerBar
           reading={clock.reading}
           remainingMs={clock.remainingMs}
@@ -151,12 +150,15 @@ export function PromptStage({
           {clock.announce}
         </p>
       </div>
-      <div className="mt-auto pt-10 pb-6 sm:mt-0 sm:pt-12 lg:pt-8 lg:pb-0">
-        <TierLadder label="This dive could reach" />
-      </div>
     </section>
   );
 }
+
+/** Said over the answer box when a guess isn't on the chart; the clock keeps running. */
+export const RETRY_LINE: Record<"not_an_answer" | "ambiguous", string> = {
+  not_an_answer: "Not an answer. Keep fishing.",
+  ambiguous: "Too close to call. Spell it out.",
+};
 
 export type DockState =
   "hidden" | "loading" | "reading" | "answering" | "scoring";
@@ -172,9 +174,12 @@ export function AnswerDock({
   onInput,
   onSubmit,
   inputRef,
+  notice,
 }: {
   state: DockState;
   clock: RoundClock;
+  /** "Not an answer" and friends: shown right over the box, the round keeps going. */
+  notice?: string | null;
   input: string;
   onInput: (value: string) => void;
   onSubmit: () => void;
@@ -195,6 +200,13 @@ export function AnswerDock({
         if (answering) onSubmit();
       }}
     >
+      <p className="min-h-9 pb-2" role="status" aria-live="assertive">
+        {notice ? (
+          <span className="inline-block border-2 border-ink bg-ink px-2 py-0.5 font-semibold text-coral">
+            {notice}
+          </span>
+        ) : null}
+      </p>
       <label htmlFor="answer" className="sr-only">
         Your answer
       </label>
@@ -202,7 +214,7 @@ export function AnswerDock({
         <input
           ref={inputRef}
           id="answer"
-          className="field min-w-0 flex-1"
+          className="field min-h-16 min-w-0 flex-1 text-xl"
           value={input}
           onChange={(e) => {
             // Not readOnly while waiting: iOS only keeps the keyboard up for an editable field.
@@ -220,12 +232,12 @@ export function AnswerDock({
         />
         <button
           type="submit"
-          className={`btn min-w-[6.5rem] shrink-0 ${answering ? "btn-coral" : "btn-wait"}`}
+          className={`btn min-h-16 min-w-[6.5rem] shrink-0 ${answering ? "btn-coral" : "btn-wait"}`}
           disabled={!answering}
           tabIndex={hidden ? -1 : undefined}
         >
           {state === "scoring"
-            ? "Sinking…"
+            ? "Checking…"
             : state === "loading"
               ? "…"
               : state === "reading"

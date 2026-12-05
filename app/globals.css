@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 /*
- * Fathom palette: SPEC.md §6. These are the only brand colors.
+ * Krill palette: SPEC.md §6. These are the only brand colors.
  * Depth tint (--depth) runs 0 → 1 as a run goes deeper; the ocean
  * background mixes from shallow teal to near-black ink with it.
  */
 :root {
   --ink: #0e1b2c;
   --deep: #13304a;
-  --kelp: #2f7f7a;
-  --foam: #b8e3d6;
+  --kelp: #3a86c8;
+  --foam: #dff1fb;
   --paper: #f3e9d2;
   --coral: #ff6b4a;
   --buoy: #ffc84a;
 
   --depth: 0;
-  /* Starts 30% toward ink so foam/paper text clears 4.5:1 even at the surface
-     (pure kelp only gives foam 3.4:1). */
-  --sea: color-mix(in oklab, var(--kelp), var(--ink) calc(30% + var(--depth) * 70%));
+  /* A lighter blue at the surface: 25% toward ink keeps foam (5.0:1) and
+     paper (4.8:1) text readable; deeper runs darken toward ink. */
+  --sea: color-mix(in oklab, var(--kelp), var(--ink) calc(25% + var(--depth) * 75%));
 
   --border-px: 2px;
   --shadow-hard: 4px 4px 0 var(--ink);

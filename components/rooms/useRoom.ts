@@ -176,6 +176,7 @@ export const ROOM_ERRORS: Record<string, string> = {
   rooms_need_supabase: "Rooms aren't switched on yet on this server.",
   empty_pack: "Those categories ran dry. Pick more.",
   busy: "The room's busy. Try again.",
+  not_an_answer: "Not an answer. Keep fishing.",
 };
 
 export const errorText = (e: unknown) =>

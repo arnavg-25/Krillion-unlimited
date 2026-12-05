@@ -84,7 +84,7 @@ async function playDaily(
     await page.waitForTimeout(500);
     await next.click();
   }
-  await page.getByRole("heading", { name: /^Fathom #/ }).waitFor();
+  await page.getByRole("heading", { name: /^Krill #/ }).waitFor();
   await page.waitForTimeout(900);
   await shot(page, `${prefix}-daily-results`);
   await page.screenshot({
@@ -223,10 +223,15 @@ async function main() {
     await page.waitForTimeout(600);
     await shot(page, `${size.name}-game-reading`);
     await page.waitForTimeout(3200);
-    await page.getByLabel("Your answer").fill(process.env.ANSWER ?? "pizza");
+    await page.getByLabel("Your answer").fill("zzzz qqq");
+    await page.getByRole("button", { name: "Drop" }).click();
+    await page.getByText("Not an answer").waitFor();
+    await shot(page, `${size.name}-game-not-an-answer`);
+    const text = (await page.locator("h1#prompt").textContent()) ?? "";
+    await page.getByLabel("Your answer").fill(book.get(text)?.[2] ?? "pizza");
     await shot(page, `${size.name}-game-answering`);
     await page.getByRole("button", { name: "Drop" }).click();
-    await page.getByRole("button", { name: "Next dive" }).waitFor();
+    await page.getByRole("button", { name: "Next", exact: true }).waitFor();
     await page.waitForTimeout(1400);
     await shot(page, `${size.name}-reveal`);
 

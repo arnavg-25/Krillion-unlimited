@@ -32,6 +32,7 @@ import { RevealCard } from "./RevealCard";
 import {
   AnswerDock,
   PromptStage,
+  RETRY_LINE,
   useRoundClock,
   type DockState,
   type Round,
@@ -87,6 +88,8 @@ export function DailyGame() {
   const [input, setInput] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const submitting = useRef(false);
+  const [checking, setChecking] = useState(false);
+  const [notice, setNotice] = useState<string | null>(null);
   const reduced = useReducedMotion();
 
   useEffect(() => preloadSounds(), []);
@@ -132,6 +135,7 @@ export function DailyGame() {
     inputRef.current?.focus({ preventScroll: true });
     setPhase({ kind: "loading" });
     setInput("");
+    setNotice(null);
     try {
       const res = await postJson<NextResponse>("/api/daily/next", {
         index: results.length,
@@ -161,16 +165,28 @@ export function DailyGame() {
     async (round: Round, index: number, timedOut: boolean) => {
       if (submitting.current) return;
       submitting.current = true;
-      setPhase({ kind: "scoring", round, index });
+      setChecking(true);
       try {
-        const { reveal } = await postJson<{
-          reveal: Reveal;
-          practice: boolean;
-        }>("/api/daily/answer", {
+        const res = await postJson<
+          | { reveal: Reveal; practice: boolean }
+          | { retry: "not_an_answer" | "ambiguous" }
+        >("/api/daily/answer", {
           token: round.token,
           input,
           timedOut,
         });
+        if ("retry" in res) {
+          // Not on the chart: the clock keeps running, try again.
+          submitting.current = false;
+          setChecking(false);
+          setNotice(RETRY_LINE[res.retry]);
+          void play("nope");
+          window.setTimeout(() => inputRef.current?.select(), 0);
+          return;
+        }
+        const { reveal } = res;
+        setChecking(false);
+        setNotice(null);
         const result: DailyResult = {
           index,
           slug: round.prompt.slug,
@@ -191,7 +207,12 @@ export function DailyGame() {
         void play(reveal.tier ? TIER_SOUND[reveal.tier] : "miss");
       } catch (err) {
         submitting.current = false;
+        setChecking(false);
         const code = err instanceof ApiError ? err.code : "";
+        if (code === "rate_limited" && !timedOut) {
+          setNotice("Easy there. One guess at a time.");
+          return;
+        }
         if (code === "already_played") {
           await loadState();
           return;
@@ -262,9 +283,11 @@ export function DailyGame() {
     phase.kind === "reveal" && phase.reveal.tier === "leviathan" && !reduced;
   const dockState: DockState =
     phase.kind === "playing"
-      ? reading
-        ? "reading"
-        : "answering"
+      ? checking
+        ? "scoring"
+        : reading
+          ? "reading"
+          : "answering"
       : phase.kind === "scoring"
         ? "scoring"
         : phase.kind === "loading"
@@ -359,7 +382,6 @@ export function DailyGame() {
             above={
               <DiveProgress size={size} results={results} current={current} />
             }
-            meta={round.prompt.packName}
           />
         ) : null}
 
@@ -392,7 +414,11 @@ export function DailyGame() {
             state={dockState}
             clock={clock}
             input={input}
-            onInput={setInput}
+            notice={notice}
+            onInput={(v) => {
+              setInput(v);
+              setNotice(null);
+            }}
             onSubmit={() => {
               if (phase.kind === "playing")
                 void submit(phase.round, phase.index, false);
@@ -624,7 +650,7 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
           ref={titleRef}
           className="font-pixel text-4xl leading-none text-paper"
         >
-          Fathom <span className="text-buoy">#{info.number ?? "?"}</span>
+          Krill <span className="text-buoy">#{info.number ?? "?"}</span>
         </h1>
         <p className="mt-4 text-paper">
           <CountUp
@@ -654,7 +680,7 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
           </h2>
           <div className="mt-3 border-2 border-dashed border-ink/40 p-3">
             <p className="font-semibold">
-              Fathom #{info.number ?? "?"} ·{" "}
+              Krill #{info.number ?? "?"} ·{" "}
               <span className="font-pixel text-sm">{fmt(depth)}</span> m
             </p>
             <div
@@ -718,7 +744,7 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
                   </span>
                   {r?.tier ? (
                     <span className="block text-xs font-semibold text-foam">
-                      ({TIERS[r.tier].tag})
+                      {TIERS[r.tier].tag}
                     </span>
                   ) : null}
                   <span className="block text-paper">

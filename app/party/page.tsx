@@ -4,7 +4,7 @@ import { roomsAvailable } from "@/lib/rooms/server";
 import { PACKS } from "@/lib/seed/schema";
 
 export const metadata: Metadata = {
-  title: "Puffer Party · Fathom",
+  title: "Puffer Party · Krill",
 };
 
 const packs = Object.entries(PACKS).map(([slug, name]) => ({ slug, name }));

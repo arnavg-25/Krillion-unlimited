@@ -238,8 +238,8 @@ function ShareCode({ code }: { code: string }) {
     try {
       if (navigator.share) {
         await navigator.share({
-          title: "Fathom room",
-          text: `Join my Fathom room: ${code}`,
+          title: "Krill room",
+          text: `Join my Krill room: ${code}`,
           url,
         });
         return;

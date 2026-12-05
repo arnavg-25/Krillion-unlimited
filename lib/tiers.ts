@@ -13,25 +13,55 @@ export type TierKey = (typeof TIER_KEYS)[number];
 export interface Tier {
   key: TierKey;
   name: string;
-  /** The tier's nickname, shown beside the name: the joke, never the rule. */
+  /** The tier's funny line, shown under the name: the joke, never the rule. */
   tag: string;
   points: number;
 }
 
 export const TIERS: Record<TierKey, Tier> = {
-  plankton: { key: "plankton", name: "Plankton", tag: "ahh almost almost", points: 10 },
-  red_herring: { key: "red_herring", name: "Red Herring", tag: "nice try twin", points: 15 },
-  shoal: { key: "shoal", name: "Shoal", tag: "mid", points: 30 },
-  rare_catch: { key: "rare_catch", name: "Rare Catch", tag: "lowkey cooking", points: 60 },
-  deep_cut: { key: "deep_cut", name: "Deep Cut", tag: "niche af", points: 85 },
-  leviathan: { key: "leviathan", name: "Leviathan", tag: "da goat", points: 100 },
+  plankton: {
+    key: "plankton",
+    name: "Plankton",
+    tag: "Ahh almost almost. Everybody said that.",
+    points: 10,
+  },
+  red_herring: {
+    key: "red_herring",
+    name: "Red Herring",
+    tag: "Nice try twin. That's the trap answer.",
+    points: 15,
+  },
+  shoal: {
+    key: "shoal",
+    name: "Schooler",
+    tag: "Mid. You and the whole school.",
+    points: 30,
+  },
+  rare_catch: {
+    key: "rare_catch",
+    name: "Rare",
+    tag: "Lowkey cooking. Not many got that.",
+    points: 60,
+  },
+  deep_cut: {
+    key: "deep_cut",
+    name: "Deep Cut",
+    tag: "Niche af. The anglerfish respect it.",
+    points: 85,
+  },
+  leviathan: {
+    key: "leviathan",
+    name: "Abyss",
+    tag: "Da goat. Nobody went deeper.",
+    points: 100,
+  },
 };
 
 export const METERS_PER_POINT = 10;
 
-/** "Deep Cut (niche af)": the name with its nickname, for one-line labels. */
+/** The tier's display name, for one-line labels. Keys stay as stored (leviathan = Abyss). */
 export function tierLabel(key: TierKey): string {
-  return `${TIERS[key].name} (${TIERS[key].tag})`;
+  return TIERS[key].name;
 }
 
 export function depthMeters(points: number): number {

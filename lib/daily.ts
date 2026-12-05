@@ -13,7 +13,7 @@ import type { TierKey } from "@/lib/tiers";
 export const DAILY_SIZE = 7;
 export const NO_REPEAT_DAYS = 60;
 export const DAILY_TIME_ZONE = "America/Chicago";
-/** Fathom #1. */
+/** Krill #1. */
 export const DAILY_EPOCH = "2026-12-05";
 
 const DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
@@ -85,7 +85,7 @@ export function nextDailyAt(now: number): number {
   return base + 6 * 3_600_000;
 }
 
-/** Fathom #N for a date (#1 = DAILY_EPOCH). Dates before the epoch have no number. */
+/** Krill #N for a date (#1 = DAILY_EPOCH). Dates before the epoch have no number. */
 export function dayNumber(date: string): number | null {
   const n = daysBetween(DAILY_EPOCH, date) + 1;
   return n >= 1 ? n : null;
@@ -235,12 +235,12 @@ export function shareSquares(tiers: readonly (TierKey | null)[]): string {
   return tiers.map((t) => SHARE_SQUARES[t ?? "miss"]).join("");
 }
 
-/** "Fathom #4 · 3,150 m", the squares, then the link. Never the words. */
+/** "Krill #4 · 3,150 m", the squares, then the link. Never the words. */
 export function shareText(opts: {
   number: number;
   depth: number;
   tiers: readonly (TierKey | null)[];
   url: string;
 }): string {
-  return `Fathom #${opts.number} · ${opts.depth.toLocaleString("en-US")} m\n${shareSquares(opts.tiers)}\n${opts.url}`;
+  return `Krill #${opts.number} · ${opts.depth.toLocaleString("en-US")} m\n${shareSquares(opts.tiers)}\n${opts.url}`;
 }

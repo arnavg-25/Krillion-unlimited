@@ -1,9 +1,9 @@
 import { expect, test } from "@playwright/test";
 
-test("home renders with the Fathom fonts", async ({ page }) => {
+test("home renders with the Krill fonts", async ({ page }) => {
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { level: 1, name: "Fathom" }),
+    page.getByRole("heading", { level: 1, name: /^Krill/ }),
   ).toBeVisible();
   const family = await page
     .getByRole("heading", { level: 1 })
@@ -123,7 +123,9 @@ test("versus room: answers stay hidden until both lock in, then flip together", 
 
   await friend.locator("#versus-answer").fill("zzzz qqq");
   await friend.getByRole("button", { name: "Lock in" }).click();
+  await expect(friend.getByText("Not an answer. Keep fishing.")).toBeVisible();
+  await friend.locator("#versus-answer").fill(answer);
+  await friend.getByRole("button", { name: "Lock in" }).click();
   await expect(friend.getByRole("heading", { name: "The flip" })).toBeVisible();
-  await expect(friend.getByText("Miss", { exact: true })).toBeVisible();
   await expect(host.getByRole("heading", { name: "The flip" })).toBeVisible();
 });

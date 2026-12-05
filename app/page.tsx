@@ -60,7 +60,10 @@ export default function Home() {
       <main className="relative z-10 mx-auto flex w-full max-w-[520px] flex-1 flex-col px-5 pt-[max(env(safe-area-inset-top),40px)] pb-10">
         <header>
           <h1 className="font-pixel text-[3.5rem] leading-none text-paper">
-            Fathom
+            Krill
+            <span className="mt-2 block font-sans text-xl font-bold tracking-normal text-buoy">
+              Arnav&apos;s version
+            </span>
           </h1>
           <p className="mt-3 max-w-[30ch] text-lg leading-snug text-foam">
             Name the thing nobody else would. The rarer your answer, the deeper
@@ -134,21 +137,23 @@ export default function Home() {
           <p className="mt-1 text-sm">
             Every valid answer has a tier. Rarer tiers sink you further.
           </p>
-          <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-3">
+          <ul className="mt-4 grid gap-y-3">
             {TIER_KEYS.map((key) => (
-              <li key={key} className="flex items-center gap-2.5">
+              <li key={key} className="flex items-center gap-3">
                 <span className="shrink-0 border-2 border-ink bg-deep p-0.5">
                   <TierFish tier={key} size={32} />
                 </span>
-                <span className="leading-tight">
-                  <span className="block font-semibold">{TIERS[key].name}</span>
-                  <span className="block text-sm">({TIERS[key].tag})</span>
-                  <span className="text-sm">
-                    <span className="font-pixel text-xs">
-                      {depthMeters(TIERS[key].points).toLocaleString("en-US")}
-                    </span>{" "}
-                    m
+                <span className="min-w-0 flex-1 leading-tight">
+                  <span className="flex items-baseline justify-between gap-3">
+                    <span className="font-semibold">{TIERS[key].name}</span>
+                    <span className="shrink-0 text-sm">
+                      <span className="font-pixel text-xs">
+                        {depthMeters(TIERS[key].points).toLocaleString("en-US")}
+                      </span>{" "}
+                      m
+                    </span>
                   </span>
+                  <span className="block text-sm">{TIERS[key].tag}</span>
                 </span>
               </li>
             ))}

@@ -68,7 +68,8 @@ export type RoomError =
   | "too_late"
   | "reading"
   | "empty_pack"
-  | "busy";
+  | "busy"
+  | "not_an_answer";
 
 export const ERROR_STATUS: Record<RoomError, number> = {
   not_found: 404,
@@ -88,6 +89,7 @@ export const ERROR_STATUS: Record<RoomError, number> = {
   reading: 409,
   empty_pack: 404,
   busy: 503,
+  not_an_answer: 422,
 };
 
 export type RoomResult<T = object> =
@@ -394,6 +396,8 @@ export async function answerRoom(
     if (cur.round !== at || cur.prompts[at]?.slug !== slug)
       return { error: "stale" };
     const verdict = judgePartyAnswer({ answers, stats, input, used: [] });
+    // Off the chart (or blank) doesn't lock in: keep trying until time's up.
+    if (verdict.result !== "valid") return { error: "not_an_answer" };
     const r = answerVersus(cur, me, input, verdict, now);
     if (!r.ok)
       return { error: r.error === "not_answering" ? "not_playing" : r.error };

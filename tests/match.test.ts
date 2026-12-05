@@ -12,7 +12,11 @@ import {
 const pasta: AnswerEntry[] = [
   { id: 1, canonical: "Spaghetti" },
   { id: 2, canonical: "Penne" },
-  { id: 3, canonical: "Fettuccine Alfredo", aliases: ["Alfredo", "Fettucine Alfredo"] },
+  {
+    id: 3,
+    canonical: "Fettuccine Alfredo",
+    aliases: ["Alfredo", "Fettucine Alfredo"],
+  },
   { id: 4, canonical: "Taco" },
   { id: 5, canonical: "Tomato" },
   { id: 6, canonical: "Glass" },
@@ -40,7 +44,11 @@ const expectMatch = (input: string, entries: AnswerEntry[], id: number) => {
   return result;
 };
 
-const expectReject = (input: string, entries: AnswerEntry[], reason?: string) => {
+const expectReject = (
+  input: string,
+  entries: AnswerEntry[],
+  reason?: string,
+) => {
   const result = matchAnswer(input, buildAnswerIndex(entries));
   expect(result.matched, `"${input}"`).toBe(false);
   if (reason) expect(result).toMatchObject({ reason });
@@ -141,7 +149,10 @@ describe("fuzzyThreshold", () => {
 
 describe("matchAnswer: exact", () => {
   it("matches canonical answers regardless of case and spacing", () => {
-    expect(expectMatch("  SPAGHETTI ", pasta, 1)).toMatchObject({ method: "exact", distance: 0 });
+    expect(expectMatch("  SPAGHETTI ", pasta, 1)).toMatchObject({
+      method: "exact",
+      distance: 0,
+    });
   });
 
   it('treats "The Beatles" and "beatles" as the same', () => {
@@ -197,7 +208,10 @@ describe("matchAnswer: plurals", () => {
 
 describe("matchAnswer: fuzzy", () => {
   it('matches "spagetti" to spaghetti', () => {
-    expect(expectMatch("spagetti", pasta, 1)).toMatchObject({ method: "fuzzy", distance: 1 });
+    expect(expectMatch("spagetti", pasta, 1)).toMatchObject({
+      method: "fuzzy",
+      distance: 1,
+    });
   });
 
   it("allows 2 edits for 7+ characters", () => {
@@ -235,7 +249,9 @@ describe("matchAnswer: fuzzy", () => {
       { id: 31, canonical: "Maria" },
     ];
     const result = expectReject("marib", entries, "ambiguous");
-    expect(result).toMatchObject({ candidates: expect.arrayContaining([30, 31]) });
+    expect(result).toMatchObject({
+      candidates: expect.arrayContaining([30, 31]),
+    });
   });
 
   it("still matches when only one answer is within distance", () => {
@@ -271,7 +287,61 @@ describe("matchAnswer: data and input edge cases", () => {
   it("is deterministic and does not mutate the index", () => {
     const index = buildAnswerIndex(pasta);
     const size = index.byKey.size;
-    expect(matchAnswer("spagetti", index)).toEqual(matchAnswer("spagetti", index));
+    expect(matchAnswer("spagetti", index)).toEqual(
+      matchAnswer("spagetti", index),
+    );
     expect(index.byKey.size).toBe(size);
+  });
+});
+
+describe("loose matching", () => {
+  const arcade: AnswerEntry[] = [
+    { id: 1, canonical: "Football toss", aliases: ["QB toss"] },
+    { id: 2, canonical: "Pop-A-Shot", aliases: ["Basketball hoops"] },
+    { id: 3, canonical: "Donkey Kong" },
+    { id: 4, canonical: "The Simpsons Arcade Game" },
+  ];
+  const index = buildAnswerIndex(arcade);
+  const hit = (input: string) => matchAnswer(input, index);
+
+  it("folds synonyms: throw is toss", () => {
+    expect(hit("football throw")).toMatchObject({
+      matched: true,
+      answerId: 1,
+      method: "loose",
+    });
+    expect(hit("Throwing football")).toMatchObject({
+      matched: true,
+      answerId: 1,
+    });
+  });
+
+  it("ignores word order and filler words", () => {
+    expect(hit("kong donkey")).toMatchObject({ matched: true, answerId: 3 });
+    expect(hit("football toss game")).toMatchObject({
+      matched: true,
+      answerId: 1,
+    });
+    expect(hit("simpsons arcade")).toMatchObject({
+      matched: true,
+      answerId: 4,
+    });
+    expect(hit("basketball hoop")).toMatchObject({
+      matched: true,
+      answerId: 2,
+    });
+  });
+
+  it("still forgives a typo on top", () => {
+    expect(hit("fooball throw")).toMatchObject({
+      matched: true,
+      answerId: 1,
+      method: "fuzzy",
+    });
+  });
+
+  it("doesn't invent answers from filler alone", () => {
+    expect(hit("the game")).toMatchObject({ matched: false });
+    expect(hit("football")).toMatchObject({ matched: false });
   });
 });

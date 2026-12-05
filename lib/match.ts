@@ -7,10 +7,12 @@
  *      "Spider-Man", "spider man" and "Spiderman" are the same answer.
  *   2. Exact match against canonical answers and aliases, with a simple
  *      plural strip/add only when that form exists in the answer set.
- *   3. Fuzzy fallback with Damerau-Levenshtein: ≤1 edit for 4–6 chars,
+ *   3. Loose match: same words in any order, common synonyms folded
+ *      ("throw" = "toss"), filler words ("game", "the", "of") dropped, so
+ *      "football throw" finds "Football toss" and "Kong Donkey" still lands.
+ *   4. Fuzzy fallback with Damerau-Levenshtein: ≤1 edit for 4–6 chars,
  *      ≤2 for 7+, never under 4 chars.
- *   4. If two different answers are within the allowed distance, reject
- *      rather than guess.
+ *   5. If two different answers fit equally well, reject rather than guess.
  */
 
 export const MAX_INPUT_LENGTH = 80;
@@ -24,13 +26,15 @@ export interface AnswerEntry {
 export interface AnswerIndex {
   /** match key → answer ids that produce it (more than one = ambiguous data) */
   readonly byKey: ReadonlyMap<string, readonly number[]>;
+  /** loose key (words sorted, synonyms folded, filler dropped) → answer ids */
+  readonly byLoose: ReadonlyMap<string, readonly number[]>;
 }
 
 export type MatchResult =
   | {
       matched: true;
       answerId: number;
-      method: "exact" | "plural" | "fuzzy";
+      method: "exact" | "plural" | "loose" | "fuzzy";
       distance: number;
     }
   | {
@@ -84,18 +88,58 @@ export function matchKey(raw: string): string {
   return normalize(raw).replace(/ /g, "");
 }
 
+/** Words that mean the same thing in an answer. */
+const SYNONYMS: Record<string, string> = {
+  throw: "toss",
+  throwing: "toss",
+  tossing: "toss",
+  chuck: "toss",
+  hoops: "hoop",
+  basket: "hoop",
+  bball: "basketball",
+  footy: "football",
+  mr: "mister",
+  st: "saint",
+  dr: "doctor",
+  mt: "mount",
+  colour: "color",
+  grey: "gray",
+};
+/** Words that don't change which answer you meant. */
+const FILLER = new Set(["the", "a", "an", "of", "game", "games", "and"]);
+
+/**
+ * Order-free key: normalized words, synonyms folded, filler dropped, a
+ * trailing plural s trimmed, sorted. Empty when nothing meaningful is left.
+ */
+export function looseKey(raw: string): string {
+  const words = normalize(raw)
+    .split(" ")
+    .map((w) => SYNONYMS[w] ?? w)
+    .filter((w) => w && !FILLER.has(w))
+    .map((w) =>
+      w.length > 3 && w.endsWith("s") && !w.endsWith("ss") ? w.slice(0, -1) : w,
+    );
+  return words.sort().join(" ");
+}
+
+function add(map: Map<string, number[]>, key: string, id: number) {
+  if (!key) return;
+  const ids = map.get(key);
+  if (!ids) map.set(key, [id]);
+  else if (!ids.includes(id)) ids.push(id);
+}
+
 export function buildAnswerIndex(entries: readonly AnswerEntry[]): AnswerIndex {
   const byKey = new Map<string, number[]>();
+  const byLoose = new Map<string, number[]>();
   for (const entry of entries) {
     for (const form of [entry.canonical, ...(entry.aliases ?? [])]) {
-      const key = matchKey(form);
-      if (!key) continue;
-      const ids = byKey.get(key);
-      if (!ids) byKey.set(key, [entry.id]);
-      else if (!ids.includes(entry.id)) ids.push(entry.id);
+      add(byKey, matchKey(form), entry.id);
+      add(byLoose, looseKey(form), entry.id);
     }
   }
-  return { byKey };
+  return { byKey, byLoose };
 }
 
 /** Singular/plural variants of a key, tried only if they exist in the index. */
@@ -195,28 +239,50 @@ export function matchAnswer(input: string, index: AnswerIndex): MatchResult {
     return { matched: false, reason: "ambiguous", candidates: [...pluralIds] };
   }
 
-  // 3. Fuzzy. Never under 4 characters, on either side.
+  // 3. Loose: word order, synonyms and filler don't matter.
+  const loose = looseKey(input.slice(0, MAX_INPUT_LENGTH));
+  const looseIds =
+    loose.replace(/ /g, "").length >= 3 ? index.byLoose.get(loose) : undefined;
+  if (looseIds) {
+    return looseIds.length === 1
+      ? { matched: true, answerId: looseIds[0], method: "loose", distance: 0 }
+      : { matched: false, reason: "ambiguous", candidates: [...looseIds] };
+  }
+
+  // 4. Fuzzy. Never under 4 characters, on either side.
   const inputLength = codePointLength(key);
   if (inputLength < 4)
     return { matched: false, reason: "no_match", candidates: [] };
 
   const best = new Map<number, number>(); // answerId → closest distance
-  for (const [candidateKey, ids] of index.byKey) {
-    const candidateLength = codePointLength(candidateKey);
-    const limit = fuzzyThreshold(Math.min(inputLength, candidateLength));
-    if (limit === 0 || Math.abs(candidateLength - inputLength) > limit)
-      continue;
-    const distance = damerauLevenshtein(key, candidateKey);
-    if (distance > limit) continue;
-    for (const id of ids) {
-      const prev = best.get(id);
-      if (prev === undefined || distance < prev) best.set(id, distance);
+  const scan = (
+    probe: string,
+    keys: ReadonlyMap<string, readonly number[]>,
+    squash: boolean,
+  ) => {
+    const probeLength = codePointLength(probe);
+    if (probeLength < 4) return;
+    for (const [rawKey, ids] of keys) {
+      const candidateKey = squash ? rawKey.replace(/ /g, "") : rawKey;
+      const candidateLength = codePointLength(candidateKey);
+      const limit = fuzzyThreshold(Math.min(probeLength, candidateLength));
+      if (limit === 0 || Math.abs(candidateLength - probeLength) > limit)
+        continue;
+      const distance = damerauLevenshtein(probe, candidateKey);
+      if (distance > limit) continue;
+      for (const id of ids) {
+        const prev = best.get(id);
+        if (prev === undefined || distance < prev) best.set(id, distance);
+      }
     }
-  }
+  };
+  scan(key, index.byKey, false);
+  // A typo on top of reordered or swapped words ("fooball throw").
+  if (best.size === 0) scan(loose.replace(/ /g, ""), index.byLoose, true);
 
   if (best.size === 0)
     return { matched: false, reason: "no_match", candidates: [] };
-  // 4. Two different answers within distance: don't guess.
+  // 5. Two different answers within distance: don't guess.
   if (best.size > 1)
     return {
       matched: false,

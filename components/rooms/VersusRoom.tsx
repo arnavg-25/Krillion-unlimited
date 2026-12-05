@@ -176,7 +176,10 @@ function Answering({
           }}
         >
           {error ? (
-            <p className="mb-2 font-semibold text-coral" role="alert">
+            <p
+              className="mb-2 inline-block border-2 border-ink bg-ink px-2 py-0.5 font-semibold text-coral"
+              role="alert"
+            >
               {error}
             </p>
           ) : null}
@@ -225,7 +228,7 @@ function RowScore({
   if (!row.tier) {
     return (
       <span className="shrink-0 text-right leading-tight">
-        <span className="block font-pixel text-xs text-coral">Miss</span>
+        <span className="block font-pixel text-xs text-paper">Miss</span>
         <span className="font-pixel text-sm text-paper">
           {goal === "shallow" ? `+${meters(row.score)}` : "0 m"}
         </span>
@@ -238,7 +241,6 @@ function RowScore({
   return (
     <span className="shrink-0 text-right leading-tight text-paper">
       <span className="block font-pixel text-xs">{TIERS[row.tier].name}</span>
-      <span className="block text-xs text-foam">({TIERS[row.tier].tag})</span>
       <span className="font-pixel text-sm">+{meters(row.score)}</span>
     </span>
   );
@@ -303,7 +305,7 @@ function Reveal({
               <span className="block font-bold text-paper">
                 {name(r.id)}
                 {i === 0 && rows.length > 1 && rows[1].score !== r.score ? (
-                  <span className="ml-2 font-pixel text-xs text-buoy">
+                  <span className="ml-2 font-pixel text-xs whitespace-nowrap text-buoy">
                     Takes the round
                   </span>
                 ) : null}
@@ -316,6 +318,11 @@ function Reveal({
                     <span className="text-foam">No answer</span>
                   ))}
               </span>
+              {r.tier ? (
+                <span className="mt-0.5 block text-sm text-foam">
+                  {TIERS[r.tier].tag}
+                </span>
+              ) : null}
             </span>
             <RowScore row={r} goal={view.settings.goal} />
           </motion.li>

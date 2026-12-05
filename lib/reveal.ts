@@ -45,6 +45,25 @@ export interface Reveal {
   gem: string;
 }
 
+/**
+ * A typed answer that isn't on the chart doesn't end the round: the
+ * player is told "not an answer" and keeps going until the timer runs
+ * out. Returns why it didn't count, or null when it should be scored
+ * (a match, a pass with nothing typed, or a timeout).
+ */
+export function needsRetry(opts: {
+  answers: readonly RevealAnswer[];
+  input: string;
+  timedOut: boolean;
+}): "not_an_answer" | "ambiguous" | null {
+  if (opts.timedOut) return null;
+  const input = opts.input.trim().slice(0, MAX_INPUT_LENGTH);
+  if (!input) return null;
+  const result = matchAnswer(input, buildAnswerIndex(opts.answers));
+  if (result.matched) return null;
+  return result.reason === "ambiguous" ? "ambiguous" : "not_an_answer";
+}
+
 export function buildReveal(opts: {
   answers: readonly RevealAnswer[];
   stats: CrowdStats;

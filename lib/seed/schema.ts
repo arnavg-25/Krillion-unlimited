@@ -44,7 +44,7 @@ export const seedPromptSchema = z
       .describe('What the player sees, e.g. "Name a pasta shape"'),
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     dailyEligible: z.boolean().default(true),
-    gem: answerText.describe("The one hand-picked Leviathan answer"),
+    gem: answerText.describe("The one hand-picked Abyss (top-tier) answer"),
     redHerrings: z
       .array(answerText)
       .min(1)

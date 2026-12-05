@@ -204,11 +204,13 @@ function FlashLine({
                 {TIERS[e.tier].name} +{fmt(depthMeters(e.points))}
               </span>{" "}
               <span className="text-sm font-semibold">
-                m · {TIERS[e.tier].tag}
+                m. {TIERS[e.tier].tag}
               </span>
               <span className="sr-only">. {who(e.next)}&apos;s turn.</span>
               {e.lifeGained ? (
-                <span className="ml-2 font-semibold text-coral">+1 life</span>
+                <span className="ml-2 bg-coral px-1 font-semibold text-ink">
+                  +1 life
+                </span>
               ) : null}
             </span>
           </motion.div>
@@ -391,7 +393,10 @@ function AnswerDock({ view, act }: { view: PartyView; act: Act }) {
       }}
     >
       {error ? (
-        <p className="mb-2 font-semibold text-coral" role="alert">
+        <p
+          className="mb-2 inline-block border-2 border-ink bg-ink px-2 py-0.5 font-semibold text-coral"
+          role="alert"
+        >
           {error}
         </p>
       ) : null}
@@ -462,7 +467,7 @@ function Popped({
         </motion.div>
         <h1
           id="pop-title"
-          className="mt-6 text-[2.5rem] leading-none font-extrabold text-coral"
+          className="mt-6 text-[2.5rem] leading-none font-extrabold text-paper"
         >
           {who} popped
         </h1>
@@ -572,7 +577,7 @@ function PartyWinner({
                   {TIERS[p.rarest.tier].name}
                 </span>
                 <span className="block text-xs text-foam">
-                  ({TIERS[p.rarest.tier].tag})
+                  {TIERS[p.rarest.tier].tag}
                 </span>
                 <span className="font-pixel text-sm">
                   {fmt(depthMeters(p.rarest.points))}
@@ -625,7 +630,7 @@ function useTurnTitle(myTurn: boolean) {
   useEffect(() => {
     if (!myTurn) return;
     const before = document.title;
-    document.title = "● Your turn · Fathom";
+    document.title = "● Your turn · Krill";
     return () => {
       document.title = before;
     };

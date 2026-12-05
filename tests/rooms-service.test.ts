@@ -177,14 +177,20 @@ describe("rooms service", () => {
         phase: "answering",
         answered: ["u0"],
       });
-      const b = await answerRoom(t.deps, code, "u1", "no idea", round);
+      // Off the chart doesn't lock in; Bo runs out of time instead.
+      expect(await answerRoom(t.deps, code, "u1", "no idea", round)).toEqual({
+        ok: false,
+        error: "not_an_answer",
+      });
+      t.tick(30_000);
+      const b = await getRoomView(t.deps, code, "u1");
       if (!b.ok || b.view.mode !== "versus") throw new Error();
       expect(b.view.phase).toBe("reveal");
       expect(b.view.reveal).toMatchObject([
         { id: "u0", answer: "Spaghetti", score: 10 },
         { id: "u1", answer: null, score: 100 },
       ]);
-      t.tick(20_000);
+      t.tick(12_000);
     }
     const end = await getRoomView(t.deps, code, "u1");
     if (!end.ok || end.view.mode !== "versus") throw new Error();

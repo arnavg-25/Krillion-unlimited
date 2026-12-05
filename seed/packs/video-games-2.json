@@ -862,7 +862,8 @@
           "Whac-A-Mole",
           "Teenage Mutant Ninja Turtles",
           "Time Crisis",
-          "Claw machine"
+          "Claw machine",
+          "Basketball arcade"
         ],
         "rare_catch": [
           "Dig Dug",
@@ -891,7 +892,10 @@
           "Air hockey",
           "Stacker",
           "The Simpsons Arcade Game",
-          "Tetris"
+          "Tetris",
+          "Football toss",
+          "Coin pusher",
+          "Wheel spinner"
         ],
         "deep_cut": [
           "Berzerk",
@@ -930,7 +934,9 @@
           "SF2"
         ],
         "Dance Dance Revolution": [
-          "DDR"
+          "DDR",
+          "Dance game",
+          "Dance machine"
         ],
         "Teenage Mutant Ninja Turtles": [
           "TMNT"
@@ -940,13 +946,66 @@
         ],
         "Claw machine": [
           "Crane game",
-          "Claw game"
+          "Claw game",
+          "Claw",
+          "Crane machine",
+          "Grabber"
         ],
         "Marvel vs. Capcom": [
           "MvC"
         ],
         "The Simpsons Arcade Game": [
           "Simpsons Arcade"
+        ],
+        "Basketball arcade": [
+          "Basketball",
+          "Arcade basketball",
+          "Basketball hoops",
+          "Hoop shot",
+          "Hoops",
+          "Pop-A-Shot",
+          "Basketball shooting",
+          "Basketball game"
+        ],
+        "Football toss": [
+          "Football throw",
+          "Football throwing",
+          "Quarterback toss",
+          "QB toss",
+          "Football pass",
+          "Football",
+          "Throw the football"
+        ],
+        "Coin pusher": [
+          "Coin dozer",
+          "Penny pusher",
+          "Quarter pusher",
+          "Coin drop"
+        ],
+        "Wheel spinner": [
+          "Ticket wheel",
+          "Wheel of tickets",
+          "Spin the wheel",
+          "Big wheel"
+        ],
+        "Skee-Ball": [
+          "Ski ball"
+        ],
+        "Pinball": [
+          "Pinball machine"
+        ],
+        "Air hockey": [
+          "Air hockey table",
+          "Hockey"
+        ],
+        "Big Buck Hunter": [
+          "Buck Hunter",
+          "Deer hunting game",
+          "Deer hunter"
+        ],
+        "Stacker": [
+          "Stacker game",
+          "Block stacker"
         ]
       }
     },

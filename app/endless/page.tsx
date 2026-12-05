@@ -3,7 +3,7 @@ import { EndlessGame } from "@/components/game/EndlessGame";
 import { PACKS } from "@/lib/seed/schema";
 
 export const metadata: Metadata = {
-  title: "Endless · Fathom",
+  title: "Endless · Krill",
 };
 
 const packs = Object.entries(PACKS).map(([slug, name]) => ({ slug, name }));

@@ -1,6 +1,6 @@
 /**
  * Tiny procedural sound synth: renders a mono 16-bit WAV as a data URI.
- * Fathom's sounds are generated, not downloaded, so every one is original.
+ * Krill's sounds are generated, not downloaded, so every one is original.
  */
 export const SAMPLE_RATE = 22_050;
 
