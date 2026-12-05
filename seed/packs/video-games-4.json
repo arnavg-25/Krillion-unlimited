@@ -1,0 +1,211 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "zelda-character",
+      "text": "Name a Legend of Zelda character",
+      "difficulty": 2,
+      "gem": "Tingle",
+      "redHerrings": ["Zelda"],
+      "tiers": {
+        "plankton": ["Link", "Ganondorf", "Navi", "Epona", "Impa"],
+        "shoal": ["Midna", "Sheik", "Skull Kid", "Majora", "Great Deku Tree", "Saria", "Ruto", "Fi", "Kass", "Mipha"],
+        "rare_catch": ["Darunia", "Nabooru", "Rauru", "Tetra", "King of Red Lions", "Ghirahim", "Zant", "Vaati", "Beedle", "Malon", "Kaepora Gaebora", "Revali", "Urbosa", "Daruk", "Purah", "Sidon", "Riju", "Yunobo"],
+        "deep_cut": ["Twinrova", "Koume", "Kotake", "Agahnim", "Ezlo", "Groose", "Hylia", "Demise", "Happy Mask Salesman", "Tatl", "Anju", "Kafei", "Dampé", "Talon", "Ingo", "Linebeck", "Ravio", "Yuga"]
+      },
+      "aliases": {
+        "Ganondorf": ["Ganondorf Dragmire", "Ganon"],
+        "Great Deku Tree": ["Deku Tree"],
+        "Kaepora Gaebora": ["Owl", "Kaepora"],
+        "Happy Mask Salesman": ["Mask Salesman"]
+      }
+    },
+    {
+      "slug": "sonic-character",
+      "text": "Name a Sonic the Hedgehog character",
+      "difficulty": 2,
+      "gem": "Big the Cat",
+      "redHerrings": ["Sonic"],
+      "tiers": {
+        "plankton": ["Tails", "Knuckles", "Shadow", "Dr. Eggman", "Amy Rose"],
+        "shoal": ["Rouge", "Silver", "Cream", "Blaze", "Metal Sonic", "Chaos", "Espio", "Vector", "Charmy", "Chao"],
+        "rare_catch": ["Infinite", "Orbot", "Cubot", "Mighty", "Ray", "E-123 Omega", "Jet", "Wave", "Storm", "Zavok", "Sticks", "Tikal", "Marine", "Mephiles", "Dark Gaia", "Gerald Robotnik", "Maria Robotnik", "Fang"],
+        "deep_cut": ["Bean the Dynamite", "Bark the Polar Bear", "Heavy and Bomb", "Shard", "Chip", "Black Doom", "Iblis", "Erazor Djinn", "Merlina", "Zazz", "Deadly Six", "Sage", "Tangle", "Whisper", "Surge", "Kitsunami", "Starline", "Scratch"]
+      },
+      "aliases": {
+        "Tails": ["Miles Prower", "Miles Tails Prower"],
+        "Dr. Eggman": ["Eggman", "Robotnik", "Dr. Robotnik"],
+        "Amy Rose": ["Amy"],
+        "Rouge": ["Rouge the Bat"],
+        "E-123 Omega": ["Omega"],
+        "Fang": ["Nack", "Fang the Sniper"]
+      }
+    },
+    {
+      "slug": "street-fighter-character",
+      "text": "Name a Street Fighter character",
+      "difficulty": 2,
+      "gem": "Dan",
+      "redHerrings": ["Ryu"],
+      "tiers": {
+        "plankton": ["Ken", "Chun-Li", "Guile", "M. Bison", "Blanka"],
+        "shoal": ["Zangief", "Dhalsim", "E. Honda", "Akuma", "Cammy", "Sagat", "Vega", "Balrog"],
+        "rare_catch": ["Juri", "Sakura", "Cody", "Guy", "Dee Jay", "T. Hawk", "Fei Long", "Rose", "Gen", "Ibuki", "Makoto", "Dudley", "Elena", "Alex", "Urien", "Gill", "Rashid", "Luke", "Kimberly", "Jamie"],
+        "deep_cut": ["Necro", "Oro", "Q", "Twelve", "Remy", "Yun", "Yang", "Hugo", "Poison", "Rolento", "Karin", "Birdie", "Adon", "Sodom", "Rufus", "El Fuerte", "Abel", "Seth", "Hakan", "Lily", "Manon", "Marisa", "JP", "A.K.I."]
+      },
+      "aliases": {
+        "M. Bison": ["Bison", "Dictator"],
+        "Akuma": ["Gouki"],
+        "E. Honda": ["Honda"],
+        "Balrog": ["Boxer"],
+        "Vega": ["Claw"]
+      }
+    },
+    {
+      "slug": "mortal-kombat-character",
+      "text": "Name a Mortal Kombat character",
+      "difficulty": 2,
+      "gem": "Ermac",
+      "redHerrings": ["Scorpion"],
+      "tiers": {
+        "plankton": ["Sub-Zero", "Raiden", "Liu Kang", "Johnny Cage", "Sonya Blade"],
+        "shoal": ["Kitana", "Mileena", "Shang Tsung", "Kano", "Jax", "Goro", "Shao Kahn", "Reptile", "Kung Lao", "Smoke"],
+        "rare_catch": ["Noob Saibot", "Baraka", "Cyrax", "Sektor", "Nightwolf", "Kabal", "Sindel", "Jade", "Quan Chi", "Kenshi", "Cassie Cage", "Shinnok", "Stryker", "Rain", "Frost", "Motaro", "Sheeva", "Kotal Kahn"],
+        "deep_cut": ["Kintaro", "Shujinko", "Sareena", "Tanya", "Li Mei", "Bo' Rai Cho", "Hotaru", "Havik", "Ashrah", "Dairou", "Darrius", "Kira", "Kobra", "Taven", "Daegon", "D'Vorah", "Ferra", "Erron Black", "Takeda", "Jacqui Briggs", "Kung Jin", "Geras", "Cetrion", "Nitara", "Reiko", "Mavado", "Hsu Hao"]
+      },
+      "aliases": {
+        "Noob Saibot": ["Noob"],
+        "Sonya Blade": ["Sonya"],
+        "Johnny Cage": ["Johnny"]
+      }
+    },
+    {
+      "slug": "final-fantasy-character",
+      "text": "Name a Final Fantasy character",
+      "difficulty": 3,
+      "gem": "Kefka",
+      "redHerrings": ["Cloud"],
+      "tiers": {
+        "plankton": ["Sephiroth", "Tifa", "Aerith", "Squall", "Tidus"],
+        "shoal": ["Barret", "Yuna", "Lightning", "Noctis", "Vincent", "Zack", "Cid", "Auron", "Red XIII", "Cait Sith", "Yuffie"],
+        "rare_catch": ["Zidane", "Vivi", "Garnet", "Rinoa", "Seifer", "Terra", "Locke", "Celes", "Wakka", "Lulu", "Rikku", "Kimahri", "Vaan", "Balthier", "Fran", "Snow", "Ignis", "Prompto", "Gladiolus"],
+        "deep_cut": ["Cecil", "Kain", "Rydia", "Rosa", "Golbez", "Bartz", "Faris", "Exdeath", "Firion", "Onion Knight", "Shadow", "Edgar", "Sabin", "Gau", "Kuja", "Steiner", "Quina", "Ultimecia", "Seymour", "Ardyn", "Clive", "Jill", "Laguna", "Irvine", "Zell", "Selphie", "Quistis"]
+      },
+      "aliases": {
+        "Cloud": ["Cloud Strife"],
+        "Tifa": ["Tifa Lockhart"],
+        "Aerith": ["Aeris", "Aerith Gainsborough"],
+        "Squall": ["Squall Leonhart"],
+        "Noctis": ["Noct"],
+        "Garnet": ["Dagger"],
+        "Gladiolus": ["Gladio"],
+        "Vincent": ["Vincent Valentine"],
+        "Zack": ["Zack Fair"]
+      }
+    },
+    {
+      "slug": "video-game-protagonist",
+      "text": "Name a video game protagonist",
+      "difficulty": 1,
+      "gem": "Commander Shepard",
+      "redHerrings": ["Mario"],
+      "tiers": {
+        "plankton": ["Link", "Sonic", "Master Chief", "Lara Croft", "Kratos"],
+        "shoal": ["Pac-Man", "Samus", "Mega Man", "Crash Bandicoot", "Spyro", "Solid Snake", "Donkey Kong", "Kirby", "Steve", "Nathan Drake", "Pikachu", "Ellie", "Joel"],
+        "rare_catch": ["Arthur Morgan", "Geralt", "Aloy", "Cloud", "Ezio", "Marcus Fenix", "Doomguy", "Gordon Freeman", "Sly Cooper", "Ratchet", "Jak", "Banjo", "Rayman", "CJ", "Niko Bellic", "John Marston", "Max Payne", "Agent 47"],
+        "deep_cut": ["Isaac Clarke", "Alan Wake", "Jesse Faden", "Madeline", "Hollow Knight", "Sackboy", "Conker", "Earthworm Jim", "Bubsy", "Gex", "Croc", "Simon Belmont", "Alucard", "Ryu Hayabusa", "Dante", "Bayonetta", "Sora", "Ness", "Captain Falcon", "Fox McCloud", "Olimar", "Chell", "Senua", "Kazuma Kiryu", "Snake Plissken"]
+      },
+      "aliases": {
+        "Samus": ["Samus Aran"],
+        "Solid Snake": ["Snake"],
+        "Steve": ["Minecraft Steve"],
+        "Geralt": ["Geralt of Rivia"],
+        "Ezio": ["Ezio Auditore"],
+        "Doomguy": ["Doom Slayer"],
+        "CJ": ["Carl Johnson"],
+        "Hollow Knight": ["The Knight"],
+        "Kazuma Kiryu": ["Kiryu"],
+        "Commander Shepard": ["Shepard"]
+      }
+    },
+    {
+      "slug": "racing-game",
+      "text": "Name a racing video game",
+      "difficulty": 2,
+      "gem": "Wipeout",
+      "redHerrings": ["Mario Kart"],
+      "tiers": {
+        "plankton": ["Need for Speed", "Forza", "Gran Turismo", "Burnout", "Crash Team Racing"],
+        "shoal": ["F-Zero", "Rocket League", "Forza Horizon", "Asphalt", "Dirt", "Project Gotham Racing", "Midnight Club", "Diddy Kong Racing", "Hot Wheels Unleashed", "F1"],
+        "rare_catch": ["Ridge Racer", "Daytona USA", "Out Run", "Pole Position", "Cruis'n USA", "San Francisco Rush", "Excitebike", "Twisted Metal", "Sonic & Sega All-Stars Racing", "Team Sonic Racing", "The Crew", "Colin McRae Rally", "Grid", "Assetto Corsa", "iRacing", "Trackmania", "Beetle Adventure Racing", "Motorstorm"],
+        "deep_cut": ["Rad Racer", "Super Off Road", "Micro Machines", "RC Pro-Am", "Road Rash", "Star Wars Episode I: Racer", "Extreme-G", "Wave Race", "Hydro Thunder", "Jet Moto", "Split/Second", "Blur", "ModNation Racers", "Initial D Arcade Stage", "Sega Rally", "Top Gear", "Wangan Midnight", "Carmageddon"]
+      },
+      "aliases": {
+        "Mario Kart": ["Mario Kart 8"],
+        "Crash Team Racing": ["CTR"],
+        "Project Gotham Racing": ["PGR"],
+        "Star Wars Episode I: Racer": ["Star Wars Racer", "Pod Racer"]
+      }
+    },
+    {
+      "slug": "sports-video-game",
+      "text": "Name a sports video game or series",
+      "difficulty": 2,
+      "gem": "Blitz: The League",
+      "redHerrings": ["FIFA"],
+      "tiers": {
+        "plankton": ["Madden", "NBA 2K", "Wii Sports", "Tony Hawk's Pro Skater", "EA Sports FC"],
+        "shoal": ["NBA Jam", "NHL", "MLB The Show", "Pro Evolution Soccer", "Fight Night", "Mario Tennis", "Mario Golf", "NFL Blitz", "Tiger Woods PGA Tour", "Punch-Out!!", "Rocket League"],
+        "rare_catch": ["NCAA Football", "College Football 25", "SSX", "Skate", "Top Spin", "Virtua Tennis", "Backyard Baseball", "Mario Strikers", "Mario Superstar Baseball", "Football Manager", "Tecmo Bowl", "Ken Griffey Jr. Baseball", "WWE 2K", "UFC", "Shaun White Snowboarding", "1080° Snowboarding", "Ring Fit Adventure", "Golf Story"],
+        "deep_cut": ["Sensible Soccer", "Kick Off", "Mutant League Football", "Base Wars", "NFL Street", "NBA Street", "FIFA Street", "Sega Bass Fishing", "Track & Field", "Hyper Sports", "Summer Games", "Mario & Sonic at the Olympic Games", "Windjammers", "Super Mega Baseball", "Captain Tsubasa", "Inazuma Eleven", "Everybody's Golf", "Grand Slam Tennis"]
+      },
+      "aliases": {
+        "Madden": ["Madden NFL"],
+        "Tony Hawk's Pro Skater": ["Tony Hawk", "THPS"],
+        "EA Sports FC": ["EA FC"],
+        "Pro Evolution Soccer": ["PES", "eFootball"],
+        "Punch-Out!!": ["Mike Tyson's Punch-Out!!"],
+        "Everybody's Golf": ["Hot Shots Golf"]
+      }
+    },
+    {
+      "slug": "fighting-game",
+      "text": "Name a fighting game",
+      "difficulty": 2,
+      "gem": "Bushido Blade",
+      "redHerrings": ["Super Smash Bros."],
+      "tiers": {
+        "plankton": ["Street Fighter", "Mortal Kombat", "Tekken", "Soulcalibur", "Injustice"],
+        "shoal": ["Pokkén Tournament", "Dead or Alive", "Marvel vs. Capcom", "Killer Instinct", "Virtua Fighter", "Dragon Ball FighterZ", "Guilty Gear", "The King of Fighters", "Brawlhalla", "Multiversus"],
+        "rare_catch": ["BlazBlue", "Samurai Shodown", "Darkstalkers", "Primal Rage", "Clay Fighter", "Bloody Roar", "Fatal Fury", "Power Stone", "Rivals of Aether", "Skullgirls", "Under Night In-Birth", "Persona 4 Arena", "Granblue Fantasy Versus", "Dragon Ball Z: Budokai Tenkaichi", "Naruto Shippuden: Ultimate Ninja Storm", "Def Jam: Fight for NY", "WWF No Mercy", "Tatsunoko vs. Capcom"],
+        "deep_cut": ["Karate Champ", "Yie Ar Kung-Fu", "Art of Fighting", "World Heroes", "Battle Arena Toshinden", "Tobal No. 1", "Ehrgeiz", "Rival Schools", "Last Blade", "Garou: Mark of the Wolves", "Melty Blood", "Arcana Heart", "Jump Force", "Dissidia Final Fantasy", "Them's Fightin' Herds", "Divekick", "Nidhogg", "Fantasy Strike"]
+      },
+      "aliases": {
+        "Super Smash Bros.": ["Smash", "Smash Bros", "Super Smash Bros. Ultimate", "Smash Ultimate"],
+        "Marvel vs. Capcom": ["MvC"],
+        "The King of Fighters": ["KOF"]
+      }
+    },
+    {
+      "slug": "strategy-game",
+      "text": "Name a strategy video game",
+      "difficulty": 2,
+      "gem": "Into the Breach",
+      "redHerrings": ["Civilization"],
+      "tiers": {
+        "plankton": ["StarCraft", "Age of Empires", "Command & Conquer", "XCOM", "Total War"],
+        "shoal": ["Warcraft", "Fire Emblem", "Advance Wars", "Company of Heroes", "Stellaris", "Europa Universalis", "Crusader Kings", "Plants vs. Zombies", "Clash Royale", "Heroes of Might and Magic"],
+        "rare_catch": ["Hearts of Iron", "Dawn of War", "Rise of Nations", "Age of Mythology", "Homeworld", "Supreme Commander", "Red Alert", "Sins of a Solar Empire", "Endless Legend", "Humankind", "Northgard", "They Are Billions", "Frostpunk", "Bad North", "Wargroove", "Final Fantasy Tactics", "Tactics Ogre", "Valkyria Chronicles"],
+        "deep_cut": ["Dune II", "Total Annihilation", "Myth: The Fallen Lords", "Ground Control", "Master of Orion", "Alpha Centauri", "Master of Magic", "Battle Isle", "Panzer General", "Steel Panthers", "Jagged Alliance", "Syndicate", "Cossacks", "Stronghold", "Pikmin", "Mount & Blade", "Battle for Wesnoth", "Disgaea"]
+      },
+      "aliases": {
+        "Civilization": ["Civ", "Sid Meier's Civilization"],
+        "Command & Conquer": ["C&C"],
+        "Age of Empires": ["AoE"],
+        "Plants vs. Zombies": ["PvZ"],
+        "Alpha Centauri": ["Sid Meier's Alpha Centauri"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "$schema": "../schema.json",
+  "pack": "sports",
+  "prompts": [
+    {
+      "slug": "nfl-team",
+      "text": "Name an NFL team",
+      "difficulty": 1,
+      "gem": "Jacksonville Jaguars",
+      "redHerrings": ["Dallas Cowboys"],
+      "tiers": {
+        "plankton": ["New England Patriots", "Green Bay Packers", "Kansas City Chiefs", "Pittsburgh Steelers", "San Francisco 49ers"],
+        "shoal": ["Chicago Bears", "New York Giants", "Philadelphia Eagles", "Denver Broncos", "Seattle Seahawks", "Miami Dolphins", "Buffalo Bills", "Las Vegas Raiders"],
+        "rare_catch": ["New York Jets", "Baltimore Ravens", "Detroit Lions", "Minnesota Vikings", "Washington Commanders", "Los Angeles Rams", "New Orleans Saints", "Indianapolis Colts", "Cincinnati Bengals", "Cleveland Browns", "Atlanta Falcons", "Tampa Bay Buccaneers", "Carolina Panthers", "Arizona Cardinals", "Houston Texans", "Tennessee Titans"],
+        "deep_cut": ["Los Angeles Chargers", "Houston Oilers", "St. Louis Rams", "Baltimore Colts", "Oakland Raiders", "San Diego Chargers", "Washington Redskins", "Boston Patriots", "Los Angeles Raiders", "Phoenix Cardinals", "Tennessee Oilers", "Canton Bulldogs", "Decatur Staleys", "Frankford Yellow Jackets", "Duluth Eskimos", "Pottsville Maroons"]
+      },
+      "aliases": {
+        "New England Patriots": ["Patriots", "Pats"],
+        "Green Bay Packers": ["Packers"],
+        "Kansas City Chiefs": ["Chiefs"],
+        "Pittsburgh Steelers": ["Steelers"],
+        "San Francisco 49ers": ["49ers", "Niners"],
+        "Dallas Cowboys": ["Cowboys"],
+        "Chicago Bears": ["Bears"],
+        "New York Giants": ["Giants"],
+        "Philadelphia Eagles": ["Eagles"],
+        "Denver Broncos": ["Broncos"],
+        "Seattle Seahawks": ["Seahawks"],
+        "Miami Dolphins": ["Dolphins"],
+        "Buffalo Bills": ["Bills"],
+        "Las Vegas Raiders": ["Raiders"],
+        "New York Jets": ["Jets"],
+        "Baltimore Ravens": ["Ravens"],
+        "Detroit Lions": ["Lions"],
+        "Minnesota Vikings": ["Vikings"],
+        "Washington Commanders": ["Commanders"],
+        "Los Angeles Rams": ["Rams"],
+        "New Orleans Saints": ["Saints"],
+        "Indianapolis Colts": ["Colts"],
+        "Cincinnati Bengals": ["Bengals"],
+        "Cleveland Browns": ["Browns"],
+        "Atlanta Falcons": ["Falcons"],
+        "Tampa Bay Buccaneers": ["Buccaneers", "Bucs"],
+        "Carolina Panthers": ["Panthers"],
+        "Arizona Cardinals": ["Cardinals"],
+        "Houston Texans": ["Texans"],
+        "Tennessee Titans": ["Titans"],
+        "Jacksonville Jaguars": ["Jaguars", "Jags"],
+        "Los Angeles Chargers": ["Chargers"]
+      }
+    },
+    {
+      "slug": "nba-team",
+      "text": "Name an NBA team, past or present",
+      "difficulty": 1,
+      "gem": "Seattle SuperSonics",
+      "redHerrings": ["Los Angeles Lakers"],
+      "tiers": {
+        "plankton": ["Boston Celtics", "Chicago Bulls", "Golden State Warriors", "Miami Heat", "New York Knicks"],
+        "shoal": ["Brooklyn Nets", "San Antonio Spurs", "Cleveland Cavaliers", "Philadelphia 76ers", "Houston Rockets", "Dallas Mavericks", "Toronto Raptors", "Denver Nuggets"],
+        "rare_catch": ["Phoenix Suns", "Milwaukee Bucks", "Detroit Pistons", "Oklahoma City Thunder", "Los Angeles Clippers", "Atlanta Hawks", "Orlando Magic", "Utah Jazz", "Portland Trail Blazers", "Sacramento Kings", "Memphis Grizzlies", "New Orleans Pelicans", "Minnesota Timberwolves", "Indiana Pacers", "Charlotte Hornets", "Washington Wizards"],
+        "deep_cut": ["Vancouver Grizzlies", "New Jersey Nets", "Washington Bullets", "Charlotte Bobcats", "New Orleans Hornets", "Kansas City Kings", "San Diego Clippers", "Buffalo Braves", "Minneapolis Lakers", "Syracuse Nationals", "Fort Wayne Pistons", "St. Louis Hawks", "Rochester Royals", "Cincinnati Royals", "Baltimore Bullets", "New Orleans Jazz"]
+      },
+      "aliases": {
+        "Los Angeles Lakers": ["Lakers"],
+        "Boston Celtics": ["Celtics"],
+        "Chicago Bulls": ["Bulls"],
+        "Golden State Warriors": ["Warriors"],
+        "Miami Heat": ["Heat"],
+        "New York Knicks": ["Knicks"],
+        "Brooklyn Nets": ["Nets"],
+        "San Antonio Spurs": ["Spurs"],
+        "Cleveland Cavaliers": ["Cavaliers", "Cavs"],
+        "Philadelphia 76ers": ["76ers", "Sixers"],
+        "Houston Rockets": ["Rockets"],
+        "Dallas Mavericks": ["Mavericks", "Mavs"],
+        "Toronto Raptors": ["Raptors"],
+        "Denver Nuggets": ["Nuggets"],
+        "Phoenix Suns": ["Suns"],
+        "Milwaukee Bucks": ["Bucks"],
+        "Detroit Pistons": ["Pistons"],
+        "Oklahoma City Thunder": ["Thunder", "OKC"],
+        "Los Angeles Clippers": ["Clippers"],
+        "Atlanta Hawks": ["Hawks"],
+        "Orlando Magic": ["Magic"],
+        "Utah Jazz": ["Jazz"],
+        "Portland Trail Blazers": ["Trail Blazers", "Blazers"],
+        "Sacramento Kings": ["Kings"],
+        "Memphis Grizzlies": ["Grizzlies"],
+        "New Orleans Pelicans": ["Pelicans"],
+        "Minnesota Timberwolves": ["Timberwolves", "Wolves"],
+        "Indiana Pacers": ["Pacers"],
+        "Charlotte Hornets": ["Hornets"],
+        "Washington Wizards": ["Wizards"],
+        "Seattle SuperSonics": ["SuperSonics", "Sonics"]
+      }
+    },
+    {
+      "slug": "mlb-team",
+      "text": "Name an MLB team",
+      "difficulty": 1,
+      "gem": "Montreal Expos",
+      "redHerrings": ["New York Yankees"],
+      "tiers": {
+        "plankton": ["Boston Red Sox", "Los Angeles Dodgers", "Chicago Cubs", "New York Mets", "San Francisco Giants"],
+        "shoal": ["St. Louis Cardinals", "Atlanta Braves", "Houston Astros", "Philadelphia Phillies", "Chicago White Sox", "Texas Rangers", "Seattle Mariners", "Toronto Blue Jays"],
+        "rare_catch": ["Detroit Tigers", "Baltimore Orioles", "Cleveland Guardians", "Oakland Athletics", "San Diego Padres", "Cincinnati Reds", "Pittsburgh Pirates", "Milwaukee Brewers", "Minnesota Twins", "Kansas City Royals", "Colorado Rockies", "Arizona Diamondbacks", "Miami Marlins", "Tampa Bay Rays", "Washington Nationals", "Los Angeles Angels"],
+        "deep_cut": ["Brooklyn Dodgers", "New York Giants", "Cleveland Indians", "Florida Marlins", "Tampa Bay Devil Rays", "Seattle Pilots", "Washington Senators", "St. Louis Browns", "Philadelphia Athletics", "Boston Braves", "Milwaukee Braves", "Kansas City Athletics", "Anaheim Angels", "Houston Colt .45s", "Boston Beaneaters", "Brooklyn Robins"]
+      },
+      "aliases": {
+        "Boston Red Sox": ["Red Sox"],
+        "Los Angeles Dodgers": ["Dodgers"],
+        "Chicago Cubs": ["Cubs"],
+        "New York Mets": ["Mets"],
+        "New York Yankees": ["Yankees"],
+        "San Francisco Giants": ["Giants"],
+        "St. Louis Cardinals": ["Cardinals"],
+        "Atlanta Braves": ["Braves"],
+        "Houston Astros": ["Astros"],
+        "Philadelphia Phillies": ["Phillies"],
+        "Chicago White Sox": ["White Sox"],
+        "Texas Rangers": ["Rangers"],
+        "Seattle Mariners": ["Mariners"],
+        "Toronto Blue Jays": ["Blue Jays"],
+        "Detroit Tigers": ["Tigers"],
+        "Baltimore Orioles": ["Orioles"],
+        "Cleveland Guardians": ["Guardians"],
+        "Oakland Athletics": ["Athletics", "A's"],
+        "San Diego Padres": ["Padres"],
+        "Cincinnati Reds": ["Reds"],
+        "Pittsburgh Pirates": ["Pirates"],
+        "Milwaukee Brewers": ["Brewers"],
+        "Minnesota Twins": ["Twins"],
+        "Kansas City Royals": ["Royals"],
+        "Colorado Rockies": ["Rockies"],
+        "Arizona Diamondbacks": ["Diamondbacks", "D-backs"],
+        "Miami Marlins": ["Marlins"],
+        "Tampa Bay Rays": ["Rays"],
+        "Washington Nationals": ["Nationals", "Nats"],
+        "Los Angeles Angels": ["Angels"],
+        "Montreal Expos": ["Expos"]
+      }
+    },
+    {
+      "slug": "nhl-team",
+      "text": "Name an NHL team, past or present",
+      "difficulty": 2,
+      "gem": "Hartford Whalers",
+      "redHerrings": ["Mighty Ducks"],
+      "tiers": {
+        "plankton": ["Toronto Maple Leafs", "Montreal Canadiens", "Boston Bruins", "Chicago Blackhawks", "Detroit Red Wings"],
+        "shoal": ["New York Rangers", "Pittsburgh Penguins", "Edmonton Oilers", "Vegas Golden Knights", "Tampa Bay Lightning", "Philadelphia Flyers", "Colorado Avalanche", "Vancouver Canucks"],
+        "rare_catch": ["Los Angeles Kings", "Washington Capitals", "Calgary Flames", "Ottawa Senators", "Winnipeg Jets", "New York Islanders", "New Jersey Devils", "St. Louis Blues", "Dallas Stars", "Florida Panthers", "Anaheim Ducks", "Buffalo Sabres", "Minnesota Wild", "Nashville Predators", "Carolina Hurricanes", "Seattle Kraken", "San Jose Sharks"],
+        "deep_cut": ["Quebec Nordiques", "Atlanta Thrashers", "Atlanta Flames", "Minnesota North Stars", "Colorado Rockies", "Kansas City Scouts", "California Golden Seals", "Cleveland Barons", "Phoenix Coyotes", "Arizona Coyotes", "Utah Hockey Club", "Columbus Blue Jackets", "Montreal Maroons", "Hamilton Tigers", "Pittsburgh Pirates", "Brooklyn Americans"]
+      },
+      "aliases": {
+        "Toronto Maple Leafs": ["Maple Leafs", "Leafs"],
+        "Montreal Canadiens": ["Canadiens", "Habs"],
+        "Boston Bruins": ["Bruins"],
+        "Chicago Blackhawks": ["Blackhawks"],
+        "Detroit Red Wings": ["Red Wings"],
+        "New York Rangers": ["Rangers"],
+        "Pittsburgh Penguins": ["Penguins", "Pens"],
+        "Edmonton Oilers": ["Oilers"],
+        "Vegas Golden Knights": ["Golden Knights"],
+        "Tampa Bay Lightning": ["Lightning"],
+        "Philadelphia Flyers": ["Flyers"],
+        "Colorado Avalanche": ["Avalanche", "Avs"],
+        "Vancouver Canucks": ["Canucks"],
+        "Los Angeles Kings": ["Kings"],
+        "Washington Capitals": ["Capitals", "Caps"],
+        "Calgary Flames": ["Flames"],
+        "Ottawa Senators": ["Senators", "Sens"],
+        "Winnipeg Jets": ["Jets"],
+        "New York Islanders": ["Islanders"],
+        "New Jersey Devils": ["Devils"],
+        "St. Louis Blues": ["Blues"],
+        "Dallas Stars": ["Stars"],
+        "Florida Panthers": ["Panthers"],
+        "Anaheim Ducks": ["Ducks"],
+        "Buffalo Sabres": ["Sabres"],
+        "Minnesota Wild": ["Wild"],
+        "Nashville Predators": ["Predators", "Preds"],
+        "Carolina Hurricanes": ["Hurricanes", "Canes"],
+        "Seattle Kraken": ["Kraken"],
+        "San Jose Sharks": ["Sharks"],
+        "Columbus Blue Jackets": ["Blue Jackets"],
+        "Hartford Whalers": ["Whalers"],
+        "Quebec Nordiques": ["Nordiques"]
+      }
+    },
+    {
+      "slug": "nfl-player",
+      "text": "Name an NFL player, past or present",
+      "difficulty": 2,
+      "gem": "Deacon Jones",
+      "redHerrings": ["Tom Brady"],
+      "tiers": {
+        "plankton": ["Patrick Mahomes", "Peyton Manning", "Travis Kelce", "Jerry Rice", "Aaron Rodgers"],
+        "shoal": ["Joe Montana", "Josh Allen", "Lamar Jackson", "Dan Marino", "Brett Favre", "Emmitt Smith", "Barry Sanders", "Walter Payton", "Lawrence Taylor", "Randy Moss"],
+        "rare_catch": ["Jim Brown", "John Elway", "Ray Lewis", "Odell Beckham Jr.", "Rob Gronkowski", "Drew Brees", "Eli Manning", "Russell Wilson", "J.J. Watt", "Saquon Barkley", "Joe Burrow", "Justin Jefferson", "Derrick Henry", "Terrell Owens", "Marshawn Lynch", "Adrian Peterson", "Calvin Johnson", "Deion Sanders"],
+        "deep_cut": ["Johnny Unitas", "Bart Starr", "Dick Butkus", "Gale Sayers", "Reggie White", "Ronnie Lott", "Mean Joe Greene", "Jack Lambert", "Dick 'Night Train' Lane", "Bronko Nagurski", "Red Grange", "Jim Thorpe", "Earl Campbell", "Eric Dickerson", "Bo Jackson", "Tony Gonzalez", "Ed Reed", "Champ Bailey"]
+      },
+      "aliases": {
+        "Odell Beckham Jr.": ["Odell Beckham", "OBJ"],
+        "Rob Gronkowski": ["Gronk"],
+        "Mean Joe Greene": ["Joe Greene"],
+        "Dick 'Night Train' Lane": ["Night Train Lane", "Dick Lane"],
+        "Calvin Johnson": ["Megatron"]
+      }
+    },
+    {
+      "slug": "cricketer",
+      "text": "Name a cricketer",
+      "difficulty": 3,
+      "gem": "Muttiah Muralitharan",
+      "redHerrings": ["Sachin Tendulkar"],
+      "tiers": {
+        "plankton": ["Virat Kohli", "MS Dhoni", "Don Bradman", "Shane Warne", "Ben Stokes"],
+        "shoal": ["Brian Lara", "Rohit Sharma", "Ricky Ponting", "Viv Richards", "Joe Root", "Babar Azam", "Steve Smith", "Kapil Dev", "Imran Khan", "Jasprit Bumrah"],
+        "rare_catch": ["Ian Botham", "Jacques Kallis", "AB de Villiers", "Kevin Pietersen", "James Anderson", "Stuart Broad", "Chris Gayle", "Glenn McGrath", "Wasim Akram", "Andrew Flintoff", "Kumar Sangakkara", "Mahela Jayawardene", "Pat Cummins", "Kane Williamson", "Rahul Dravid", "Sunil Gavaskar", "Shahid Afridi", "Mitchell Starc"],
+        "deep_cut": ["W.G. Grace", "Garfield Sobers", "Richard Hadlee", "Waqar Younis", "Curtly Ambrose", "Courtney Walsh", "Malcolm Marshall", "Dennis Lillee", "Jeff Thomson", "Allan Border", "Steve Waugh", "Graham Gooch", "Geoffrey Boycott", "Anil Kumble", "Javed Miandad", "Sanath Jayasuriya", "Ellyse Perry", "Mithali Raj"]
+      },
+      "aliases": {
+        "MS Dhoni": ["Dhoni", "Mahendra Singh Dhoni"],
+        "Garfield Sobers": ["Garry Sobers"],
+        "Andrew Flintoff": ["Freddie Flintoff"],
+        "James Anderson": ["Jimmy Anderson"]
+      }
+    },
+    {
+      "slug": "world-cup-country",
+      "text": "Name a country that has played in a men's soccer World Cup",
+      "difficulty": 2,
+      "gem": "Dutch East Indies",
+      "redHerrings": ["Italy"],
+      "tiers": {
+        "plankton": ["Brazil", "Germany", "Argentina", "France", "England"],
+        "shoal": ["Spain", "Netherlands", "Portugal", "Mexico", "United States", "Uruguay", "Belgium", "Croatia", "Japan", "South Korea"],
+        "rare_catch": ["Colombia", "Chile", "Morocco", "Senegal", "Cameroon", "Nigeria", "Ghana", "Sweden", "Denmark", "Switzerland", "Poland", "Australia", "Saudi Arabia", "Iran", "Costa Rica", "Ecuador", "Russia", "Serbia"],
+        "deep_cut": ["Zaire", "East Germany", "Haiti", "El Salvador", "North Korea", "Kuwait", "Iraq", "United Arab Emirates", "Trinidad and Tobago", "Angola", "Togo", "Bolivia", "Jamaica", "Iceland", "Panama", "Qatar", "Wales", "Cuba"]
+      },
+      "aliases": {
+        "United States": ["USA", "US", "America"],
+        "South Korea": ["Korea Republic", "Korea"],
+        "Netherlands": ["Holland"],
+        "Iran": ["IR Iran"],
+        "Zaire": ["DR Congo"]
+      }
+    },
+    {
+      "slug": "track-field-event",
+      "text": "Name a track and field event",
+      "difficulty": 2,
+      "gem": "Steeplechase",
+      "redHerrings": ["Marathon"],
+      "tiers": {
+        "plankton": ["100 metres", "Long jump", "High jump", "Javelin", "Shot put"],
+        "shoal": ["Pole vault", "Discus", "Hurdles", "Relay", "Triple jump", "Hammer throw", "200 metres", "400 metres", "Decathlon"],
+        "rare_catch": ["800 metres", "1500 metres", "Mile", "5000 metres", "10,000 metres", "Heptathlon", "110 metres hurdles", "400 metres hurdles", "4 × 100 metres relay", "4 × 400 metres relay", "Race walk", "100 metres hurdles", "Cross country", "60 metres", "Pentathlon", "Half marathon", "Sprint"],
+        "deep_cut": ["Standing long jump", "Standing high jump", "Tug of war", "Weight throw", "Mixed relay", "3000 metres", "Indoor pentathlon", "Club throw", "Medley relay", "Ultramarathon", "Distance medley relay", "Shuttle hurdle relay", "50 km race walk", "Throws pentathlon", "Two-mile run", "Sprint medley relay", "Indoor 200 metres"]
+      },
+      "aliases": {
+        "100 metres": ["100m", "100 meters", "100 metre sprint"],
+        "200 metres": ["200m", "200 meters"],
+        "400 metres": ["400m", "400 meters"],
+        "800 metres": ["800m", "800 meters"],
+        "1500 metres": ["1500m", "1500 meters"],
+        "5000 metres": ["5000m", "5k"],
+        "10,000 metres": ["10000m", "10k"],
+        "Discus": ["Discus throw"],
+        "Javelin": ["Javelin throw"],
+        "Relay": ["Relay race"],
+        "4 × 100 metres relay": ["4x100"],
+        "4 × 400 metres relay": ["4x400"],
+        "Race walk": ["Racewalking", "Speed walking"],
+        "Steeplechase": ["3000m steeplechase"]
+      }
+    },
+    {
+      "slug": "water-sport",
+      "text": "Name a water sport",
+      "difficulty": 2,
+      "gem": "Underwater hockey",
+      "redHerrings": ["Swimming"],
+      "tiers": {
+        "plankton": ["Surfing", "Water polo", "Diving", "Kayaking", "Water skiing"],
+        "shoal": ["Rowing", "Sailing", "Canoeing", "Wakeboarding", "Jet skiing", "Snorkeling", "Scuba diving", "Paddleboarding", "Kitesurfing", "Windsurfing"],
+        "rare_catch": ["Synchronized swimming", "White-water rafting", "Bodyboarding", "Cliff diving", "Free diving", "Open water swimming", "Dragon boat racing", "Kneeboarding", "Parasailing", "Tubing", "Fishing", "Spearfishing", "Rafting", "Skimboarding", "Canoe polo", "Powerboat racing", "Triathlon"],
+        "deep_cut": ["Underwater rugby", "Finswimming", "Coasteering", "Flyboarding", "Hydrofoiling", "Bodysurfing", "Canyoning", "Sea kayaking", "Outrigger canoeing", "Gig racing", "Barefoot skiing", "Hydroplane racing", "Wakesurfing", "Lifesaving", "Swimrun", "Aquathlon", "Ice swimming"]
+      },
+      "aliases": {
+        "Scuba diving": ["Scuba"],
+        "Paddleboarding": ["SUP", "Stand-up paddleboarding"],
+        "Synchronized swimming": ["Artistic swimming"],
+        "Kitesurfing": ["Kiteboarding"],
+        "Jet skiing": ["Jet ski"]
+      }
+    },
+    {
+      "slug": "sports-stadium",
+      "text": "Name a famous sports stadium or arena",
+      "difficulty": 2,
+      "gem": "Estadio Azteca",
+      "redHerrings": ["Madison Square Garden"],
+      "tiers": {
+        "plankton": ["Wembley", "Yankee Stadium", "Fenway Park", "Wrigley Field", "Old Trafford"],
+        "shoal": ["Camp Nou", "Santiago Bernabéu", "Anfield", "Lambeau Field", "Rose Bowl", "Maracanã", "Dodger Stadium", "AT&T Stadium", "Staples Center", "Allianz Arena"],
+        "rare_catch": ["Melbourne Cricket Ground", "Lord's", "San Siro", "Signal Iduna Park", "Twickenham", "Croke Park", "Wimbledon", "Augusta National", "Indianapolis Motor Speedway", "Soldier Field", "Arrowhead Stadium", "SoFi Stadium", "Mercedes-Benz Stadium", "Emirates Stadium", "Stade de France", "Bird's Nest", "Tokyo Dome", "Eden Gardens"],
+        "deep_cut": ["Hampden Park", "Celtic Park", "Murrayfield", "Millennium Stadium", "Ibrox", "La Bombonera", "Estadio Monumental", "Estadio da Luz", "De Kuip", "Rungrado May Day Stadium", "Narendra Modi Stadium", "Michigan Stadium", "Beaver Stadium", "Neyland Stadium", "Cameron Indoor Stadium", "The Palestra", "Boston Garden", "Ebbets Field"]
+      },
+      "aliases": {
+        "Wembley": ["Wembley Stadium"],
+        "Camp Nou": ["Nou Camp", "Spotify Camp Nou"],
+        "Santiago Bernabéu": ["Bernabeu"],
+        "Staples Center": ["Crypto.com Arena"],
+        "Melbourne Cricket Ground": ["MCG"],
+        "San Siro": ["Giuseppe Meazza"],
+        "Signal Iduna Park": ["Westfalenstadion Dortmund"],
+        "Millennium Stadium": ["Principality Stadium"],
+        "Bird's Nest": ["Beijing National Stadium"],
+        "Michigan Stadium": ["The Big House"],
+        "Estadio Monumental": ["El Monumental"]
+      }
+    }
+  ]
+}

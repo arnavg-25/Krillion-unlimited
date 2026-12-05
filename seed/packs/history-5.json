@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "twentieth-century-leader",
+      "text": "Name a world leader from the 20th century",
+      "difficulty": 2,
+      "gem": "Jawaharlal Nehru",
+      "redHerrings": ["Winston Churchill"],
+      "tiers": {
+        "plankton": ["Franklin D. Roosevelt", "John F. Kennedy", "Joseph Stalin", "Margaret Thatcher", "Mao Zedong"],
+        "shoal": ["Ronald Reagan", "Nelson Mandela", "Charles de Gaulle", "Mikhail Gorbachev", "Fidel Castro", "Benito Mussolini", "Richard Nixon", "Vladimir Lenin", "Gandhi"],
+        "rare_catch": ["Indira Gandhi", "Golda Meir", "Ho Chi Minh", "Gamal Abdel Nasser", "Josip Broz Tito", "Francisco Franco", "Konrad Adenauer", "Helmut Kohl", "Deng Xiaoping", "Boris Yeltsin", "Pierre Trudeau", "Anwar Sadat", "Menachem Begin", "Yitzhak Rabin", "Lyndon B. Johnson", "Dwight D. Eisenhower", "Harry S. Truman", "Kim Il-sung"],
+        "deep_cut": ["Atatürk", "Kwame Nkrumah", "Jomo Kenyatta", "Julius Nyerere", "Patrice Lumumba", "Haile Selassie", "Sukarno", "Chiang Kai-shek", "Juan Perón", "Salvador Allende", "Lee Kuan Yew", "Zhou Enlai", "Willy Brandt", "Olof Palme", "Václav Havel", "Lech Wałęsa", "Muhammad Ali Jinnah", "Ben-Gurion"]
+      },
+      "aliases": {
+        "Franklin D. Roosevelt": ["FDR", "Franklin Roosevelt"],
+        "John F. Kennedy": ["JFK", "Kennedy"],
+        "Mao Zedong": ["Mao", "Chairman Mao", "Mao Tse-tung"],
+        "Gandhi": ["Mahatma Gandhi"],
+        "Vladimir Lenin": ["Lenin"],
+        "Josip Broz Tito": ["Tito"],
+        "Atatürk": ["Mustafa Kemal"],
+        "Lyndon B. Johnson": ["LBJ"],
+        "Dwight D. Eisenhower": ["Eisenhower", "Ike"],
+        "Ben-Gurion": ["David Ben-Gurion"]
+      }
+    },
+    {
+      "slug": "famous-woman-history",
+      "text": "Name a famous woman from history (before 1950)",
+      "difficulty": 2,
+      "gem": "Ada Lovelace",
+      "redHerrings": ["Cleopatra"],
+      "tiers": {
+        "plankton": ["Joan of Arc", "Marie Curie", "Florence Nightingale", "Amelia Earhart", "Harriet Tubman"],
+        "shoal": ["Queen Victoria", "Elizabeth I", "Anne Frank", "Helen Keller", "Susan B. Anthony", "Frida Kahlo", "Pocahontas", "Rosa Parks", "Eleanor Roosevelt", "Marie Antoinette"],
+        "rare_catch": ["Sacagawea", "Catherine the Great", "Boudica", "Jane Austen", "Emmeline Pankhurst", "Coco Chanel", "Clara Barton", "Mary Seacole", "Rosalind Franklin", "Grace Hopper", "Virginia Woolf", "Emily Dickinson", "Mata Hari", "Annie Oakley", "Hatshepsut", "Sojourner Truth", "Josephine Baker", "Edith Cavell"],
+        "deep_cut": ["Hypatia", "Hildegard of Bingen", "Christine de Pizan", "Mary Wollstonecraft", "Lise Meitner", "Emmy Noether", "Mary Anning", "Caroline Herschel", "Sophie Scholl", "Nellie Bly", "Bessie Coleman", "Madam C.J. Walker", "Wu Zetian", "Murasaki Shikibu", "Sappho", "Artemisia Gentileschi", "Policarpa Salavarrieta", "Noor Inayat Khan"]
+      },
+      "aliases": {
+        "Joan of Arc": ["Jeanne d'Arc"],
+        "Elizabeth I": ["Queen Elizabeth I"],
+        "Wu Zetian": ["Empress Wu"]
+      }
+    },
+    {
+      "slug": "civil-war-figure",
+      "text": "Name a figure from the American Civil War",
+      "difficulty": 3,
+      "gem": "Joshua Chamberlain",
+      "redHerrings": ["Abraham Lincoln"],
+      "tiers": {
+        "plankton": ["Ulysses S. Grant", "Robert E. Lee", "Stonewall Jackson", "Jefferson Davis", "William Tecumseh Sherman"],
+        "shoal": ["Frederick Douglass", "Harriet Tubman", "John Wilkes Booth", "George McClellan", "Clara Barton", "J.E.B. Stuart", "George Pickett", "Andrew Johnson", "John Brown"],
+        "rare_catch": ["Philip Sheridan", "George Meade", "James Longstreet", "Ambrose Burnside", "Joseph Hooker", "Nathan Bedford Forrest", "P.G.T. Beauregard", "Braxton Bragg", "Robert Gould Shaw", "Mary Todd Lincoln", "Alexander Stephens", "Edwin Stanton", "William Seward", "Joseph E. Johnston", "John Bell Hood", "George Custer", "Winfield Scott", "Belle Boyd"],
+        "deep_cut": ["A.P. Hill", "Jubal Early", "John Mosby", "Lewis Armistead", "Winfield Hancock", "John Buford", "Henry Halleck", "George Thomas", "Albert Sidney Johnston", "Judah Benjamin", "Varina Davis", "Mathew Brady", "Rose Greenhow", "Robert Smalls", "Elizabeth Van Lew", "Pauline Cushman", "Mary Surratt", "Dorothea Dix"]
+      },
+      "aliases": {
+        "Ulysses S. Grant": ["Ulysses Grant", "General Grant"],
+        "Robert E. Lee": ["Robert Lee", "General Lee"],
+        "Stonewall Jackson": ["Thomas Jackson"],
+        "William Tecumseh Sherman": ["William Sherman", "General Sherman"],
+        "George McClellan": ["McClellan"],
+        "John Mosby": ["Gray Ghost"]
+      }
+    },
+    {
+      "slug": "historic-document-treaty",
+      "text": "Name a famous historical document or treaty",
+      "difficulty": 2,
+      "gem": "Rosetta Stone",
+      "redHerrings": ["Declaration of Independence"],
+      "tiers": {
+        "plankton": ["Magna Carta", "US Constitution", "Bill of Rights", "Treaty of Versailles", "Emancipation Proclamation"],
+        "shoal": ["Gettysburg Address", "Communist Manifesto", "Geneva Conventions", "Treaty of Paris", "Federalist Papers", "Universal Declaration of Human Rights", "Dead Sea Scrolls", "Articles of Confederation", "Mayflower Compact"],
+        "rare_catch": ["Domesday Book", "Code of Hammurabi", "Ninety-five Theses", "Monroe Doctrine", "Louisiana Purchase", "Treaty of Westphalia", "Treaty of Tordesillas", "Treaty of Ghent", "Treaty of Guadalupe Hidalgo", "Treaty of Waitangi", "Balfour Declaration", "Marshall Plan", "Kyoto Protocol", "Paris Agreement", "Good Friday Agreement", "Camp David Accords", "Warsaw Pact", "North Atlantic Treaty"],
+        "deep_cut": ["Edict of Nantes", "Peace of Augsburg", "Treaty of Utrecht", "Treaty of Tilsit", "Congress of Vienna", "Treaty of Brest-Litovsk", "Sykes–Picot Agreement", "Molotov–Ribbentrop Pact", "Treaty of Nanking", "Treaty of Kanagawa", "Edict of Milan", "Golden Bull", "Twelve Tables", "Declaration of the Rights of Man", "Petition of Right", "English Bill of Rights", "Treaty of Lisbon", "Maastricht Treaty"]
+      },
+      "aliases": {
+        "US Constitution": ["Constitution", "Constitution of the United States"],
+        "Ninety-five Theses": ["95 Theses"],
+        "Molotov–Ribbentrop Pact": ["Nazi-Soviet Pact"],
+        "Sykes–Picot Agreement": ["Sykes-Picot"],
+        "North Atlantic Treaty": ["NATO treaty"],
+        "Treaty of Nanking": ["Treaty of Nanjing"],
+        "Declaration of the Rights of Man": ["Declaration of the Rights of Man and of the Citizen"]
+      }
+    },
+    {
+      "slug": "famous-spy",
+      "text": "Name a famous spy, real or fictional",
+      "difficulty": 2,
+      "gem": "Virginia Hall",
+      "redHerrings": ["James Bond"],
+      "tiers": {
+        "plankton": ["Mata Hari", "Jason Bourne", "Black Widow", "Ethan Hunt", "Austin Powers"],
+        "shoal": ["Julius Rosenberg", "Ethel Rosenberg", "Kim Philby", "Aldrich Ames", "Robert Hanssen", "Edward Snowden", "George Smiley", "Jack Ryan", "Nathan Hale", "Benedict Arnold"],
+        "rare_catch": ["Klaus Fuchs", "Anthony Blunt", "Guy Burgess", "Donald Maclean", "John Cairncross", "Richard Sorge", "Rudolf Abel", "Anna Chapman", "Oleg Gordievsky", "Sidney Reilly", "Chuck Bartowski", "Cody Banks", "Johnny English", "Harry Palmer", "Jack Bauer", "Sydney Bristow", "Archer", "Napoleon Solo"],
+        "deep_cut": ["Juan Pujol García", "Dušan Popov", "Noor Inayat Khan", "Nancy Wake", "Odette Sansom", "Violette Szabo", "Christine Granville", "Josephine Baker", "Belle Boyd", "Elizabeth Van Lew", "James Armistead Lafayette", "Major André", "Eli Cohen", "Oleg Penkovsky", "Ana Montes", "Mordechai Vanunu", "Moe Berg", "Harriet Tubman"]
+      },
+      "aliases": {
+        "James Bond": ["007", "Bond"],
+        "Juan Pujol García": ["Garbo", "Juan Pujol"],
+        "Dušan Popov": ["Dusko Popov", "Tricycle"],
+        "Christine Granville": ["Krystyna Skarbek"],
+        "Major André": ["John André"],
+        "Archer": ["Sterling Archer"]
+      }
+    }
+  ]
+}

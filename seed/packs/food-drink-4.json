@@ -1,0 +1,247 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "japanese-dish",
+      "text": "Name a Japanese dish or food",
+      "difficulty": 1,
+      "gem": "Natto",
+      "redHerrings": ["Wasabi"],
+      "tiers": {
+        "plankton": ["Sushi", "Ramen", "Tempura", "Teriyaki", "Miso soup"],
+        "shoal": ["Sashimi", "Udon", "Edamame", "Gyoza", "Mochi", "Katsu", "Soba", "Yakitori", "Bento"],
+        "rare_catch": ["Okonomiyaki", "Takoyaki", "Tonkatsu", "Onigiri", "Donburi", "Sukiyaki", "Shabu-shabu", "Karaage", "Yakisoba", "Matcha", "Dorayaki", "Taiyaki", "Nigiri", "Unagi", "Tamagoyaki", "Curry rice", "Katsudon", "Miso"],
+        "deep_cut": ["Oden", "Chawanmushi", "Nikujaga", "Okayu", "Umeboshi", "Ochazuke", "Kaiseki", "Monjayaki", "Tsukemono", "Dango", "Wagashi", "Agedashi tofu", "Oyakodon", "Gyudon", "Hiyayakko", "Tamago kake gohan"]
+      },
+      "aliases": {
+        "Miso soup": ["Misoshiru"],
+        "Gyoza": ["Potsticker", "Potstickers"],
+        "Curry rice": ["Japanese curry", "Kare raisu"],
+        "Tamagoyaki": ["Japanese omelette"],
+        "Okayu": ["Japanese rice porridge"],
+        "Tamago kake gohan": ["TKG"]
+      }
+    },
+    {
+      "slug": "italian-dish",
+      "text": "Name an Italian dish (not just a pasta shape)",
+      "difficulty": 1,
+      "gem": "Vitello tonnato",
+      "redHerrings": ["Spaghetti and meatballs"],
+      "tiers": {
+        "plankton": ["Pizza", "Lasagna", "Risotto", "Spaghetti carbonara", "Tiramisu"],
+        "shoal": ["Bruschetta", "Spaghetti bolognese", "Fettuccine Alfredo", "Minestrone", "Caprese salad", "Gnocchi", "Calzone", "Chicken parmesan", "Cannoli", "Panna cotta"],
+        "rare_catch": ["Osso buco", "Arancini", "Focaccia", "Carpaccio", "Saltimbocca", "Cacio e pepe", "Pesto", "Polenta", "Eggplant parmigiana", "Ravioli", "Gelato", "Panettone", "Antipasto", "Pasta e fagioli", "Veal Marsala", "Chicken piccata", "Amatriciana", "Ribollita"],
+        "deep_cut": ["Bistecca alla fiorentina", "Panzanella", "Supplì", "Cotoletta alla milanese", "Porchetta", "Bagna càuda", "Caponata", "Cassata", "Piadina", "Risotto alla milanese", "Pasta alla Norma", "Agnolotti", "Pizzoccheri", "Zabaglione", "Sfogliatella", "Trippa alla romana"]
+      },
+      "aliases": {
+        "Lasagna": ["Lasagne"],
+        "Spaghetti carbonara": ["Carbonara"],
+        "Spaghetti bolognese": ["Bolognese", "Spag bol", "Ragù"],
+        "Fettuccine Alfredo": ["Alfredo"],
+        "Chicken parmesan": ["Chicken parm", "Chicken parmigiana"],
+        "Eggplant parmigiana": ["Eggplant parm", "Aubergine parmigiana", "Parmigiana"],
+        "Amatriciana": ["Bucatini all'amatriciana"],
+        "Cotoletta alla milanese": ["Veal milanese"],
+        "Spaghetti and meatballs": ["Meatballs"]
+      }
+    },
+    {
+      "slug": "chinese-dish",
+      "text": "Name a Chinese dish",
+      "difficulty": 1,
+      "gem": "Century egg",
+      "redHerrings": ["Fortune cookie"],
+      "tiers": {
+        "plankton": ["Fried rice", "Chow mein", "Kung Pao chicken", "Sweet and sour chicken", "Dumplings"],
+        "shoal": ["Peking duck", "Spring rolls", "Lo mein", "Dim sum", "Orange chicken", "General Tso's chicken", "Wonton soup", "Hot and sour soup", "Egg foo young", "Chop suey"],
+        "rare_catch": ["Mapo tofu", "Char siu", "Bao", "Xiaolongbao", "Dan dan noodles", "Hot pot", "Siu mai", "Har gow", "Congee", "Egg tart", "Beef and broccoli", "Crab rangoon", "Twice-cooked pork", "Chow fun", "Sesame chicken", "Mooncake", "Scallion pancake", "Zongzi"],
+        "deep_cut": ["Lion's head meatballs", "Dongpo pork", "Beggar's chicken", "Buddha's delight", "Jianbing", "Biangbiang noodles", "Gong bao prawns", "Yangzhou fried rice", "Cheung fun", "Lo mai gai", "Tea eggs", "Stinky tofu", "Hainanese chicken rice", "Rou jia mo", "Liangpi", "Fish-fragrant eggplant"]
+      },
+      "aliases": {
+        "Kung Pao chicken": ["Kung Po chicken", "Gong bao chicken"],
+        "General Tso's chicken": ["General Tso", "General Tso chicken"],
+        "Bao": ["Baozi", "Bao buns", "Steamed buns"],
+        "Xiaolongbao": ["Soup dumplings", "XLB"],
+        "Char siu": ["BBQ pork", "Cha siu"],
+        "Siu mai": ["Shumai"],
+        "Congee": ["Jook", "Rice porridge"],
+        "Chow fun": ["Beef chow fun", "Ho fun"],
+        "Cheung fun": ["Rice noodle rolls"],
+        "Lo mai gai": ["Sticky rice in lotus leaf"],
+        "Rou jia mo": ["Chinese hamburger"]
+      }
+    },
+    {
+      "slug": "soup",
+      "text": "Name a soup",
+      "difficulty": 1,
+      "gem": "Avgolemono",
+      "redHerrings": ["Gazpacho"],
+      "tiers": {
+        "plankton": ["Tomato soup", "Chicken noodle soup", "Minestrone", "French onion soup", "Clam chowder"],
+        "shoal": ["Lentil soup", "Pho", "Miso soup", "Split pea soup", "Butternut squash soup", "Broccoli cheddar soup", "Potato leek soup", "Ramen", "Chili"],
+        "rare_catch": ["Borscht", "Gumbo", "Tom yum", "Bouillabaisse", "Mulligatawny", "Wonton soup", "Hot and sour soup", "Cream of mushroom soup", "Matzo ball soup", "Vichyssoise", "Tortilla soup", "Goulash", "Cock-a-leekie", "Lobster bisque", "Corn chowder", "Egg drop soup", "Tom kha gai", "Laksa"],
+        "deep_cut": ["Caldo verde", "Pozole", "Menudo", "Harira", "Solyanka", "Shchi", "Callaloo", "Cullen skink", "Ribollita", "Pasta e fagioli", "Sopa de lima", "Pepperpot", "Okroshka", "Bird's nest soup", "Mock turtle soup", "Scotch broth", "Soto ayam"]
+      },
+      "aliases": {
+        "Chicken noodle soup": ["Chicken soup"],
+        "Clam chowder": ["Chowder", "New England clam chowder"],
+        "Borscht": ["Borsch", "Beet soup"],
+        "Tom yum": ["Tom yum goong"],
+        "Potato leek soup": ["Leek and potato soup"],
+        "Tortilla soup": ["Sopa de tortilla"],
+        "Lobster bisque": ["Bisque"]
+      }
+    },
+    {
+      "slug": "edible-nut-seed",
+      "text": "Name a nut or seed you can eat",
+      "difficulty": 2,
+      "gem": "Candlenut",
+      "redHerrings": ["Peanut"],
+      "tiers": {
+        "plankton": ["Almond", "Cashew", "Walnut", "Pistachio", "Sunflower seed"],
+        "shoal": ["Pecan", "Hazelnut", "Macadamia", "Pumpkin seed", "Brazil nut", "Chia seed", "Sesame seed", "Pine nut", "Coconut"],
+        "rare_catch": ["Chestnut", "Flaxseed", "Hemp seed", "Poppy seed", "Quinoa", "Acorn", "Pepita", "Tiger nut", "Watermelon seed", "Cacao nib", "Mustard seed", "Fennel seed", "Cumin seed", "Coriander seed", "Caraway seed", "Nigella seed"],
+        "deep_cut": ["Kola nut", "Betel nut", "Pili nut", "Baru nut", "Marcona almond", "Hickory nut", "Butternut", "Beechnut", "Ginkgo nut", "Mongongo nut", "Breadnut", "Lotus seed", "Basil seed", "Sacha inchi", "Bunya nut", "Kukui nut", "Hemp heart"]
+      },
+      "aliases": {
+        "Sunflower seed": ["Sunflower seeds"],
+        "Pumpkin seed": ["Pumpkin seeds"],
+        "Hazelnut": ["Filbert", "Cobnut"],
+        "Macadamia": ["Macadamia nut"],
+        "Chia seed": ["Chia"],
+        "Flaxseed": ["Linseed", "Flax"],
+        "Cacao nib": ["Cocoa nib"],
+        "Tiger nut": ["Chufa"],
+        "Kola nut": ["Cola nut"],
+        "Betel nut": ["Areca nut"],
+        "Nigella seed": ["Black seed", "Kalonji"]
+      }
+    },
+    {
+      "slug": "sauce-condiment",
+      "text": "Name a sauce or condiment",
+      "difficulty": 1,
+      "gem": "Chimichurri",
+      "redHerrings": ["Sriracha"],
+      "tiers": {
+        "plankton": ["Ketchup", "Mustard", "Mayonnaise", "Barbecue sauce", "Soy sauce"],
+        "shoal": ["Hot sauce", "Ranch", "Salsa", "Pesto", "Hollandaise", "Gravy", "Tartar sauce", "Relish", "Worcestershire sauce", "Teriyaki sauce"],
+        "rare_catch": ["Aioli", "Tahini", "Hoisin sauce", "Tzatziki", "Béarnaise", "Béchamel", "Guacamole", "Hummus", "Sweet chili sauce", "Fish sauce", "Oyster sauce", "Tabasco", "Horseradish", "Marinara", "Thousand Island", "Buffalo sauce", "Cranberry sauce", "Chutney"],
+        "deep_cut": ["Gochujang", "Harissa", "Romesco", "Zhug", "Mole", "Ponzu", "Nam jim", "Piccalilli", "HP Sauce", "Branston Pickle", "Sambal", "Toum", "Salsa verde", "Espagnole", "Velouté", "Ajvar", "Peri-peri sauce", "Remoulade"]
+      },
+      "aliases": {
+        "Ketchup": ["Catsup", "Tomato sauce", "Tomato ketchup"],
+        "Mayonnaise": ["Mayo"],
+        "Barbecue sauce": ["BBQ sauce"],
+        "Ranch": ["Ranch dressing"],
+        "Worcestershire sauce": ["Worcestershire", "Worcester sauce"],
+        "HP Sauce": ["Brown sauce"],
+        "Peri-peri sauce": ["Piri piri", "Peri peri"],
+        "Thousand Island": ["Thousand Island dressing"],
+        "Marinara": ["Marinara sauce"]
+      }
+    },
+    {
+      "slug": "type-of-tea",
+      "text": "Name a type of tea or tea drink",
+      "difficulty": 2,
+      "gem": "Lapsang souchong",
+      "redHerrings": ["Bubble tea"],
+      "tiers": {
+        "plankton": ["Green tea", "Black tea", "Earl Grey", "Chamomile", "Peppermint tea"],
+        "shoal": ["Chai", "Matcha", "Oolong", "English Breakfast", "Iced tea", "White tea", "Jasmine tea", "Herbal tea", "Rooibos"],
+        "rare_catch": ["Darjeeling", "Assam", "Hibiscus tea", "Ginger tea", "Lemon tea", "Sweet tea", "Thai iced tea", "Milk tea", "Yerba mate", "Lemongrass tea", "Fruit tea", "Kombucha", "Arnold Palmer", "Ceylon", "Pu-erh", "Lady Grey", "Builder's tea"],
+        "deep_cut": ["Genmaicha", "Sencha", "Gyokuro", "Hojicha", "Keemun", "Dragon Well", "Tieguanyin", "Butter tea", "Masala chai", "Teh tarik", "Sun tea", "Barley tea", "Russian Caravan", "Gunpowder tea", "Silver Needle", "Da Hong Pao", "Kukicha"]
+      },
+      "aliases": {
+        "Peppermint tea": ["Mint tea"],
+        "Chai": ["Chai tea", "Chai latte"],
+        "English Breakfast": ["English Breakfast tea", "Breakfast tea"],
+        "Rooibos": ["Red bush tea", "Redbush"],
+        "Bubble tea": ["Boba", "Boba tea"],
+        "Yerba mate": ["Mate"],
+        "Pu-erh": ["Puer"],
+        "Dragon Well": ["Longjing"],
+        "Tieguanyin": ["Iron Goddess"],
+        "Butter tea": ["Po cha"]
+      }
+    },
+    {
+      "slug": "type-of-cake",
+      "text": "Name a type of cake",
+      "difficulty": 1,
+      "gem": "Baumkuchen",
+      "redHerrings": ["Red velvet"],
+      "tiers": {
+        "plankton": ["Chocolate cake", "Cheesecake", "Carrot cake", "Sponge cake", "Birthday cake"],
+        "shoal": ["Angel food cake", "Pound cake", "Black Forest cake", "Victoria sponge", "Lemon drizzle", "Coffee cake", "Fruitcake", "Cupcake", "Upside-down cake", "Funfetti cake"],
+        "rare_catch": ["Tres leches", "Bundt cake", "German chocolate cake", "Swiss roll", "Battenberg", "Madeira cake", "Banana bread", "Devil's food cake", "Lava cake", "Coconut cake", "Ice cream cake", "Opera cake", "Sachertorte", "Yule log", "Tiramisu", "Christmas cake", "Mud cake", "Marble cake"],
+        "deep_cut": ["Dobos torte", "Prinzregententorte", "Medovik", "Pavlova", "Lamington", "Simnel cake", "Dundee cake", "Kouign-amann", "Castella", "Napoleon", "Princess cake", "Hummingbird cake", "Smith Island cake", "Chiffon cake", "Genoise", "Kransekake", "Basque cheesecake", "Malva pudding"]
+      },
+      "aliases": {
+        "Victoria sponge": ["Victoria sandwich"],
+        "Lemon drizzle": ["Lemon drizzle cake"],
+        "Upside-down cake": ["Pineapple upside-down cake"],
+        "Funfetti cake": ["Funfetti", "Confetti cake"],
+        "Swiss roll": ["Jelly roll", "Roll cake"],
+        "Lava cake": ["Molten chocolate cake", "Chocolate fondant"],
+        "Yule log": ["Bûche de Noël"],
+        "Napoleon": ["Mille-feuille"],
+        "Princess cake": ["Prinsesstårta"],
+        "Medovik": ["Honey cake"],
+        "Tres leches": ["Tres leches cake"]
+      }
+    },
+    {
+      "slug": "cookie-biscuit",
+      "text": "Name a cookie or biscuit",
+      "difficulty": 2,
+      "gem": "Speculoos",
+      "redHerrings": ["Fortune cookie"],
+      "tiers": {
+        "plankton": ["Chocolate chip cookie", "Oreo", "Oatmeal raisin", "Sugar cookie", "Peanut butter cookie"],
+        "shoal": ["Snickerdoodle", "Shortbread", "Gingerbread", "Macaron", "Biscotti", "Digestive", "Fig Newton", "Snowball cookie", "Thumbprint cookie"],
+        "rare_catch": ["Ginger snap", "Macaroon", "Madeleine", "Black and white cookie", "Custard cream", "Bourbon biscuit", "Jammie Dodger", "Hobnob", "Rich Tea", "Anzac biscuit", "Florentine", "Linzer cookie", "Pizzelle", "Whoopie pie", "Chips Ahoy", "Nutter Butter", "Shortcake"],
+        "deep_cut": ["Alfajor", "Stroopwafel", "Pfeffernüsse", "Lebkuchen", "Springerle", "Amaretti", "Kourabiedes", "Polvorón", "Rugelach", "Hamantaschen", "Garibaldi", "Pink wafer", "Ladyfinger", "Tuile", "Brandy snap", "Tim Tam", "Kipferl", "Ma'amoul"]
+      },
+      "aliases": {
+        "Chocolate chip cookie": ["Choc chip cookie", "Chocolate chip"],
+        "Oatmeal raisin": ["Oatmeal raisin cookie", "Oatmeal cookie"],
+        "Speculoos": ["Biscoff", "Speculaas"],
+        "Snowball cookie": ["Russian tea cake", "Mexican wedding cookie"],
+        "Ladyfinger": ["Savoiardi", "Sponge finger"],
+        "Hobnob": ["Hobnobs"],
+        "Digestive": ["Digestive biscuit"]
+      }
+    },
+    {
+      "slug": "sausage-cured-meat",
+      "text": "Name a sausage or cured meat",
+      "difficulty": 2,
+      "gem": "'Nduja",
+      "redHerrings": ["Spam"],
+      "tiers": {
+        "plankton": ["Bacon", "Salami", "Pepperoni", "Ham", "Hot dog"],
+        "shoal": ["Chorizo", "Bratwurst", "Prosciutto", "Bologna", "Kielbasa", "Pastrami", "Corned beef", "Beef jerky", "Italian sausage"],
+        "rare_catch": ["Andouille", "Mortadella", "Pancetta", "Bresaola", "Black pudding", "Liverwurst", "Knackwurst", "Frankfurter", "Weisswurst", "Cumberland sausage", "Lap cheong", "Summer sausage", "Capicola", "Serrano ham", "Jamón ibérico", "Biltong", "Boudin"],
+        "deep_cut": ["Soppressata", "Lardo", "Guanciale", "Speck", "Coppa", "Morcilla", "Saucisson", "Merguez", "Boerewors", "Longaniza", "Kabanos", "Landjäger", "Haggis", "Lincolnshire sausage", "Toulouse sausage", "Chinese bacon", "Linguiça", "Sucuk"]
+      },
+      "aliases": {
+        "Hot dog": ["Wiener"],
+        "Bologna": ["Baloney", "Boloney"],
+        "Kielbasa": ["Polish sausage"],
+        "Beef jerky": ["Jerky"],
+        "Black pudding": ["Blood sausage", "Blood pudding"],
+        "Capicola": ["Gabagool", "Capocollo"],
+        "Lap cheong": ["Chinese sausage"],
+        "Liverwurst": ["Leberwurst"],
+        "Saucisson": ["Saucisson sec"],
+        "Sucuk": ["Sujuk"]
+      }
+    }
+  ]
+}

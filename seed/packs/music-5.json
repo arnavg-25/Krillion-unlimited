@@ -1,0 +1,177 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "opera",
+      "text": "Name an opera",
+      "difficulty": 3,
+      "gem": "Akhnaten",
+      "redHerrings": ["Carmen"],
+      "tiers": {
+        "plankton": ["La Traviata", "The Magic Flute", "Madama Butterfly", "La Bohème", "Rigoletto"],
+        "shoal": ["Aida", "Tosca", "The Marriage of Figaro", "Don Giovanni", "The Barber of Seville", "Turandot", "Otello"],
+        "rare_catch": ["Così fan tutte", "Fidelio", "Der Ring des Nibelungen", "Tristan und Isolde", "Lohengrin", "Parsifal", "Nabucco", "Il Trovatore", "Pagliacci", "Cavalleria Rusticana", "Eugene Onegin", "Porgy and Bess", "Dido and Aeneas", "Orfeo", "Salome", "Der Rosenkavalier", "Lucia di Lammermoor", "Falstaff"],
+        "deep_cut": ["Wozzeck", "Peter Grimes", "Billy Budd", "Boris Godunov", "Pelléas et Mélisande", "Elektra", "Norma", "L'elisir d'amore", "Don Pasquale", "Lakmé", "Les Contes d'Hoffmann", "Samson et Dalila", "The Rake's Progress", "Nixon in China", "Einstein on the Beach", "Rusalka", "Jenůfa", "Die Fledermaus"]
+      },
+      "aliases": {
+        "The Magic Flute": ["Die Zauberflöte"],
+        "The Marriage of Figaro": ["Le nozze di Figaro"],
+        "The Barber of Seville": ["Il barbiere di Siviglia"],
+        "Der Ring des Nibelungen": ["The Ring Cycle", "The Ring"],
+        "Madama Butterfly": ["Madame Butterfly"]
+      }
+    },
+    {
+      "slug": "music-festival",
+      "text": "Name a music festival",
+      "difficulty": 2,
+      "gem": "Roskilde",
+      "redHerrings": ["Woodstock"],
+      "tiers": {
+        "plankton": ["Coachella", "Glastonbury", "Lollapalooza", "Tomorrowland", "Bonnaroo"],
+        "shoal": ["Ultra", "Burning Man", "Reading Festival", "Leeds Festival", "Austin City Limits", "Electric Daisy Carnival", "Download Festival", "Rock in Rio", "Governors Ball", "Outside Lands"],
+        "rare_catch": ["Primavera Sound", "Sziget", "Rolling Loud", "Stagecoach", "SXSW", "Wireless", "Creamfields", "Isle of Wight Festival", "Pitchfork Music Festival", "Fyre Festival", "Warped Tour", "Lilith Fair", "Ozzfest", "Electric Forest", "Firefly", "Bestival", "Latitude", "Montreux Jazz Festival"],
+        "deep_cut": ["Pukkelpop", "Rock Werchter", "Mad Cool", "Benicàssim", "Exit Festival", "Wacken Open Air", "Hellfest", "Fuji Rock", "Summer Sonic", "Splendour in the Grass", "Big Day Out", "Meltdown", "Newport Folk Festival", "Monterey Pop", "Altamont", "Sónar", "Pinkpop", "Field Day"]
+      },
+      "aliases": {
+        "Ultra": ["Ultra Music Festival"],
+        "Electric Daisy Carnival": ["EDC"],
+        "SXSW": ["South by Southwest"],
+        "Austin City Limits": ["ACL"],
+        "Warped Tour": ["Vans Warped Tour"]
+      }
+    },
+    {
+      "slug": "famous-album",
+      "text": "Name a famous album",
+      "difficulty": 2,
+      "gem": "Pet Sounds",
+      "redHerrings": ["Thriller"],
+      "tiers": {
+        "plankton": ["Abbey Road", "The Dark Side of the Moon", "Rumours", "Back in Black", "21"],
+        "shoal": ["Nevermind", "Sgt. Pepper's Lonely Hearts Club Band", "Purple Rain", "1989", "Lemonade", "Born in the U.S.A.", "Hotel California", "The Wall", "Bad", "Led Zeppelin IV"],
+        "rare_catch": ["OK Computer", "Kind of Blue", "Blonde", "To Pimp a Butterfly", "The Miseducation of Lauryn Hill", "Illmatic", "Appetite for Destruction", "Revolver", "The Joshua Tree", "Graceland", "Jagged Little Pill", "Random Access Memories", "Born to Run", "London Calling", "Goodbye Yellow Brick Road", "Ten", "Folklore", "My Beautiful Dark Twisted Fantasy"],
+        "deep_cut": ["Blue", "What's Going On", "Songs in the Key of Life", "Astral Weeks", "The Velvet Underground & Nico", "Loveless", "In the Aeroplane Over the Sea", "Remain in Light", "Unknown Pleasures", "Exile on Main St.", "Highway 61 Revisited", "Tapestry", "Pink Moon", "Marquee Moon", "Paul's Boutique", "Aquemini", "Funeral", "Kid A"]
+      },
+      "aliases": {
+        "Sgt. Pepper's Lonely Hearts Club Band": ["Sgt. Pepper", "Sgt Pepper's"],
+        "Led Zeppelin IV": ["Zeppelin IV"],
+        "The Velvet Underground & Nico": ["The Banana Album"]
+      }
+    },
+    {
+      "slug": "one-hit-wonder",
+      "text": "Name a one-hit wonder song",
+      "difficulty": 3,
+      "gem": "Spirit in the Sky",
+      "redHerrings": ["Macarena"],
+      "tiers": {
+        "plankton": ["Ice Ice Baby", "Gangnam Style", "Mambo No. 5", "Come On Eileen", "Tubthumping"],
+        "shoal": ["Take On Me", "Somebody That I Used to Know", "Who Let the Dogs Out", "Blue (Da Ba Dee)", "Barbie Girl", "Teenage Dirtbag", "Kung Fu Fighting", "Mickey", "Achy Breaky Heart", "Video Killed the Radio Star"],
+        "rare_catch": ["My Sharona", "Tainted Love", "Stacy's Mom", "I'm Too Sexy", "Steal My Sunshine", "Bitch", "Breakfast at Tiffany's", "Closing Time", "Unbelievable", "How Bizarre", "Mmmbop", "Two Princes", "Torn", "Ring My Bell", "Funkytown", "99 Luftballons", "Tom's Diner", "Bust a Move"],
+        "deep_cut": ["Pop Muzik", "Rico Suave", "Rush Rush", "Mr. Jones", "Lovefool", "Jump Around", "Kiss Me", "Hey There Delilah", "Chocolate Rain", "Sugar Sugar", "In the Year 2525", "Popcorn", "Der Kommissar", "Turning Japanese", "Walking on Sunshine", "Life Is a Highway", "Rapper's Delight", "Shaddap You Face"]
+      },
+      "aliases": {
+        "Blue (Da Ba Dee)": ["Blue", "Da Ba Dee"],
+        "Mambo No. 5": ["Mambo Number 5"],
+        "99 Luftballons": ["99 Red Balloons"]
+      }
+    },
+    {
+      "slug": "latin-artist",
+      "text": "Name a Latin music artist",
+      "difficulty": 2,
+      "gem": "Celia Cruz",
+      "redHerrings": ["Shakira"],
+      "tiers": {
+        "plankton": ["Bad Bunny", "J Balvin", "Daddy Yankee", "Karol G", "Ricky Martin"],
+        "shoal": ["Enrique Iglesias", "Marc Anthony", "Jennifer Lopez", "Pitbull", "Ozuna", "Luis Fonsi", "Maluma", "Selena", "Gloria Estefan", "Rosalía"],
+        "rare_catch": ["Romeo Santos", "Peso Pluma", "Rauw Alejandro", "Anitta", "Becky G", "Nicky Jam", "Juanes", "Carlos Santana", "Julio Iglesias", "Christina Aguilera", "Camila Cabello", "Don Omar", "Wisin & Yandel", "Feid", "Myke Towers", "Prince Royce", "Thalía", "Paulina Rubio"],
+        "deep_cut": ["Tito Puente", "Héctor Lavoe", "Rubén Blades", "Juan Gabriel", "Vicente Fernández", "Rocío Dúrcal", "Juan Luis Guerra", "Soda Stereo", "Gustavo Cerati", "Caetano Veloso", "Gilberto Gil", "Mercedes Sosa", "Natalia Lafourcade", "Café Tacvba", "Los Tigres del Norte", "Chayanne", "Luis Miguel", "Willie Colón"]
+      },
+      "aliases": {
+        "Jennifer Lopez": ["J.Lo"]
+      }
+    },
+    {
+      "slug": "punk-band",
+      "text": "Name a punk or pop-punk band",
+      "difficulty": 2,
+      "gem": "Minor Threat",
+      "redHerrings": ["Green Day"],
+      "tiers": {
+        "plankton": ["Ramones", "Sex Pistols", "Blink-182", "The Clash", "Sum 41"],
+        "shoal": ["Paramore", "Fall Out Boy", "My Chemical Romance", "Good Charlotte", "Offspring", "Simple Plan", "All Time Low", "Bad Religion", "NOFX", "Rancid"],
+        "rare_catch": ["Dead Kennedys", "Black Flag", "Misfits", "The Damned", "Buzzcocks", "Social Distortion", "Bad Brains", "Descendents", "Jimmy Eat World", "New Found Glory", "Yellowcard", "Rise Against", "Against Me!", "Pennywise", "Anti-Flag", "The Story So Far", "Neck Deep", "IDLES"],
+        "deep_cut": ["Wire", "Crass", "Stiff Little Fingers", "The Undertones", "X", "Germs", "Hüsker Dü", "The Replacements", "Fugazi", "Circle Jerks", "Operation Ivy", "Screeching Weasel", "Jawbreaker", "The Adolescents", "Television", "Richard Hell and the Voidoids", "Siouxsie and the Banshees", "Gorilla Biscuits"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "heavy-metal-band",
+      "text": "Name a heavy metal band",
+      "difficulty": 2,
+      "gem": "Motörhead",
+      "redHerrings": ["AC/DC"],
+      "tiers": {
+        "plankton": ["Metallica", "Iron Maiden", "Black Sabbath", "Slipknot", "Megadeth"],
+        "shoal": ["Judas Priest", "Pantera", "Slayer", "System of a Down", "Avenged Sevenfold", "Korn", "Rammstein", "Disturbed", "Anthrax", "Mötley Crüe"],
+        "rare_catch": ["Tool", "Lamb of God", "Mastodon", "Gojira", "Dio", "Def Leppard", "Ghost", "Sepultura", "Opeth", "Trivium", "Bullet for My Valentine", "Machine Head", "Killswitch Engage", "Dream Theater", "Testament", "Deftones", "Bring Me the Horizon", "Five Finger Death Punch"],
+        "deep_cut": ["Venom", "Celtic Frost", "Mayhem", "Darkthrone", "Bathory", "Death", "Morbid Angel", "Cannibal Corpse", "Napalm Death", "Carcass", "Meshuggah", "Neurosis", "Sleep", "Electric Wizard", "Saint Vitus", "Candlemass", "Manowar", "Blind Guardian"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "motown-artist",
+      "text": "Name a Motown artist",
+      "difficulty": 3,
+      "gem": "Tammi Terrell",
+      "redHerrings": ["The Supremes"],
+      "tiers": {
+        "plankton": ["Stevie Wonder", "Marvin Gaye", "Diana Ross", "The Jackson 5", "Smokey Robinson"],
+        "shoal": ["The Temptations", "Lionel Richie", "The Four Tops", "Gladys Knight & the Pips", "Michael Jackson", "The Commodores", "Martha and the Vandellas", "The Marvelettes"],
+        "rare_catch": ["Rick James", "Mary Wells", "The Miracles", "Jr. Walker & the All Stars", "Edwin Starr", "The Isley Brothers", "Boyz II Men", "Teena Marie", "DeBarge", "The Contours", "Jimmy Ruffin", "David Ruffin", "Eddie Kendricks", "Kim Weston", "Erykah Badu", "Rockwell", "Brian McKnight"],
+        "deep_cut": ["The Funk Brothers", "Barrett Strong", "The Velvelettes", "The Spinners", "Shorty Long", "Brenda Holloway", "Chris Clark", "The Originals", "Rare Earth", "Syreeta Wright", "Thelma Houston", "High Inergy", "Switch", "Stacy Lattisaw", "Johnny Gill", "Shanice", "The Undisputed Truth", "Jermaine Jackson"]
+      },
+      "aliases": {
+        "The Jackson 5": ["Jackson Five"],
+        "The Miracles": ["Smokey Robinson and the Miracles"]
+      }
+    },
+    {
+      "slug": "rolling-stones-song",
+      "text": "Name a Rolling Stones song",
+      "difficulty": 3,
+      "gem": "No Expectations",
+      "redHerrings": ["(I Can't Get No) Satisfaction"],
+      "tiers": {
+        "plankton": ["Paint It Black", "Sympathy for the Devil", "Start Me Up", "Gimme Shelter", "Angie"],
+        "shoal": ["Brown Sugar", "Jumpin' Jack Flash", "You Can't Always Get What You Want", "Wild Horses", "Honky Tonk Women", "Miss You", "Beast of Burden", "Ruby Tuesday", "Under My Thumb"],
+        "rare_catch": ["Get Off of My Cloud", "Tumbling Dice", "It's Only Rock 'n Roll", "Mother's Little Helper", "Street Fighting Man", "Let's Spend the Night Together", "19th Nervous Breakdown", "As Tears Go By", "Emotional Rescue", "Waiting on a Friend", "Harlem Shuffle", "Mixed Emotions", "Happy", "Dead Flowers", "Fool to Cry", "Lady Jane", "She's a Rainbow"],
+        "deep_cut": ["Moonlight Mile", "Can't You Hear Me Knocking", "Sway", "Bitch", "Rocks Off", "Shine a Light", "Loving Cup", "Midnight Rambler", "Sister Morphine", "Monkey Man", "Stray Cat Blues", "Love in Vain", "Play with Fire", "The Last Time", "Little Red Rooster", "Undercover of the Night", "Hang Fire", "Doom and Gloom"]
+      },
+      "aliases": {
+        "(I Can't Get No) Satisfaction": ["Satisfaction"],
+        "It's Only Rock 'n Roll": ["It's Only Rock and Roll"]
+      }
+    },
+    {
+      "slug": "elton-john-song",
+      "text": "Name an Elton John song",
+      "difficulty": 2,
+      "gem": "Mona Lisas and Mad Hatters",
+      "redHerrings": ["Rocket Man"],
+      "tiers": {
+        "plankton": ["Tiny Dancer", "Your Song", "Candle in the Wind", "I'm Still Standing", "Can You Feel the Love Tonight"],
+        "shoal": ["Bennie and the Jets", "Crocodile Rock", "Don't Go Breaking My Heart", "Goodbye Yellow Brick Road", "Sorry Seems to Be the Hardest Word", "Saturday Night's Alright for Fighting", "Cold Heart", "Circle of Life", "Don't Let the Sun Go Down on Me"],
+        "rare_catch": ["Daniel", "Levon", "Nikita", "Sacrifice", "Philadelphia Freedom", "I Guess That's Why They Call It the Blues", "Someone Saved My Life Tonight", "Honky Cat", "The Bitch Is Back", "Blue Eyes", "Funeral for a Friend", "Island Girl", "Pinball Wizard", "Are You Ready for Love", "Step into Christmas", "Something About the Way You Look Tonight", "Believe"],
+        "deep_cut": ["Madman Across the Water", "Border Song", "Take Me to the Pilot", "Burn Down the Mission", "Indian Sunset", "Harmony", "Grey Seal", "All the Girls Love Alice", "Song for Guy", "Empty Garden", "Kiss the Bride", "Passengers", "Sad Songs (Say So Much)", "Club at the End of the Street", "The One", "Healing Hands", "Skyline Pigeon", "Ballad of a Well-Known Gun"]
+      },
+      "aliases": {
+        "Bennie and the Jets": ["Benny and the Jets"],
+        "Rocket Man": ["Rocket Man (I Think It's Going to Be a Long, Long Time)"]
+      }
+    }
+  ]
+}

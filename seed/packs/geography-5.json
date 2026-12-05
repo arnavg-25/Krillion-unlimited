@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "currency",
+      "text": "Name a currency",
+      "difficulty": 2,
+      "gem": "Ngultrum",
+      "redHerrings": ["Bitcoin"],
+      "tiers": {
+        "plankton": ["Dollar", "Euro", "Pound", "Yen", "Peso"],
+        "shoal": ["Rupee", "Franc", "Yuan", "Ruble", "Won", "Real", "Krona", "Lira", "Rand"],
+        "rare_catch": ["Dinar", "Dirham", "Shekel", "Baht", "Rupiah", "Ringgit", "Dong", "Zloty", "Forint", "Koruna", "Krone", "Naira", "Shilling", "Riyal", "Lev", "Leu", "Drachma", "Deutsche Mark"],
+        "deep_cut": ["Kwacha", "Kwanza", "Cedi", "Birr", "Pula", "Loti", "Lilangeni", "Ouguiya", "Taka", "Kyat", "Kip", "Riel", "Tugrik", "Som", "Somoni", "Manat", "Lari", "Dram"]
+      },
+      "aliases": {
+        "Pound": ["Pound sterling", "Sterling"],
+        "Yuan": ["Renminbi", "RMB"],
+        "Ruble": ["Rouble"],
+        "Real": ["Brazilian real"],
+        "Deutsche Mark": ["Mark", "Deutschmark"],
+        "Tugrik": ["Tögrög"]
+      }
+    },
+    {
+      "slug": "island-nation",
+      "text": "Name an island country",
+      "difficulty": 2,
+      "gem": "Nauru",
+      "redHerrings": ["Australia"],
+      "tiers": {
+        "plankton": ["Japan", "Iceland", "Madagascar", "New Zealand", "Jamaica"],
+        "shoal": ["Philippines", "Indonesia", "Cuba", "Sri Lanka", "Ireland", "United Kingdom", "Fiji", "Maldives", "Bahamas", "Malta"],
+        "rare_catch": ["Cyprus", "Taiwan", "Singapore", "Barbados", "Trinidad and Tobago", "Mauritius", "Seychelles", "Samoa", "Tonga", "Bahrain", "Haiti", "Dominican Republic", "Papua New Guinea", "Cape Verde", "Grenada", "Saint Lucia", "Vanuatu", "Comoros"],
+        "deep_cut": ["Kiribati", "Tuvalu", "Palau", "Marshall Islands", "Micronesia", "Solomon Islands", "São Tomé and Príncipe", "Saint Kitts and Nevis", "Antigua and Barbuda", "Saint Vincent and the Grenadines", "Dominica", "Timor-Leste"]
+      },
+      "aliases": {
+        "United Kingdom": ["UK", "Britain", "Great Britain"],
+        "Cape Verde": ["Cabo Verde"],
+        "Antigua and Barbuda": ["Antigua"],
+        "Timor-Leste": ["East Timor"],
+        "Micronesia": ["Federated States of Micronesia"]
+      }
+    }
+  ]
+}

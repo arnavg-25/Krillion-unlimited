@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "gas-station-brand",
+      "text": "Name a gas station or oil company",
+      "difficulty": 2,
+      "gem": "Sinclair",
+      "redHerrings": ["Shell"],
+      "tiers": {
+        "plankton": ["Exxon", "BP", "Chevron", "Mobil", "Texaco"],
+        "shoal": ["Citgo", "Sunoco", "Marathon", "Valero", "Speedway", "7-Eleven", "Wawa", "Sheetz", "Circle K", "Phillips 66"],
+        "rare_catch": ["Buc-ee's", "QuikTrip", "Racetrac", "Murphy USA", "Conoco", "Arco", "Gulf", "Esso", "Costco Gas", "Casey's", "Love's", "Pilot", "Flying J", "Kwik Trip", "Cumberland Farms", "Getty", "Total", "Petro-Canada"],
+        "deep_cut": ["Amoco", "Union 76", "Hess", "Kum & Go", "Maverik", "Holiday", "Thorntons", "Stewart's Shops", "Royal Farms", "Spinx", "Irving", "Ultramar", "Pemex", "Aramco", "Petrobras", "Repsol", "Eni", "Lukoil"]
+      },
+      "aliases": {
+        "Exxon": ["ExxonMobil"],
+        "Union 76": ["76"],
+        "Love's": ["Love's Travel Stops"],
+        "Total": ["TotalEnergies"]
+      }
+    },
+    {
+      "slug": "outdoor-apparel-brand",
+      "text": "Name an outdoor clothing or gear brand",
+      "difficulty": 2,
+      "gem": "Arc'teryx",
+      "redHerrings": ["The North Face"],
+      "tiers": {
+        "plankton": ["Patagonia", "Columbia", "Canada Goose", "L.L.Bean", "REI"],
+        "shoal": ["Timberland", "Merrell", "Carhartt", "Eddie Bauer", "Marmot", "Moncler", "Salomon", "Yeti", "Hydro Flask", "Coleman"],
+        "rare_catch": ["Mountain Hardwear", "Osprey", "Black Diamond", "Kathmandu", "Fjällräven", "Helly Hansen", "Rab", "Mammut", "Keen", "Teva", "Chaco", "Smartwool", "Icebreaker", "Cotopaxi", "Kelty", "Big Agnes", "Outdoor Research", "Filson"],
+        "deep_cut": ["Berghaus", "Jack Wolfskin", "Haglöfs", "Norrøna", "Montbell", "Snow Peak", "Klättermusen", "Ortovox", "Millet", "Lowa", "Scarpa", "La Sportiva", "Hoka", "Altra", "MSR", "Jetboil", "Therm-a-Rest", "Nemo"]
+      },
+      "aliases": {}
+    }
+  ]
+}

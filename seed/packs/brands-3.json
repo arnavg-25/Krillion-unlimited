@@ -88,9 +88,6 @@
         ]
       },
       "aliases": {
-        "Disney+": [
-          "Disney Plus"
-        ],
         "HBO": [
           "Max",
           "HBO Max"
@@ -99,12 +96,6 @@
           "Prime Video",
           "Amazon Prime",
           "Prime"
-        ],
-        "Paramount+": [
-          "Paramount Plus"
-        ],
-        "Apple TV+": [
-          "Apple TV Plus"
         ],
         "National Geographic": [
           "Nat Geo"

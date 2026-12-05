@@ -1,0 +1,246 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "room-in-house",
+      "text": "Name a room or space in a house",
+      "difficulty": 1,
+      "gem": "Mudroom",
+      "redHerrings": ["Kitchen"],
+      "tiers": {
+        "plankton": ["Bedroom", "Bathroom", "Living Room", "Dining Room", "Garage"],
+        "shoal": ["Basement", "Attic", "Office", "Laundry Room", "Closet", "Hallway", "Den", "Guest Room", "Porch", "Pantry", "Playroom", "Backyard"],
+        "rare_catch": ["Master Bedroom", "Family Room", "Loft", "Study", "Library", "Gym", "Home Theater", "Nursery", "Sunroom", "Patio", "Balcony", "Walk-in Closet", "Cellar", "Utility Room", "Foyer", "Staircase", "Game Room", "Deck"],
+        "deep_cut": ["Conservatory", "Parlor", "Drawing Room", "Scullery", "Larder", "Wine Cellar", "Crawl Space", "Panic Room", "Butler's Pantry", "Powder Room", "Vestibule", "Breezeway", "Solarium", "Snug", "Boot Room", "Granny Flat", "Box Room", "Lanai"]
+      },
+      "aliases": {
+        "Living Room": ["Lounge", "Sitting Room"],
+        "Office": ["Home Office"],
+        "Closet": ["Wardrobe"],
+        "Hallway": ["Hall"],
+        "Backyard": ["Garden", "Yard"],
+        "Foyer": ["Entryway", "Entrance Hall"],
+        "Master Bedroom": ["Primary Bedroom"],
+        "Home Theater": ["Media Room", "Cinema Room"],
+        "Powder Room": ["Half Bath"]
+      }
+    },
+    {
+      "slug": "famous-animal",
+      "text": "Name a famous animal, real or fictional",
+      "difficulty": 2,
+      "gem": "Laika",
+      "redHerrings": ["Mickey Mouse"],
+      "tiers": {
+        "plankton": ["Garfield", "Snoopy", "Lassie", "Scooby-Doo", "Winnie the Pooh"],
+        "shoal": ["Simba", "Bugs Bunny", "Clifford", "Dumbo", "Bambi", "Nemo", "Grumpy Cat", "Harambe", "Dolly the Sheep", "Paddington", "Babe", "Hachiko"],
+        "rare_catch": ["Free Willy", "Marley", "Beethoven", "Toto", "Air Bud", "Hedwig", "Moo Deng", "Pesto the Penguin", "Keiko", "Knut", "Koko", "Seabiscuit", "Secretariat", "Balto", "Smokey Bear", "Black Beauty", "Old Yeller", "Rin Tin Tin"],
+        "deep_cut": ["Ham the Chimp", "Greyfriars Bobby", "Cecil the Lion", "Martha the Pigeon", "Punxsutawney Phil", "Bubbles", "Tama the Cat", "Mr. Ed", "Flipper", "Trigger", "Bo Obama", "Socks", "Pal", "Moose", "Uggie", "Doge", "Lil Bub", "Maru"]
+      },
+      "aliases": {
+        "Scooby-Doo": ["Scooby"],
+        "Winnie the Pooh": ["Pooh", "Pooh Bear"],
+        "Nemo": ["Finding Nemo"],
+        "Free Willy": ["Willy"],
+        "Doge": ["Kabosu"],
+        "Mr. Ed": ["Mister Ed"]
+      }
+    },
+    {
+      "slug": "mythical-creature",
+      "text": "Name a mythical creature",
+      "difficulty": 1,
+      "gem": "Chupacabra",
+      "redHerrings": ["Unicorn"],
+      "tiers": {
+        "plankton": ["Dragon", "Mermaid", "Phoenix", "Bigfoot", "Vampire"],
+        "shoal": ["Werewolf", "Centaur", "Griffin", "Pegasus", "Fairy", "Troll", "Loch Ness Monster", "Minotaur", "Kraken", "Yeti", "Goblin", "Elf"],
+        "rare_catch": ["Medusa", "Hydra", "Cyclops", "Sphinx", "Leprechaun", "Gnome", "Banshee", "Siren", "Cerberus", "Basilisk", "Ogre", "Chimera", "Kitsune", "Golem", "Zombie", "Mothman", "Thunderbird", "Jersey Devil"],
+        "deep_cut": ["Manticore", "Wendigo", "Kelpie", "Selkie", "Harpy", "Hippogriff", "Cockatrice", "Wyvern", "Djinn", "Kappa", "Tengu", "Bunyip", "Qilin", "Roc", "Naga", "Satyr", "Fenrir", "Sleipnir"]
+      },
+      "aliases": {
+        "Bigfoot": ["Sasquatch"],
+        "Loch Ness Monster": ["Nessie"],
+        "Griffin": ["Gryphon"],
+        "Djinn": ["Genie", "Jinn"],
+        "Yeti": ["Abominable Snowman"],
+        "Qilin": ["Kirin"]
+      }
+    },
+    {
+      "slug": "emotion",
+      "text": "Name an emotion or feeling",
+      "difficulty": 1,
+      "gem": "Schadenfreude",
+      "redHerrings": ["Happy"],
+      "tiers": {
+        "plankton": ["Sad", "Angry", "Love", "Fear", "Joy"],
+        "shoal": ["Excited", "Jealous", "Anxious", "Bored", "Nervous", "Lonely", "Disgust", "Surprise", "Proud", "Embarrassed", "Hope", "Guilt"],
+        "rare_catch": ["Shame", "Confused", "Grateful", "Content", "Frustrated", "Hate", "Envy", "Calm", "Grief", "Regret", "Relief", "Nostalgia", "Awe", "Curious", "Hungry", "Tired", "Stressed", "Sympathy"],
+        "deep_cut": ["Melancholy", "Ennui", "Euphoria", "Elation", "Contempt", "Resentment", "Apathy", "Wistful", "Serenity", "Bittersweet", "Saudade", "Hygge", "Weltschmerz", "Dread", "Angst", "Remorse", "Despair", "Ecstasy"]
+      },
+      "aliases": {
+        "Happy": ["Happiness"],
+        "Sad": ["Sadness"],
+        "Angry": ["Anger", "Mad"],
+        "Fear": ["Scared", "Afraid"],
+        "Jealous": ["Jealousy"],
+        "Anxious": ["Anxiety"],
+        "Lonely": ["Loneliness"],
+        "Disgust": ["Disgusted"],
+        "Surprise": ["Surprised"],
+        "Proud": ["Pride"],
+        "Embarrassed": ["Embarrassment"],
+        "Confused": ["Confusion"],
+        "Grateful": ["Gratitude"],
+        "Frustrated": ["Frustration"],
+        "Curious": ["Curiosity"],
+        "Stressed": ["Stress"]
+      }
+    },
+    {
+      "slug": "amusement-park-ride",
+      "text": "Name an amusement park ride or attraction",
+      "difficulty": 2,
+      "gem": "Tilt-A-Whirl",
+      "redHerrings": ["Roller Coaster"],
+      "tiers": {
+        "plankton": ["Ferris Wheel", "Bumper Cars", "Carousel", "Teacups", "Log Flume"],
+        "shoal": ["Haunted House", "Drop Tower", "Swing Ride", "Pirate Ship", "Water Slide", "Go-karts", "Space Mountain", "Splash Mountain", "Haunted Mansion", "It's a Small World", "Funhouse", "Lazy River"],
+        "rare_catch": ["Gravitron", "Scrambler", "Zipper", "Ghost Train", "Hall of Mirrors", "Free Fall", "Slingshot", "Rapids", "Big Thunder Mountain", "Tower of Terror", "Pirates of the Caribbean", "Kingda Ka", "Top Thrill Dragster", "Wave Pool", "Dark Ride", "Star Tours", "Test Track", "Matterhorn"],
+        "deep_cut": ["Octopus", "Paratrooper", "Round Up", "Rock-O-Plane", "Yo-Yo", "Himalaya", "Music Express", "Helter Skelter", "Waltzer", "Tunnel of Love", "Monorail", "Sky Ride", "Flying Carpet", "Kamikaze", "Top Spin", "Wipeout", "Superman: Escape from Krypton", "Formula Rossa"]
+      },
+      "aliases": {
+        "Roller Coaster": ["Coaster"],
+        "Ferris Wheel": ["Big Wheel"],
+        "Bumper Cars": ["Dodgems"],
+        "Carousel": ["Merry-go-round"],
+        "Teacups": ["Mad Tea Party", "Spinning Teacups"],
+        "Drop Tower": ["Drop Zone"],
+        "Pirate Ship": ["Swinging Ship"],
+        "Ghost Train": ["Ghost Ride"]
+      }
+    },
+    {
+      "slug": "fairy-tale",
+      "text": "Name a fairy tale",
+      "difficulty": 2,
+      "gem": "Rumpelstiltskin",
+      "redHerrings": ["Cinderella"],
+      "tiers": {
+        "plankton": ["Snow White", "Little Red Riding Hood", "Sleeping Beauty", "Goldilocks and the Three Bears", "Hansel and Gretel"],
+        "shoal": ["Rapunzel", "Jack and the Beanstalk", "The Three Little Pigs", "Beauty and the Beast", "The Little Mermaid", "The Frog Prince", "The Ugly Duckling", "Pinocchio", "The Gingerbread Man", "Puss in Boots"],
+        "rare_catch": ["The Princess and the Pea", "The Elves and the Shoemaker", "The Emperor's New Clothes", "The Snow Queen", "Thumbelina", "The Pied Piper", "The Tortoise and the Hare", "Aladdin", "Peter Pan", "Tom Thumb", "The Boy Who Cried Wolf", "The Three Billy Goats Gruff", "Bluebeard", "The Steadfast Tin Soldier", "The Little Match Girl", "Chicken Little", "The Twelve Dancing Princesses", "Ali Baba"],
+        "deep_cut": ["The Goose Girl", "The Six Swans", "The Wild Swans", "The Red Shoes", "Snow-White and Rose-Red", "The Juniper Tree", "Brother and Sister", "The Golden Goose", "The Brave Little Tailor", "Donkeyskin", "East of the Sun and West of the Moon", "Vasilisa the Beautiful", "Baba Yaga", "The Firebird", "Tam Lin", "Momotaro", "Urashima Taro", "The Fisherman and His Wife"]
+      },
+      "aliases": {
+        "Snow White": ["Snow White and the Seven Dwarfs"],
+        "Little Red Riding Hood": ["Red Riding Hood", "Little Red Cap"],
+        "Goldilocks and the Three Bears": ["Goldilocks"],
+        "Sleeping Beauty": ["Briar Rose"],
+        "The Pied Piper": ["The Pied Piper of Hamelin"],
+        "Aladdin": ["Aladdin and the Magic Lamp"],
+        "Ali Baba": ["Ali Baba and the Forty Thieves"],
+        "Chicken Little": ["Henny Penny"]
+      }
+    },
+    {
+      "slug": "nursery-rhyme",
+      "text": "Name a nursery rhyme",
+      "difficulty": 2,
+      "gem": "Oranges and Lemons",
+      "redHerrings": ["Twinkle Twinkle Little Star"],
+      "tiers": {
+        "plankton": ["Humpty Dumpty", "Mary Had a Little Lamb", "Jack and Jill", "Baa Baa Black Sheep", "Itsy Bitsy Spider"],
+        "shoal": ["Hickory Dickory Dock", "Hey Diddle Diddle", "Little Miss Muffet", "Three Blind Mice", "Old MacDonald Had a Farm", "London Bridge Is Falling Down", "Ring Around the Rosie", "Row Row Row Your Boat", "Rock-a-bye Baby", "Pat-a-cake", "Wheels on the Bus"],
+        "rare_catch": ["Little Bo Peep", "Little Jack Horner", "Old Mother Hubbard", "Pop Goes the Weasel", "This Little Piggy", "Hot Cross Buns", "Sing a Song of Sixpence", "Georgie Porgie", "Jack Be Nimble", "Mary Mary Quite Contrary", "Old King Cole", "Polly Put the Kettle On", "Little Boy Blue", "Ring a Ring o' Roses", "Five Little Monkeys", "Head Shoulders Knees and Toes", "Wee Willie Winkie", "Peter Piper"],
+        "deep_cut": ["Ding Dong Bell", "Goosey Goosey Gander", "Pease Porridge Hot", "Lavender's Blue", "Simple Simon", "Tom Tom the Piper's Son", "There Was an Old Woman Who Lived in a Shoe", "Ride a Cock Horse", "Solomon Grundy", "Monday's Child", "The Grand Old Duke of York", "Little Tommy Tucker", "Diddle Diddle Dumpling", "Hush Little Baby", "One Two Buckle My Shoe", "Rub-a-dub-dub", "Curly Locks", "Hark Hark the Dogs Do Bark"]
+      },
+      "aliases": {
+        "Twinkle Twinkle Little Star": ["Twinkle Twinkle"],
+        "Itsy Bitsy Spider": ["Incy Wincy Spider", "Eensy Weensy Spider"],
+        "Old MacDonald Had a Farm": ["Old MacDonald"],
+        "London Bridge Is Falling Down": ["London Bridge"],
+        "Ring Around the Rosie": ["Ring Around the Rosy"],
+        "Row Row Row Your Boat": ["Row Your Boat"],
+        "This Little Piggy": ["This Little Piggy Went to Market"],
+        "Head Shoulders Knees and Toes": ["Heads Shoulders Knees and Toes"]
+      }
+    },
+    {
+      "slug": "wedding-thing",
+      "text": "Name something you'd see at a wedding",
+      "difficulty": 1,
+      "gem": "Something Borrowed",
+      "redHerrings": ["Wedding Cake"],
+      "tiers": {
+        "plankton": ["Bride", "Groom", "Rings", "Wedding Dress", "Flowers"],
+        "shoal": ["Veil", "Bouquet", "Bridesmaids", "Best Man", "Tuxedo", "Champagne", "Flower Girl", "Ring Bearer", "Priest", "DJ", "Photographer", "First Dance"],
+        "rare_catch": ["Garter", "Confetti", "Rice", "Groomsmen", "Maid of Honor", "Officiant", "Aisle", "Altar", "Vows", "Toast", "Speeches", "Wedding Favors", "Guestbook", "Centerpieces", "Band", "Limousine", "Kiss", "Tears"],
+        "deep_cut": ["Chuppah", "Broom", "Unity Candle", "Sparklers", "Seating Chart", "Photo Booth", "Doves", "Tin Cans", "Something Blue", "Boutonniere", "Corsage", "Usher", "Cake Topper", "Arch", "Mother of the Bride", "Drunk Uncle", "Open Bar", "Sixpence"]
+      },
+      "aliases": {
+        "Wedding Cake": ["Cake"],
+        "Rings": ["Wedding Rings", "Ring"],
+        "Tuxedo": ["Tux", "Suit"],
+        "Priest": ["Minister", "Vicar", "Pastor"],
+        "Maid of Honor": ["Matron of Honor", "Chief Bridesmaid"],
+        "Toast": ["Toasts"],
+        "Wedding Favors": ["Favors", "Favours"],
+        "Limousine": ["Limo"]
+      }
+    },
+    {
+      "slug": "superstition",
+      "text": "Name a superstition or bad-luck omen",
+      "difficulty": 2,
+      "gem": "Beginner's Luck",
+      "redHerrings": ["Black Cat"],
+      "tiers": {
+        "plankton": ["Breaking a Mirror", "Friday the 13th", "Walking Under a Ladder", "Opening an Umbrella Indoors", "Spilling Salt"],
+        "shoal": ["Knock on Wood", "Four-leaf Clover", "Horseshoe", "Rabbit's Foot", "Crossing Your Fingers", "Wishbone", "Number 13", "Step on a Crack", "Blowing Out Birthday Candles", "Shooting Star", "Bless You"],
+        "rare_catch": ["Throwing Salt Over Your Shoulder", "Lucky Penny", "Itchy Palm", "Number 7", "Number 4", "Evil Eye", "Ravens", "Owls", "Shoes on the Table", "Bird Poop", "Saying Macbeth in a Theater", "Break a Leg", "Seeing the Bride Before the Wedding", "Rain on Your Wedding Day", "Getting Out of Bed on the Wrong Side", "Dreamcatcher", "Wishing on a Dandelion", "Hat on the Bed"],
+        "deep_cut": ["Magpies", "Ears Burning", "Sweeping Over Someone's Feet", "Gifting Knives", "Rocking an Empty Rocking Chair", "Holding Your Breath Past a Graveyard", "Penny in Your Shoe", "Lucky Socks", "Playoff Beard", "Upside-down Horseshoe", "Whistling at Night", "Cutting Nails at Night", "Pointing at a Rainbow", "Bananas on a Boat", "Killing a Ladybug", "Cricket in the House", "Red Underwear on New Year's", "Hamsa"]
+      },
+      "aliases": {
+        "Breaking a Mirror": ["Broken Mirror"],
+        "Walking Under a Ladder": ["Ladder"],
+        "Opening an Umbrella Indoors": ["Umbrella Indoors", "Umbrella"],
+        "Spilling Salt": ["Salt"],
+        "Knock on Wood": ["Touch Wood"],
+        "Number 13": ["13"],
+        "Step on a Crack": ["Stepping on Cracks"],
+        "Shooting Star": ["Wishing on a Star"],
+        "Saying Macbeth in a Theater": ["Macbeth", "The Scottish Play"],
+        "Magpies": ["One for Sorrow"]
+      }
+    },
+    {
+      "slug": "playground-game",
+      "text": "Name a playground or childhood game",
+      "difficulty": 1,
+      "gem": "Red Rover",
+      "redHerrings": ["Tag"],
+      "tiers": {
+        "plankton": ["Hide and Seek", "Hopscotch", "Jump Rope", "Simon Says", "Duck Duck Goose"],
+        "shoal": ["Red Light Green Light", "Freeze Tag", "Musical Chairs", "Marbles", "Tug of War", "Four Square", "Dodgeball", "Kickball", "Hot Potato", "Rock Paper Scissors", "Leapfrog", "Capture the Flag"],
+        "rare_catch": ["Sardines", "Mother May I", "Tetherball", "Hula Hoop", "Jacks", "Cat's Cradle", "Telephone", "I Spy", "Statues", "Musical Statues", "Hangman", "Tic-tac-toe", "Wall Ball", "Floor Is Lava", "Cops and Robbers", "Sharks and Minnows", "Spin the Bottle", "Thumb War"],
+        "deep_cut": ["Kick the Can", "British Bulldog", "What's the Time Mr Wolf", "Grandmother's Footsteps", "Stuck in the Mud", "Pick-up Sticks", "Conkers", "Elastics", "Chinese Jump Rope", "Pass the Parcel", "Blind Man's Bluff", "Ring a Ring o' Roses", "Kiss Chase", "Wink Murder", "Heads Up Seven Up", "Ghost in the Graveyard", "Flashlight Tag", "Ollie Ollie Oxen Free"]
+      },
+      "aliases": {
+        "Tag": ["Tig", "It"],
+        "Jump Rope": ["Skipping", "Skipping Rope"],
+        "Rock Paper Scissors": ["Rochambeau", "Paper Scissors Stone"],
+        "Telephone": ["Chinese Whispers", "Broken Telephone"],
+        "Tic-tac-toe": ["Noughts and Crosses"],
+        "Floor Is Lava": ["Hot Lava"],
+        "Hide and Seek": ["Hide and Go Seek"],
+        "Red Light Green Light": ["Red Light"],
+        "Grandmother's Footsteps": ["Granny's Footsteps"],
+        "Heads Up Seven Up": ["Seven Up"],
+        "Blind Man's Bluff": ["Blind Man's Buff"]
+      }
+    }
+  ]
+}

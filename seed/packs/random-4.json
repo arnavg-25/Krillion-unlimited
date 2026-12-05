@@ -1,0 +1,233 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "school-subject",
+      "text": "Name a school subject",
+      "difficulty": 1,
+      "gem": "Home Economics",
+      "redHerrings": ["Math"],
+      "tiers": {
+        "plankton": ["English", "Science", "History", "Art", "Gym"],
+        "shoal": ["Biology", "Chemistry", "Physics", "Geography", "Music", "Spanish", "French", "Algebra", "Geometry", "Social Studies", "Computer Science", "Reading"],
+        "rare_catch": ["Calculus", "Economics", "Psychology", "Health", "Latin", "German", "Drama", "Literature", "Government", "Civics", "Statistics", "Trigonometry", "Philosophy", "Sociology", "Woodshop", "Religious Studies", "Chinese", "Writing"],
+        "deep_cut": ["Shop Class", "Driver's Ed", "Typing", "Penmanship", "Debate", "Journalism", "Astronomy", "Anthropology", "Ceramics", "Photography", "Orchestra", "Band", "Choir", "Sex Ed", "Business Studies", "Accounting", "Classics", "Engineering"]
+      },
+      "aliases": {
+        "Math": ["Maths", "Mathematics"],
+        "Gym": ["PE", "Physical Education"],
+        "Computer Science": ["Computing", "IT", "Coding"],
+        "Home Economics": ["Home Ec", "Food Tech", "Cooking"],
+        "Social Studies": ["Humanities"],
+        "Religious Studies": ["RE", "Religious Education"],
+        "Drama": ["Theater", "Theatre"],
+        "Woodshop": ["Woodworking"],
+        "Driver's Ed": ["Driver's Education", "Driving"],
+        "Health": ["Health Class"]
+      }
+    },
+    {
+      "slug": "bathroom-item",
+      "text": "Name something you'd find in a bathroom",
+      "difficulty": 1,
+      "gem": "Bidet",
+      "redHerrings": ["Toilet Paper"],
+      "tiers": {
+        "plankton": ["Toilet", "Toothbrush", "Toothpaste", "Shower", "Soap"],
+        "shoal": ["Sink", "Bathtub", "Towel", "Mirror", "Shampoo", "Conditioner", "Toilet Brush", "Bath Mat", "Plunger", "Razor", "Hairdryer", "Deodorant"],
+        "rare_catch": ["Shower Curtain", "Floss", "Mouthwash", "Comb", "Hairbrush", "Body Wash", "Loofah", "Rubber Duck", "Scale", "Cotton Swabs", "Medicine Cabinet", "Hand Towel", "Lotion", "Air Freshener", "Tissues", "Tweezers", "Nail Clippers", "Faucet"],
+        "deep_cut": ["Towel Rail", "Soap Dish", "Toothbrush Holder", "Grout", "Extractor Fan", "Pumice Stone", "Bath Bomb", "Bath Salts", "Shower Cap", "Squeegee", "Toilet Seat", "Cistern", "Plug", "Bathrobe", "Cotton Balls", "Cotton Pads", "Mold", "Spider"]
+      },
+      "aliases": {
+        "Toilet Paper": ["Loo Roll", "TP", "Toilet Roll"],
+        "Toilet": ["Loo"],
+        "Bathtub": ["Bath", "Tub"],
+        "Cotton Swabs": ["Q-tips", "Cotton Buds"],
+        "Faucet": ["Tap"],
+        "Hairdryer": ["Blow Dryer"],
+        "Toilet Brush": ["Bog Brush"]
+      }
+    },
+    {
+      "slug": "camping-gear",
+      "text": "Name something you'd take camping",
+      "difficulty": 1,
+      "gem": "Bear Spray",
+      "redHerrings": ["Tent"],
+      "tiers": {
+        "plankton": ["Sleeping Bag", "Flashlight", "Marshmallows", "Lantern", "Water"],
+        "shoal": ["Matches", "Bug Spray", "Sunscreen", "Cooler", "Firewood", "Map", "Compass", "Backpack", "First Aid Kit", "Pocket Knife", "Camp Stove", "Hot Dogs", "Pillow"],
+        "rare_catch": ["Headlamp", "Lighter", "Air Mattress", "Sleeping Pad", "Camp Chair", "Hammock", "Rope", "Tarp", "Water Bottle", "Water Filter", "Fishing Rod", "Graham Crackers", "Chocolate", "Toilet Paper", "Axe", "Hiking Boots", "Rain Jacket", "Trail Mix"],
+        "deep_cut": ["Duct Tape", "Paracord", "Carabiner", "Multi-tool", "Fire Starter", "Mess Kit", "Dutch Oven", "Percolator", "Tent Stakes", "Mallet", "Bear Canister", "Whistle", "Trowel", "Guitar", "Playing Cards", "Binoculars", "GPS", "Walkie-talkie"]
+      },
+      "aliases": {
+        "Flashlight": ["Torch"],
+        "Bug Spray": ["Insect Repellent", "Mosquito Repellent"],
+        "Pocket Knife": ["Swiss Army Knife", "Knife"],
+        "Camp Stove": ["Stove"],
+        "Cooler": ["Ice Box", "Esky"],
+        "Air Mattress": ["Air Bed", "Blow-up Mattress"],
+        "Walkie-talkie": ["Radio"]
+      }
+    },
+    {
+      "slug": "vehicle",
+      "text": "Name a type of vehicle",
+      "difficulty": 1,
+      "gem": "Zamboni",
+      "redHerrings": ["Car"],
+      "tiers": {
+        "plankton": ["Bus", "Truck", "Bicycle", "Motorcycle", "Train"],
+        "shoal": ["Van", "Taxi", "Ambulance", "Fire Truck", "Airplane", "Boat", "Helicopter", "Tractor", "Scooter", "SUV", "Limousine", "Police Car"],
+        "rare_catch": ["Tank", "Golf Cart", "Forklift", "Bulldozer", "Ice Cream Truck", "Garbage Truck", "Tram", "Subway", "Skateboard", "RV", "Monster Truck", "Go-kart", "Snowmobile", "Jet Ski", "Segway", "Unicycle", "Rickshaw", "Pickup Truck"],
+        "deep_cut": ["Hovercraft", "Tuk-tuk", "Dune Buggy", "Quad Bike", "Steamroller", "Cherry Picker", "Excavator", "Cement Mixer", "Tow Truck", "Hearse", "Moped", "Sidecar", "Trolleybus", "Funicular", "Cable Car", "Gondola", "Blimp", "Sled"]
+      },
+      "aliases": {
+        "Car": ["Automobile"],
+        "Bicycle": ["Bike"],
+        "Motorcycle": ["Motorbike"],
+        "Airplane": ["Plane", "Aeroplane", "Jet"],
+        "Fire Truck": ["Fire Engine"],
+        "Taxi": ["Cab"],
+        "Limousine": ["Limo"],
+        "Subway": ["Metro", "Underground", "Tube"],
+        "RV": ["Motorhome", "Camper Van"],
+        "Garbage Truck": ["Bin Lorry"],
+        "Quad Bike": ["ATV", "Four-wheeler"],
+        "Tram": ["Streetcar"]
+      }
+    },
+    {
+      "slug": "fridge-item",
+      "text": "Name something you'd find in a fridge",
+      "difficulty": 1,
+      "gem": "Baking Soda",
+      "redHerrings": ["Milk"],
+      "tiers": {
+        "plankton": ["Eggs", "Cheese", "Butter", "Leftovers", "Juice"],
+        "shoal": ["Ketchup", "Yogurt", "Mustard", "Mayonnaise", "Lettuce", "Water", "Soda", "Beer", "Ham", "Orange Juice", "Pickles", "Apples"],
+        "rare_catch": ["Ice", "Chicken", "Hot Sauce", "Salad Dressing", "Jam", "Sour Cream", "Cream Cheese", "Hummus", "Bacon", "Carrots", "Wine", "Grapes", "Strawberries", "Tofu", "Celery", "Ground Beef", "Lunch Meat", "Salsa"],
+        "deep_cut": ["Kimchi", "Miso", "Capers", "Anchovies", "Horseradish", "Batteries", "Film", "Nail Polish", "Medicine", "Insulin", "Fish Sauce", "Buttermilk", "Ghee", "Pesto", "Olives", "Cottage Cheese", "Sauerkraut", "Takeout"]
+      },
+      "aliases": {
+        "Mayonnaise": ["Mayo"],
+        "Soda": ["Pop", "Coke", "Fizzy Drink"],
+        "Ketchup": ["Tomato Sauce"],
+        "Lunch Meat": ["Deli Meat", "Cold Cuts"],
+        "Ground Beef": ["Mince"],
+        "Takeout": ["Takeaway"]
+      }
+    },
+    {
+      "slug": "hairstyle",
+      "text": "Name a hairstyle",
+      "difficulty": 2,
+      "gem": "Beehive",
+      "redHerrings": ["Ponytail"],
+      "tiers": {
+        "plankton": ["Bun", "Braids", "Mohawk", "Pixie Cut", "Bob"],
+        "shoal": ["Mullet", "Afro", "Dreadlocks", "Buzz Cut", "Pigtails", "Crew Cut", "Bangs", "Cornrows", "Fade", "Man Bun", "Perm"],
+        "rare_catch": ["French Braid", "Fishtail Braid", "Undercut", "Pompadour", "Quiff", "Comb-over", "Flat Top", "Space Buns", "Top Knot", "Faux Hawk", "Bowl Cut", "Shag", "Lob", "Box Braids", "Twists", "Bantu Knots", "Side Part", "Slicked Back"],
+        "deep_cut": ["Chignon", "French Twist", "Updo", "Victory Rolls", "Finger Waves", "Rachel", "Feathered Hair", "Jheri Curl", "Hi-top Fade", "Tonsure", "Chonmage", "Queue", "Rattail", "Liberty Spikes", "Curtains", "Wolf Cut", "Butterfly Cut", "Edgar"]
+      },
+      "aliases": {
+        "Bangs": ["Fringe"],
+        "Dreadlocks": ["Dreads", "Locs"],
+        "Mohawk": ["Mohican"],
+        "Buzz Cut": ["Shaved Head"],
+        "Pigtails": ["Bunches"],
+        "Bowl Cut": ["Mushroom Cut"],
+        "Curtains": ["Curtain Bangs"]
+      }
+    },
+    {
+      "slug": "shoe-type",
+      "text": "Name a type of shoe",
+      "difficulty": 1,
+      "gem": "Espadrille",
+      "redHerrings": ["Sneakers"],
+      "tiers": {
+        "plankton": ["Boots", "Sandals", "High Heels", "Flip-flops", "Slippers"],
+        "shoal": ["Loafers", "Crocs", "Stilettos", "Flats", "Cowboy Boots", "Uggs", "Clogs", "Birkenstocks", "Wedges", "Oxfords", "Converse", "Rain Boots"],
+        "rare_catch": ["Moccasins", "Mules", "Pumps", "Ballet Flats", "Platforms", "Combat Boots", "Chelsea Boots", "Doc Martens", "Boat Shoes", "Brogues", "Slides", "Cleats", "Hiking Boots", "Snow Boots", "Tap Shoes", "Ballet Slippers", "Kitten Heels", "Mary Janes"],
+        "deep_cut": ["Derby", "Monk Strap", "Winklepickers", "Brothel Creepers", "Desert Boots", "Chukka", "Huaraches", "Geta", "Zori", "Sabots", "Jellies", "Gladiators", "Thigh-high Boots", "Galoshes", "Waders", "Pointe Shoes", "Bowling Shoes", "Spats"]
+      },
+      "aliases": {
+        "Sneakers": ["Trainers", "Tennis Shoes", "Running Shoes"],
+        "Flip-flops": ["Thongs", "Jandals"],
+        "Rain Boots": ["Wellies", "Wellingtons", "Gumboots"],
+        "Uggs": ["Ugg Boots"],
+        "Doc Martens": ["Docs", "Dr. Martens"],
+        "Boat Shoes": ["Deck Shoes"],
+        "Cleats": ["Football Boots", "Studs"],
+        "Galoshes": ["Overshoes"]
+      }
+    },
+    {
+      "slug": "jewelry",
+      "text": "Name a type of jewelry",
+      "difficulty": 2,
+      "gem": "Cufflinks",
+      "redHerrings": ["Ring"],
+      "tiers": {
+        "plankton": ["Necklace", "Earrings", "Bracelet", "Watch", "Wedding Ring"],
+        "shoal": ["Anklet", "Brooch", "Locket", "Pendant", "Chain", "Engagement Ring", "Tiara", "Charm Bracelet", "Hoops", "Studs", "Choker", "Crown"],
+        "rare_catch": ["Nose Ring", "Belly Button Ring", "Pearls", "Bangle", "Cuff", "Toe Ring", "Hair Clip", "Tie Clip", "Friendship Bracelet", "Signet Ring", "Class Ring", "Mood Ring", "Grillz", "Body Chain", "Lapel Pin", "Medallion", "Dog Tags", "Septum Ring"],
+        "deep_cut": ["Cameo", "Torc", "Diadem", "Circlet", "Ear Cuff", "Nose Stud", "Lip Ring", "Tongue Stud", "Eternity Ring", "Promise Ring", "Claddagh Ring", "Puzzle Ring", "Rosary", "Amulet", "Talisman", "Lavalier", "Bolo Tie", "Tie Pin"]
+      },
+      "aliases": {
+        "Earrings": ["Earring"],
+        "Hoops": ["Hoop Earrings"],
+        "Studs": ["Stud Earrings"],
+        "Pearls": ["Pearl Necklace"],
+        "Grillz": ["Grill"]
+      }
+    },
+    {
+      "slug": "clothing-item",
+      "text": "Name an item of clothing",
+      "difficulty": 1,
+      "gem": "Cummerbund",
+      "redHerrings": ["T-shirt"],
+      "tiers": {
+        "plankton": ["Jeans", "Shirt", "Socks", "Dress", "Jacket"],
+        "shoal": ["Hoodie", "Sweater", "Skirt", "Pants", "Shorts", "Coat", "Underwear", "Hat", "Scarf", "Gloves", "Pajamas", "Suit", "Tie"],
+        "rare_catch": ["Leggings", "Blouse", "Cardigan", "Vest", "Bra", "Boxers", "Tank Top", "Jumpsuit", "Overalls", "Blazer", "Sweatpants", "Polo Shirt", "Romper", "Onesie", "Bathrobe", "Swimsuit", "Bikini", "Tights"],
+        "deep_cut": ["Kilt", "Sari", "Kimono", "Poncho", "Cape", "Tunic", "Toga", "Sarong", "Corset", "Petticoat", "Bodysuit", "Culottes", "Jodhpurs", "Lederhosen", "Dungarees", "Waistcoat", "Balaclava", "Mittens"]
+      },
+      "aliases": {
+        "T-shirt": ["Tee"],
+        "Sweater": ["Jumper", "Pullover"],
+        "Pants": ["Trousers"],
+        "Pajamas": ["Pyjamas", "PJs"],
+        "Hoodie": ["Sweatshirt"],
+        "Vest": ["Gilet"],
+        "Swimsuit": ["Bathing Suit", "Swimming Costume"],
+        "Tank Top": ["Vest Top", "Singlet"],
+        "Sweatpants": ["Joggers", "Tracksuit Bottoms"],
+        "Underwear": ["Knickers", "Briefs"]
+      }
+    },
+    {
+      "slug": "office-supply",
+      "text": "Name an office supply",
+      "difficulty": 1,
+      "gem": "Rolodex",
+      "redHerrings": ["Stapler"],
+      "tiers": {
+        "plankton": ["Pen", "Pencil", "Paper", "Paper Clip", "Sticky Notes"],
+        "shoal": ["Scissors", "Tape", "Eraser", "Highlighter", "Ruler", "Notebook", "Calculator", "Folder", "Envelope", "Marker", "Binder", "Printer"],
+        "rare_catch": ["Hole Punch", "Rubber Band", "Glue Stick", "Whiteout", "Sharpie", "Thumbtack", "Push Pin", "Calendar", "Clipboard", "Staples", "Binder Clip", "Pencil Sharpener", "Desk Lamp", "Label Maker", "Whiteboard", "Index Cards", "Stamp", "Letter Opener"],
+        "deep_cut": ["Ink Cartridge", "Toner", "Shredder", "Laminator", "Paperweight", "Inkpad", "Mouse Pad", "Desk Organizer", "In-tray", "Filing Cabinet", "Hanging File", "Manila Envelope", "Legal Pad", "Fountain Pen", "Staple Remover", "Tape Dispenser", "Pen Holder", "Dry-erase Marker"]
+      },
+      "aliases": {
+        "Sticky Notes": ["Post-it Notes", "Post-its"],
+        "Eraser": ["Rubber"],
+        "Whiteout": ["Correction Fluid", "Tippex", "Liquid Paper"],
+        "Thumbtack": ["Drawing Pin"],
+        "Tape": ["Scotch Tape", "Sellotape"]
+      }
+    }
+  ]
+}

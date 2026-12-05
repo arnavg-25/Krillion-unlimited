@@ -1,0 +1,213 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "film-director",
+      "text": "Name a famous film director",
+      "difficulty": 2,
+      "gem": "Agnès Varda",
+      "redHerrings": ["Quentin Tarantino"],
+      "tiers": {
+        "plankton": ["Steven Spielberg", "Christopher Nolan", "Martin Scorsese", "Alfred Hitchcock", "James Cameron"],
+        "shoal": ["Stanley Kubrick", "George Lucas", "Tim Burton", "Wes Anderson", "Ridley Scott", "Francis Ford Coppola", "Peter Jackson", "Greta Gerwig", "Guillermo del Toro", "Denis Villeneuve"],
+        "rare_catch": ["David Fincher", "Spike Lee", "Coen brothers", "Akira Kurosawa", "Hayao Miyazaki", "Jordan Peele", "Michael Bay", "Clint Eastwood", "Ron Howard", "Sofia Coppola", "Taika Waititi", "Kathryn Bigelow", "Paul Thomas Anderson", "David Lynch", "Bong Joon-ho", "Woody Allen", "Ang Lee", "Guy Ritchie", "Zack Snyder"],
+        "deep_cut": ["Ingmar Bergman", "Federico Fellini", "Andrei Tarkovsky", "Jean-Luc Godard", "François Truffaut", "Orson Welles", "Billy Wilder", "Fritz Lang", "Satyajit Ray", "Wong Kar-wai", "Yasujirō Ozu", "Werner Herzog", "Pedro Almodóvar", "Céline Sciamma", "Chloé Zhao", "Park Chan-wook", "Sergio Leone", "John Ford"]
+      },
+      "aliases": {
+        "Coen brothers": ["Joel Coen", "Ethan Coen", "The Coens"],
+        "Guillermo del Toro": ["Del Toro"],
+        "Hayao Miyazaki": ["Miyazaki"]
+      }
+    },
+    {
+      "slug": "sci-fi-movie",
+      "text": "Name a science fiction movie",
+      "difficulty": 1,
+      "gem": "Solaris",
+      "redHerrings": ["Blade Runner"],
+      "tiers": {
+        "plankton": ["Star Wars", "The Matrix", "Alien", "Back to the Future", "Interstellar"],
+        "shoal": ["The Terminator", "E.T.", "Inception", "Avatar", "Jurassic Park", "Dune", "Arrival", "Gravity", "The Martian", "2001: A Space Odyssey"],
+        "rare_catch": ["Close Encounters of the Third Kind", "Independence Day", "District 9", "Ex Machina", "Minority Report", "Total Recall", "RoboCop", "The Fifth Element", "Edge of Tomorrow", "Looper", "Her", "Gattaca", "Men in Black", "Predator", "Starship Troopers", "WALL-E", "Planet of the Apes", "Contact"],
+        "deep_cut": ["Metropolis", "Primer", "Moon", "Annihilation", "Children of Men", "Brazil", "Sunshine", "Stalker", "La Jetée", "Silent Running", "Under the Skin", "Upgrade", "Coherence", "Dark City", "The Day the Earth Stood Still", "Forbidden Planet", "Soylent Green", "Snowpiercer"]
+      },
+      "aliases": {
+        "E.T.": ["E.T. the Extra-Terrestrial"],
+        "The Terminator": ["Terminator 2"],
+        "2001: A Space Odyssey": ["2001"],
+        "Close Encounters of the Third Kind": ["Close Encounters"]
+      }
+    },
+    {
+      "slug": "non-disney-animated-movie",
+      "text": "Name an animated movie not made by Disney or Pixar",
+      "difficulty": 2,
+      "gem": "Persepolis",
+      "redHerrings": ["Anastasia"],
+      "tiers": {
+        "plankton": ["Shrek", "Despicable Me", "Kung Fu Panda", "Spirited Away", "Madagascar"],
+        "shoal": ["Ice Age", "How to Train Your Dragon", "Minions", "The Lego Movie", "Spider-Man: Into the Spider-Verse", "My Neighbor Totoro", "Sing", "The Secret Life of Pets", "Puss in Boots", "Trolls"],
+        "rare_catch": ["Coraline", "Chicken Run", "Wallace & Gromit", "The Iron Giant", "Howl's Moving Castle", "Princess Mononoke", "Shark Tale", "Megamind", "Rio", "Cloudy with a Chance of Meatballs", "Hotel Transylvania", "The Prince of Egypt", "Over the Hedge", "Fantastic Mr. Fox", "Kubo and the Two Strings", "The Land Before Time", "Akira", "Paddington"],
+        "deep_cut": ["Grave of the Fireflies", "Watership Down", "The Triplets of Belleville", "Wolfwalkers", "Song of the Sea", "The Secret of Kells", "Perfect Blue", "Paprika", "Your Name", "The Thief and the Cobbler", "Fritz the Cat", "Mary and Max", "Anomalisa", "The Red Turtle", "Ernest & Celestine", "The Plague Dogs", "The Last Unicorn", "Flow"]
+      },
+      "aliases": {
+        "Spider-Man: Into the Spider-Verse": ["Into the Spider-Verse", "Spider-Verse"],
+        "Hotel Transylvania": ["Hotel Transilvania"]
+      }
+    },
+    {
+      "slug": "tv-drama-series",
+      "text": "Name a TV drama series",
+      "difficulty": 1,
+      "gem": "The Wire",
+      "redHerrings": ["Breaking Bad"],
+      "tiers": {
+        "plankton": ["Game of Thrones", "Grey's Anatomy", "The Sopranos", "Stranger Things", "Mad Men"],
+        "shoal": ["Succession", "The Crown", "This Is Us", "Lost", "House", "ER", "Better Call Saul", "Downton Abbey", "Euphoria", "Yellowstone"],
+        "rare_catch": ["The West Wing", "Six Feet Under", "Ozark", "Peaky Blinders", "Boardwalk Empire", "Friday Night Lights", "The Handmaid's Tale", "Dexter", "Homeland", "Suits", "Gossip Girl", "The O.C.", "Big Little Lies", "The Good Wife", "Westworld", "True Detective", "Severance", "The Last of Us"],
+        "deep_cut": ["Deadwood", "Oz", "Rectify", "The Leftovers", "Halt and Catch Fire", "Treme", "Hill Street Blues", "St. Elsewhere", "Twin Peaks", "My So-Called Life", "Thirtysomething", "The Americans", "Justified", "Line of Duty", "Borgen", "Pachinko", "Shōgun", "Mr. Robot"]
+      },
+      "aliases": {
+        "House": ["House M.D."]
+      }
+    },
+    {
+      "slug": "hollywood-actor",
+      "text": "Name a Hollywood actor (male)",
+      "difficulty": 1,
+      "gem": "Montgomery Clift",
+      "redHerrings": ["Keanu Reeves"],
+      "tiers": {
+        "plankton": ["Tom Hanks", "Leonardo DiCaprio", "Brad Pitt", "Tom Cruise", "Will Smith"],
+        "shoal": ["Johnny Depp", "Denzel Washington", "Robert Downey Jr.", "Morgan Freeman", "Dwayne Johnson", "Ryan Reynolds", "Matt Damon", "George Clooney", "Chris Hemsworth", "Samuel L. Jackson"],
+        "rare_catch": ["Al Pacino", "Robert De Niro", "Jack Nicholson", "Harrison Ford", "Christian Bale", "Ryan Gosling", "Timothée Chalamet", "Jake Gyllenhaal", "Joaquin Phoenix", "Hugh Jackman", "Mark Wahlberg", "Adam Sandler", "Jim Carrey", "Pedro Pascal", "Cillian Murphy", "Bradley Cooper", "Chris Pratt", "Jeff Bridges"],
+        "deep_cut": ["Marlon Brando", "James Dean", "Humphrey Bogart", "Cary Grant", "Gregory Peck", "Jimmy Stewart", "Paul Newman", "Sidney Poitier", "Gene Hackman", "Daniel Day-Lewis", "Philip Seymour Hoffman", "Steve McQueen", "Clark Gable", "Spencer Tracy", "Henry Fonda", "Gene Kelly", "Burt Lancaster"]
+      },
+      "aliases": {
+        "Robert Downey Jr.": ["Robert Downey", "RDJ"],
+        "Dwayne Johnson": ["The Rock"],
+        "Jimmy Stewart": ["James Stewart"]
+      }
+    },
+    {
+      "slug": "hollywood-actress",
+      "text": "Name a Hollywood actress",
+      "difficulty": 1,
+      "gem": "Barbara Stanwyck",
+      "redHerrings": ["Marilyn Monroe"],
+      "tiers": {
+        "plankton": ["Meryl Streep", "Jennifer Lawrence", "Scarlett Johansson", "Julia Roberts", "Angelina Jolie"],
+        "shoal": ["Margot Robbie", "Emma Stone", "Sandra Bullock", "Nicole Kidman", "Zendaya", "Anne Hathaway", "Natalie Portman", "Jennifer Aniston", "Cate Blanchett", "Florence Pugh"],
+        "rare_catch": ["Viola Davis", "Charlize Theron", "Kate Winslet", "Halle Berry", "Reese Witherspoon", "Emma Watson", "Keira Knightley", "Amy Adams", "Sydney Sweeney", "Anya Taylor-Joy", "Gal Gadot", "Jodie Foster", "Michelle Yeoh", "Frances McDormand", "Saoirse Ronan", "Cameron Diaz", "Drew Barrymore", "Judi Dench"],
+        "deep_cut": ["Katharine Hepburn", "Bette Davis", "Audrey Hepburn", "Grace Kelly", "Elizabeth Taylor", "Ingrid Bergman", "Greta Garbo", "Vivien Leigh", "Lauren Bacall", "Rita Hayworth", "Joan Crawford", "Judy Garland", "Sophia Loren", "Faye Dunaway", "Sissy Spacek", "Ellen Burstyn", "Gena Rowlands"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "lotr-character",
+      "text": "Name a Lord of the Rings or Hobbit character",
+      "difficulty": 2,
+      "gem": "Tom Bombadil",
+      "redHerrings": ["Gollum"],
+      "tiers": {
+        "plankton": ["Frodo", "Gandalf", "Aragorn", "Legolas", "Sam"],
+        "shoal": ["Bilbo", "Gimli", "Sauron", "Saruman", "Boromir", "Merry", "Pippin", "Elrond", "Galadriel", "Arwen"],
+        "rare_catch": ["Smaug", "Thorin", "Éowyn", "Faramir", "Théoden", "Treebeard", "Wormtongue", "Witch-king", "Denethor", "Éomer", "Bard", "Thranduil", "Radagast", "Shelob", "Kíli", "Fíli", "Balrog", "Azog"],
+        "deep_cut": ["Glorfindel", "Haldir", "Celeborn", "Goldberry", "Beorn", "Balin", "Dwalin", "Bombur", "Lobelia", "Grima", "Gothmog", "Lurtz", "Shagrat", "Isildur", "Elendil", "Butterbur", "Rosie Cotton", "Gamling"]
+      },
+      "aliases": {
+        "Frodo": ["Frodo Baggins"],
+        "Sam": ["Samwise", "Samwise Gamgee", "Sam Gamgee"],
+        "Bilbo": ["Bilbo Baggins"],
+        "Merry": ["Meriadoc"],
+        "Pippin": ["Peregrin Took"],
+        "Gollum": ["Sméagol"],
+        "Aragorn": ["Strider"],
+        "Thorin": ["Thorin Oakenshield"],
+        "Wormtongue": ["Gríma Wormtongue"],
+        "Witch-king": ["Witch King of Angmar"],
+        "Butterbur": ["Barliman Butterbur"]
+      }
+    },
+    {
+      "slug": "game-of-thrones-character",
+      "text": "Name a Game of Thrones character",
+      "difficulty": 2,
+      "gem": "Hodor",
+      "redHerrings": ["Jon Snow"],
+      "tiers": {
+        "plankton": ["Daenerys Targaryen", "Tyrion Lannister", "Arya Stark", "Cersei Lannister", "Ned Stark"],
+        "shoal": ["Sansa Stark", "Jaime Lannister", "Joffrey", "Bran Stark", "The Hound", "Khal Drogo", "Robb Stark", "Littlefinger", "Brienne", "Night King"],
+        "rare_catch": ["Varys", "Samwell Tarly", "Theon Greyjoy", "Ramsay Bolton", "Jorah Mormont", "Tywin Lannister", "The Mountain", "Stannis Baratheon", "Melisandre", "Margaery Tyrell", "Missandei", "Grey Worm", "Ygritte", "Tormund", "Davos Seaworth", "Robert Baratheon", "Oberyn Martell", "Bronn"],
+        "deep_cut": ["Olenna Tyrell", "Jaqen H'ghar", "Gendry", "Podrick", "Gilly", "Shae", "Catelyn Stark", "Lysa Arryn", "Walder Frey", "Euron Greyjoy", "Yara Greyjoy", "Beric Dondarrion", "Daario Naharis", "Viserys Targaryen", "Rickon Stark", "Osha", "Qyburn", "High Sparrow"]
+      },
+      "aliases": {
+        "Daenerys Targaryen": ["Daenerys", "Dany", "Khaleesi"],
+        "Tyrion Lannister": ["Tyrion"],
+        "Arya Stark": ["Arya"],
+        "Cersei Lannister": ["Cersei"],
+        "Ned Stark": ["Eddard Stark", "Ned"],
+        "Jon Snow": ["Jon"],
+        "Sansa Stark": ["Sansa"],
+        "Jaime Lannister": ["Jaime"],
+        "Joffrey": ["Joffrey Baratheon"],
+        "Bran Stark": ["Bran"],
+        "The Hound": ["Sandor Clegane"],
+        "The Mountain": ["Gregor Clegane"],
+        "Littlefinger": ["Petyr Baelish"],
+        "Brienne": ["Brienne of Tarth"],
+        "Samwell Tarly": ["Sam Tarly", "Samwell"],
+        "Theon Greyjoy": ["Theon"]
+      }
+    },
+    {
+      "slug": "batman-villain",
+      "text": "Name a Batman villain",
+      "difficulty": 2,
+      "gem": "Calendar Man",
+      "redHerrings": ["Harley Quinn"],
+      "tiers": {
+        "plankton": ["The Joker", "The Penguin", "The Riddler", "Catwoman", "Bane"],
+        "shoal": ["Two-Face", "Poison Ivy", "Scarecrow", "Mr. Freeze", "Ra's al Ghul", "Killer Croc", "Mad Hatter", "Clayface"],
+        "rare_catch": ["Hush", "Black Mask", "Deathstroke", "Man-Bat", "Firefly", "Ventriloquist", "Victor Zsasz", "Talia al Ghul", "Hugo Strange", "Red Hood", "Court of Owls", "Carmine Falcone", "Deadshot", "Solomon Grundy", "Professor Pyg", "Killer Moth", "Lady Shiva"],
+        "deep_cut": ["KGBeast", "Kite Man", "Condiment King", "Egghead", "King Tut", "Bookworm", "Maxie Zeus", "Ratcatcher", "Anarky", "Amygdala", "Tweedledum and Tweedledee", "Rupert Thorne", "Sal Maroni", "Joe Chill", "Black Spider", "Electrocutioner", "Copperhead", "Calculator"]
+      },
+      "aliases": {
+        "The Penguin": ["Oswald Cobblepot"],
+        "The Riddler": ["Edward Nygma"],
+        "Two-Face": ["Harvey Dent"],
+        "Scarecrow": ["Jonathan Crane"],
+        "Hush": ["Thomas Elliot"],
+        "Black Mask": ["Roman Sionis"]
+      }
+    },
+    {
+      "slug": "muppet",
+      "text": "Name a Muppet (Sesame Street counts)",
+      "difficulty": 2,
+      "gem": "Uncle Deadly",
+      "redHerrings": ["Big Bird"],
+      "tiers": {
+        "plankton": ["Kermit the Frog", "Miss Piggy", "Elmo", "Cookie Monster", "Fozzie Bear"],
+        "shoal": ["Gonzo", "Animal", "Oscar the Grouch", "Bert", "Ernie", "Grover", "Swedish Chef", "Statler and Waldorf", "Beaker", "The Count"],
+        "rare_catch": ["Rowlf", "Scooter", "Sam Eagle", "Rizzo the Rat", "Dr. Bunsen Honeydew", "Pepe the King Prawn", "Snuffleupagus", "Telly Monster", "Abby Cadabby", "Zoe", "Rosita", "Camilla the Chicken", "Dr. Teeth", "Walter", "Robin the Frog", "Janice", "Gobo Fraggle"],
+        "deep_cut": ["Sweetums", "Floyd Pepper", "Zoot", "Lew Zealand", "Crazy Harry", "Marvin Suggs", "Link Hogthrob", "Dr. Strangepork", "Clifford", "Bean Bunny", "Mahna Mahna", "Johnny Fiama", "Herry Monster", "Prairie Dawn", "Guy Smiley", "Baby Bear", "Wembley Fraggle", "Boober Fraggle"]
+      },
+      "aliases": {
+        "Kermit the Frog": ["Kermit"],
+        "Fozzie Bear": ["Fozzie"],
+        "Gonzo": ["The Great Gonzo"],
+        "Oscar the Grouch": ["Oscar"],
+        "The Count": ["Count von Count"],
+        "Statler and Waldorf": ["Statler", "Waldorf"],
+        "Snuffleupagus": ["Mr. Snuffleupagus", "Snuffy"],
+        "Dr. Bunsen Honeydew": ["Bunsen", "Bunsen Honeydew"],
+        "Rizzo the Rat": ["Rizzo"],
+        "Gobo Fraggle": ["Gobo"],
+        "Wembley Fraggle": ["Wembley"],
+        "Boober Fraggle": ["Boober"]
+      }
+    }
+  ]
+}

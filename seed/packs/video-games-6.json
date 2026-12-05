@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "league-champion",
+      "text": "Name a League of Legends champion",
+      "difficulty": 3,
+      "gem": "Ivern",
+      "redHerrings": ["Teemo"],
+      "tiers": {
+        "plankton": ["Jinx", "Yasuo", "Ahri", "Lux", "Vi"],
+        "shoal": ["Ezreal", "Garen", "Thresh", "Lee Sin", "Darius", "Ashe", "Zed", "Caitlyn", "Annie", "Blitzcrank", "Master Yi", "Ekko"],
+        "rare_catch": ["Katarina", "Riven", "Draven", "Jhin", "Akali", "Malphite", "Amumu", "Sona", "Soraka", "Twisted Fate", "Miss Fortune", "Vayne", "Nidalee", "Kai'Sa", "Pyke", "Viego", "Singed", "Mordekaiser", "Heimerdinger", "Kayn"],
+        "deep_cut": ["Bard", "Taliyah", "Aurelion Sol", "Kled", "Rell", "Zeri", "Bel'Veth", "Nilah", "K'Sante", "Milio", "Naafiri", "Briar", "Hwei", "Smolder", "Aurora", "Ambessa", "Mel", "Yunara", "Skarner", "Rammus", "Kog'Maw", "Rek'Sai", "Cho'Gath", "Vel'Koz"]
+      },
+      "aliases": {
+        "Twisted Fate": ["TF"],
+        "Master Yi": ["Yi"],
+        "Miss Fortune": ["MF"],
+        "Aurelion Sol": ["ASol"],
+        "Heimerdinger": ["Heimer"]
+      }
+    },
+    {
+      "slug": "minecraft-item",
+      "text": "Name a Minecraft block or item",
+      "difficulty": 2,
+      "gem": "Sponge",
+      "redHerrings": ["Diamond"],
+      "tiers": {
+        "plankton": ["Dirt", "Cobblestone", "TNT", "Crafting Table", "Diamond Sword"],
+        "shoal": ["Furnace", "Torch", "Bed", "Pickaxe", "Netherite", "Obsidian", "Redstone", "Iron Ingot", "Chest", "Ender Pearl", "Wood", "Bedrock"],
+        "rare_catch": ["Elytra", "Totem of Undying", "Beacon", "Enchanting Table", "Anvil", "Shulker Box", "Hopper", "Piston", "Slime Block", "Glowstone", "Netherrack", "End Stone", "Golden Apple", "Bucket", "Shield", "Trident", "Compass", "Saddle"],
+        "deep_cut": ["Dragon Egg", "Conduit", "Lodestone", "Respawn Anchor", "Observer", "Comparator", "Daylight Detector", "Note Block", "Jukebox", "Spyglass", "Recovery Compass", "Brush", "Mace", "Heavy Core", "Trial Key", "Sculk Sensor", "Echo Shard", "Amethyst Shard", "Honey Block", "Scaffolding", "Lectern", "Smithing Table", "Fletching Table", "Cartography Table"]
+      },
+      "aliases": {
+        "Crafting Table": ["Workbench"],
+        "Wood": ["Oak Log", "Log", "Planks"],
+        "TNT": ["Dynamite"],
+        "Enchanting Table": ["Enchantment Table"]
+      }
+    },
+    {
+      "slug": "video-game-location",
+      "text": "Name a place or city from a video game",
+      "difficulty": 3,
+      "gem": "Midgar",
+      "redHerrings": ["Hyrule"],
+      "tiers": {
+        "plankton": ["Los Santos", "Liberty City", "Vice City", "Mushroom Kingdom", "Rapture"],
+        "shoal": ["Skyrim", "Night City", "San Andreas", "Raccoon City", "Silent Hill", "Black Mesa", "Kanto", "Pallet Town", "Green Hill Zone", "Columbia", "Hallownest"],
+        "rare_catch": ["Whiterun", "Lordran", "Lands Between", "Yharnam", "Azeroth", "Tamriel", "Novigrad", "Velen", "City 17", "Gotham", "Kakariko Village", "Castle Town", "Zebes", "Termina", "Onett", "Vault 101", "New Vegas", "Megaton"],
+        "deep_cut": ["Shadow Moses", "Outer Heaven", "Zanarkand", "Spira", "Balamb Garden", "Kalm", "Gaia", "City of Tears", "Ravenholm", "Aperture Science", "Point Lookout", "Blighttown", "Anor Londo", "Leyndell", "Dunwall", "Karnaca", "Pandora", "Sanctuary"]
+      },
+      "aliases": {
+        "Mushroom Kingdom": ["Mushroom World"],
+        "City 17": ["City Seventeen"]
+      }
+    },
+    {
+      "slug": "game-designer",
+      "text": "Name a famous video game designer or creator",
+      "difficulty": 3,
+      "gem": "Fumito Ueda",
+      "redHerrings": ["Shigeru Miyamoto"],
+      "tiers": {
+        "plankton": ["Hideo Kojima", "Satoru Iwata", "Notch", "Todd Howard", "Gabe Newell"],
+        "shoal": ["Hidetaka Miyazaki", "Sid Meier", "Will Wright", "John Carmack", "John Romero", "Masahiro Sakurai", "Neil Druckmann", "Ken Levine", "Peter Molyneux", "Hironobu Sakaguchi", "Toby Fox"],
+        "rare_catch": ["Cory Barlog", "Tim Schafer", "Eric Barone", "Hideki Kamiya", "Shinji Mikami", "Yuji Naka", "Yu Suzuki", "Eiji Aonuma", "Ron Gilbert", "Richard Garriott", "Warren Spector", "Jonathan Blow", "Amy Hennig", "Cliff Bleszinski", "Tetsuya Nomura", "Yoko Taro", "Josef Fares", "Sam Lake"],
+        "deep_cut": ["Ralph Baer", "Nolan Bushnell", "Alexey Pajitnov", "Toru Iwatani", "Gunpei Yokoi", "Roberta Williams", "Brenda Romero", "Chris Avellone", "Brian Reynolds", "Jordan Mechner", "David Crane", "Howard Scott Warshaw", "Rand Miller", "Keiji Inafune", "Koji Igarashi", "Yoshiaki Koizumi", "Goichi Suda", "Lucas Pope"]
+      },
+      "aliases": {
+        "Notch": ["Markus Persson"],
+        "Gabe Newell": ["Gaben"],
+        "Eric Barone": ["ConcernedApe"],
+        "Goichi Suda": ["Suda51"]
+      }
+    },
+    {
+      "slug": "survival-game",
+      "text": "Name a survival or crafting video game",
+      "difficulty": 2,
+      "gem": "The Long Dark",
+      "redHerrings": ["Minecraft"],
+      "tiers": {
+        "plankton": ["Terraria", "Subnautica", "Don't Starve", "Valheim", "Stardew Valley"],
+        "shoal": ["Rust", "Ark: Survival Evolved", "The Forest", "Sons of the Forest", "DayZ", "7 Days to Die", "Raft", "Palworld", "Grounded", "No Man's Sky", "Green Hell"],
+        "rare_catch": ["Enshrouded", "Conan Exiles", "Project Zomboid", "Stranded Deep", "The Isle", "Abiotic Factor", "Core Keeper", "V Rising", "Satisfactory", "Factorio", "RimWorld", "Oxygen Not Included", "Frostpunk", "This War of Mine", "Lethal Company", "Astroneer", "Starbound", "Unturned"],
+        "deep_cut": ["Smalland", "Icarus", "Nightingale", "Medieval Dynasty", "Dysmantle", "Scrap Mechanic", "Empyrion", "Osiris: New Dawn", "The Flame in the Flood", "Lost Ember", "Banished", "Kenshi", "Cataclysm: Dark Days Ahead", "Unreal World", "Dwarf Fortress", "Wurm Online", "Miscreated", "Survarium"]
+      },
+      "aliases": {
+        "Ark: Survival Evolved": ["Ark"],
+        "Don't Starve": ["Don't Starve Together"]
+      }
+    },
+    {
+      "slug": "video-game-adaptation",
+      "text": "Name a movie or TV show based on a video game",
+      "difficulty": 2,
+      "gem": "Arcane",
+      "redHerrings": ["The Super Mario Bros. Movie"],
+      "tiers": {
+        "plankton": ["Sonic the Hedgehog", "The Last of Us", "Detective Pikachu", "Resident Evil", "Five Nights at Freddy's"],
+        "shoal": ["Tomb Raider", "Mortal Kombat", "Fallout", "Uncharted", "A Minecraft Movie", "Castlevania", "Prince of Persia", "Warcraft", "Assassin's Creed", "Street Fighter", "Silent Hill"],
+        "rare_catch": ["Doom", "Hitman", "Max Payne", "Rampage", "Need for Speed", "Angry Birds Movie", "Halo", "Twisted Metal", "Cyberpunk: Edgerunners", "The Witcher: Nightmare of the Wolf", "Super Mario Bros. (1993)", "Pokémon: The First Movie", "Tekken", "Dead or Alive", "Wreck-It Ralph", "Gran Turismo", "Borderlands", "Werewolves Within"],
+        "deep_cut": ["Double Dragon", "Wing Commander", "BloodRayne", "Alone in the Dark", "House of the Dead", "Postal", "Far Cry", "In the Name of the King", "Doom: Annihilation", "Monster Hunter", "Sonic Prime", "Final Fantasy: The Spirits Within", "Advent Children", "Dragon Age: Absolution", "Pac-Man and the Ghostly Adventures", "Captain N", "Sonic Underground", "The Adventures of Super Mario Bros. 3", "Dota: Dragon's Blood"]
+      },
+      "aliases": {
+        "The Super Mario Bros. Movie": ["Mario Movie"],
+        "Detective Pikachu": ["Pokémon Detective Pikachu"],
+        "Five Nights at Freddy's": ["FNAF"],
+        "Final Fantasy: The Spirits Within": ["The Spirits Within"],
+        "Advent Children": ["Final Fantasy VII: Advent Children"]
+      }
+    },
+    {
+      "slug": "simulation-game",
+      "text": "Name a simulation or management video game",
+      "difficulty": 2,
+      "gem": "Theme Hospital",
+      "redHerrings": ["The Sims"],
+      "tiers": {
+        "plankton": ["SimCity", "Animal Crossing", "Stardew Valley", "RollerCoaster Tycoon", "Microsoft Flight Simulator"],
+        "shoal": ["Cities: Skylines", "Farming Simulator", "Euro Truck Simulator", "Planet Coaster", "Planet Zoo", "Zoo Tycoon", "Two Point Hospital", "Goat Simulator", "PowerWash Simulator", "Harvest Moon", "Nintendogs"],
+        "rare_catch": ["Story of Seasons", "Theme Park", "Spore", "Black & White", "Viva Piñata", "Tomodachi Life", "Football Manager", "Kerbal Space Program", "House Flipper", "Job Simulator", "Car Mechanic Simulator", "Surgeon Simulator", "Papers, Please", "Prison Architect", "Dave the Diver", "Coral Island", "Jurassic World Evolution", "Two Point Campus"],
+        "deep_cut": ["Railroad Tycoon", "Transport Tycoon", "OpenTTD", "Capitalism", "Lemonade Stand", "The Oregon Trail", "Hospital Tycoon", "Startopia", "Dungeon Keeper", "Evil Genius", "Sim Tower", "SimAnt", "SimEarth", "Caesar III", "Pharaoh", "Tropico", "Anno 1800", "Godus"]
+      },
+      "aliases": {
+        "Euro Truck Simulator": ["ETS2", "Euro Truck Simulator 2"]
+      }
+    },
+    {
+      "slug": "video-game-weapon-item",
+      "text": "Name a famous video game weapon or item",
+      "difficulty": 3,
+      "gem": "Companion Cube",
+      "redHerrings": ["Master Sword"],
+      "tiers": {
+        "plankton": ["Portal Gun", "Gravity Gun", "Super Mushroom", "Blue Shell", "Buster Sword"],
+        "shoal": ["Keyblade", "BFG", "Leviathan Axe", "Triforce", "Ocarina of Time", "Chaos Emerald", "Power Star", "Fire Flower", "Hookshot", "Energy Sword", "Mega Buster", "Crowbar"],
+        "rare_catch": ["Blades of Chaos", "Moonlight Greatsword", "Rivers of Blood", "Needler", "Lancer", "Ray Gun", "Hylian Shield", "Varia Suit", "Morph Ball", "Pokéball", "Green Shell", "Banana Peel", "Star", "Power Glove", "Heart Container", "Estus Flask", "Rupee", "Ring"],
+        "deep_cut": ["Gunblade", "Masamune", "Ultima Weapon", "Excalibur", "Lightning Gun", "Biggoron's Sword", "Mjolnir Armor", "Plasma Cutter", "Ripper", "Wunderwaffe DG-2", "Bullet Bill", "Poison Mushroom", "Golden Gun", "Pipe Wrench", "Hidden Blade", "Grappling Hook", "Paraglider", "Zonai Device"]
+      },
+      "aliases": {
+        "Blue Shell": ["Spiny Shell"],
+        "Ring": ["Sonic Ring"],
+        "Star": ["Super Star", "Starman"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "breakfast-food",
+      "text": "Name a breakfast food",
+      "difficulty": 1,
+      "gem": "Shakshuka",
+      "redHerrings": ["Avocado toast"],
+      "tiers": {
+        "plankton": ["Pancakes", "Eggs", "Bacon", "Waffles", "Cereal"],
+        "shoal": ["French toast", "Toast", "Oatmeal", "Omelette", "Hash browns", "Bagel", "Yogurt", "Sausage", "Muffin", "Granola"],
+        "rare_catch": ["Eggs Benedict", "Breakfast burrito", "Croissant", "Biscuits and gravy", "Grits", "Huevos rancheros", "Smoothie bowl", "Crumpet", "English muffin", "Porridge", "Frittata", "Full English", "Scrambled eggs", "Kippers", "Chilaquiles", "Donut", "Breakfast sandwich", "Danish"],
+        "deep_cut": ["Congee", "Dosa", "Idli", "Poha", "Upma", "Ful medames", "Menemen", "Kedgeree", "Black pudding", "Bubble and squeak", "Muesli", "Kaya toast", "Natto", "Tamagoyaki", "Arepa", "Pão de queijo", "Scrapple", "Shrimp and grits"]
+      },
+      "aliases": {
+        "Pancakes": ["Pancake", "Flapjacks", "Hotcakes"],
+        "Oatmeal": ["Oats"],
+        "Omelette": ["Omelet"],
+        "Full English": ["Full English breakfast", "Fry-up", "Full breakfast"],
+        "Kippers": ["Kipper"],
+        "Ful medames": ["Foul"],
+        "Yogurt": ["Yoghurt"]
+      }
+    },
+    {
+      "slug": "noodle-dish",
+      "text": "Name a noodle dish",
+      "difficulty": 2,
+      "gem": "Biangbiang noodles",
+      "redHerrings": ["Instant noodles"],
+      "tiers": {
+        "plankton": ["Ramen", "Pad Thai", "Lo mein", "Chow mein", "Pho"],
+        "shoal": ["Udon", "Soba", "Spaghetti", "Lasagna", "Yakisoba", "Dan dan noodles", "Pad see ew", "Laksa", "Mac and cheese"],
+        "rare_catch": ["Japchae", "Drunken noodles", "Chow fun", "Singapore noodles", "Mee goreng", "Bun cha", "Naengmyeon", "Jajangmyeon", "Kugel", "Beef stroganoff", "Chicken noodle soup", "Pancit", "Glass noodle salad", "Sesame noodles", "Cold noodles", "Hokkien mee", "Char kway teow", "Tsukemen"],
+        "deep_cut": ["Khao soi", "Mohinga", "Lagman", "Cao lau", "Bun bo Hue", "Mi Quang", "Hu tieu", "Kalguksu", "Jjamppong", "Somen", "Hiyashi chuka", "Bakmi", "Mee siam", "Spätzle", "Haluski", "Rishta", "Fideuà", "Shirataki"]
+      },
+      "aliases": {
+        "Lasagna": ["Lasagne"],
+        "Mac and cheese": ["Macaroni and cheese", "Mac n cheese"],
+        "Drunken noodles": ["Pad kee mao"],
+        "Jajangmyeon": ["Jjajangmyeon", "Black bean noodles"],
+        "Naengmyeon": ["Korean cold noodles"],
+        "Mee goreng": ["Mi goreng"],
+        "Kugel": ["Lokshen kugel"],
+        "Spätzle": ["Spaetzle"]
+      }
+    },
+    {
+      "slug": "world-dumpling",
+      "text": "Name a dumpling from anywhere in the world",
+      "difficulty": 2,
+      "gem": "Momo",
+      "redHerrings": ["Ravioli"],
+      "tiers": {
+        "plankton": ["Gyoza", "Potsticker", "Dim sum", "Wonton", "Pierogi"],
+        "shoal": ["Xiaolongbao", "Dumplings", "Gnocchi", "Empanada", "Samosa", "Siu mai", "Har gow", "Mandu"],
+        "rare_catch": ["Pelmeni", "Tortellini", "Matzo ball", "Knish", "Kreplach", "Varenyky", "Khinkali", "Manti", "Bao", "Jiaozi", "Chicken and dumplings", "Spätzle", "Knödel", "Gnudi", "Ravioli dolci", "Tamale", "Arancini"],
+        "deep_cut": ["Buuz", "Khuushuur", "Vareniki", "Kroppkakor", "Kluski", "Halušky", "Pyzy", "Germknödel", "Maultaschen", "Banku", "Fufu", "Modak", "Kozhukatta", "Bánh bột lọc", "Bánh ít", "Kopytka", "Pastel", "Cepelinai"]
+      },
+      "aliases": {
+        "Potsticker": ["Potstickers"],
+        "Pierogi": ["Perogies", "Pierogies", "Pirogi"],
+        "Siu mai": ["Shumai"],
+        "Mandu": ["Korean dumpling"],
+        "Varenyky": ["Varenyki"],
+        "Knödel": ["Klöße"],
+        "Matzo ball": ["Matzah ball"],
+        "Jiaozi": ["Chinese dumpling"],
+        "Momo": ["Momos"]
+      }
+    },
+    {
+      "slug": "middle-eastern-dish",
+      "text": "Name a Middle Eastern dish",
+      "difficulty": 2,
+      "gem": "Mansaf",
+      "redHerrings": ["Kebab"],
+      "tiers": {
+        "plankton": ["Hummus", "Falafel", "Shawarma", "Baba ganoush", "Pita"],
+        "shoal": ["Tabbouleh", "Kofta", "Baklava", "Shakshuka", "Dolma", "Tahini", "Fattoush", "Labneh", "Couscous"],
+        "rare_catch": ["Manakish", "Kibbeh", "Muhammara", "Mujaddara", "Halloumi", "Ful medames", "Za'atar bread", "Kunafa", "Maqluba", "Lamb tagine", "Shish tawook", "Sabich", "Ma'amoul", "Halva", "Börek", "Lahmacun", "Dukkah"],
+        "deep_cut": ["Fatteh", "Freekeh", "Musakhan", "Koshari", "Molokhia", "Kabsa", "Mandi", "Machboos", "Ghormeh sabzi", "Fesenjan", "Tahdig", "Kashk-e bademjan", "Jallab", "Kleicha", "Basbousa", "Sfiha", "Mutabbal", "Iskender kebab"]
+      },
+      "aliases": {
+        "Baba ganoush": ["Baba ghanoush", "Baba ghanouj"],
+        "Pita": ["Pitta"],
+        "Kofta": ["Kofte"],
+        "Dolma": ["Dolmades", "Stuffed grape leaves"],
+        "Kunafa": ["Knafeh", "Kanafeh"],
+        "Manakish": ["Manakeesh", "Manousheh"],
+        "Shish tawook": ["Shish taouk"],
+        "Halva": ["Halwa", "Halvah"],
+        "Koshari": ["Koshary"],
+        "Lahmacun": ["Turkish pizza"]
+      }
+    },
+    {
+      "slug": "cooking-method",
+      "text": "Name a cooking method",
+      "difficulty": 2,
+      "gem": "Sous vide",
+      "redHerrings": ["Microwave"],
+      "tiers": {
+        "plankton": ["Frying", "Baking", "Boiling", "Grilling", "Roasting"],
+        "shoal": ["Steaming", "Sautéing", "Deep frying", "Stir frying", "Broiling", "Barbecuing", "Smoking", "Poaching", "Toasting"],
+        "rare_catch": ["Braising", "Simmering", "Searing", "Stewing", "Blanching", "Pan frying", "Slow cooking", "Pressure cooking", "Air frying", "Caramelizing", "Flambéing", "Basting", "Marinating", "Pickling", "Curing", "Rotisserie", "Charring"],
+        "deep_cut": ["Confit", "Coddling", "En papillote", "Tempering", "Reduction", "Deglazing", "Fermenting", "Brining", "Dehydrating", "Spit roasting", "Pit roasting", "Tandoor", "Coal roasting", "Parboiling", "Shallow frying", "Double boiling", "Clay pot cooking", "Torching"]
+      },
+      "aliases": {
+        "Frying": ["Fry", "Fried"],
+        "Baking": ["Bake", "Baked"],
+        "Boiling": ["Boil", "Boiled"],
+        "Grilling": ["Grill", "Grilled"],
+        "Roasting": ["Roast", "Roasted"],
+        "Steaming": ["Steam", "Steamed"],
+        "Sautéing": ["Saute", "Sautéed"],
+        "Deep frying": ["Deep fry", "Deep fried"],
+        "Stir frying": ["Stir fry", "Stir fried"],
+        "Broiling": ["Broil"],
+        "Barbecuing": ["Barbecue", "BBQ"],
+        "Smoking": ["Smoke", "Smoked"],
+        "Poaching": ["Poach", "Poached"],
+        "Braising": ["Braise", "Braised"],
+        "Air frying": ["Air fry", "Air fryer"],
+        "Slow cooking": ["Slow cooker", "Crock pot"],
+        "Pressure cooking": ["Pressure cooker", "Instant Pot"]
+      }
+    },
+    {
+      "slug": "cut-of-beef",
+      "text": "Name a cut of beef or type of steak",
+      "difficulty": 2,
+      "gem": "Picanha",
+      "redHerrings": ["Wagyu"],
+      "tiers": {
+        "plankton": ["Ribeye", "Sirloin", "Filet mignon", "T-bone", "New York strip"],
+        "shoal": ["Brisket", "Porterhouse", "Flank steak", "Skirt steak", "Tenderloin", "Prime rib", "Chuck", "Short ribs", "Rump", "Ground beef"],
+        "rare_catch": ["Tri-tip", "Hanger steak", "Flat iron", "Round", "Oxtail", "Shank", "Brisket point", "Tomahawk", "Denver steak", "Chateaubriand", "Sirloin tip", "Cube steak", "Beef cheek", "Silverside", "Topside", "Fillet", "Strip loin"],
+        "deep_cut": ["Spider steak", "Bavette", "Coulotte", "Teres major", "Oyster blade", "Flap meat", "Chuck eye", "Ox tongue", "Shin", "Hanger tender", "Clod", "Bottom round", "Eye of round", "Plate", "Spinalis", "Petite tender", "Merlot cut"]
+      },
+      "aliases": {
+        "Ribeye": ["Scotch fillet"],
+        "New York strip": ["Strip steak", "NY strip", "Kansas City strip"],
+        "Filet mignon": ["Filet"],
+        "Ground beef": ["Mince", "Minced beef", "Hamburger meat"],
+        "Short ribs": ["Short rib"],
+        "Prime rib": ["Standing rib roast"],
+        "Flat iron": ["Flat iron steak"],
+        "Tomahawk": ["Tomahawk steak"],
+        "Bavette": ["Flap steak"],
+        "Coulotte": ["Sirloin cap"]
+      }
+    },
+    {
+      "slug": "bean-legume",
+      "text": "Name a bean or legume",
+      "difficulty": 2,
+      "gem": "Lupini bean",
+      "redHerrings": ["Peanut"],
+      "tiers": {
+        "plankton": ["Black bean", "Kidney bean", "Chickpea", "Green bean", "Lentil"],
+        "shoal": ["Pinto bean", "Navy bean", "Lima bean", "Soybean", "Pea", "Edamame", "Baked beans", "Garbanzo"],
+        "rare_catch": ["Cannellini bean", "Black-eyed pea", "Fava bean", "Mung bean", "Adzuki bean", "Great Northern bean", "Split pea", "Butter bean", "Borlotti bean", "Snap pea", "Snow pea", "String bean", "Runner bean", "Red lentil", "Refried beans", "Haricot bean", "Broad bean"],
+        "deep_cut": ["Pigeon pea", "Tepary bean", "Winged bean", "Yardlong bean", "Moth bean", "Urad dal", "Toor dal", "Chana dal", "Flageolet", "Gigante bean", "Rice bean", "Velvet bean", "Hyacinth bean", "Tarwi", "Cranberry bean", "Anasazi bean", "Scarlet runner"]
+      },
+      "aliases": {
+        "Lentil": ["Lentils"],
+        "Soybean": ["Soya bean"],
+        "Lima bean": ["Lima"],
+        "Adzuki bean": ["Azuki bean", "Red bean"],
+        "Urad dal": ["Black gram"],
+        "Mung bean": ["Moong dal"],
+        "Toor dal": ["Arhar dal"],
+        "Haricot bean": ["Haricot"]
+      }
+    },
+    {
+      "slug": "candy-sweet",
+      "text": "Name a type of candy or sweet (not a chocolate bar)",
+      "difficulty": 1,
+      "gem": "Turkish delight",
+      "redHerrings": ["Candy corn"],
+      "tiers": {
+        "plankton": ["Lollipop", "Gummy bears", "Jelly beans", "Cotton candy", "Licorice"],
+        "shoal": ["Marshmallow", "Toffee", "Fudge", "Candy cane", "Caramel", "Jawbreaker", "Gumdrop", "Sour patch kids", "Skittles", "Bubblegum"],
+        "rare_catch": ["Rock candy", "Peppermint", "Butterscotch", "Taffy", "Nougat", "Brittle", "Mints", "Pez", "Nerds", "Starburst", "Smarties", "Gobstopper", "Fruit pastilles", "Jelly babies", "Pop Rocks", "Swedish Fish", "Marzipan", "Gum"],
+        "deep_cut": ["Halva", "Mochi", "Divinity", "Pralines", "Seafoam", "Humbugs", "Sherbet lemons", "Rhubarb and custard", "Edinburgh rock", "Kendal Mint Cake", "Dodol", "Barfi", "Gulab jamun", "Ladoo", "Brigadeiro", "Dulce de leche", "Pastillage", "Salmiakki"]
+      },
+      "aliases": {
+        "Gummy bears": ["Gummies", "Gummy bear"],
+        "Cotton candy": ["Candy floss", "Fairy floss"],
+        "Licorice": ["Liquorice"],
+        "Sour patch kids": ["Sour Patch"],
+        "Taffy": ["Saltwater taffy"],
+        "Salmiakki": ["Salty licorice"]
+      }
+    }
+  ]
+}

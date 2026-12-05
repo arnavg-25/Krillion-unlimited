@@ -1,0 +1,141 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "reggae-artist",
+      "text": "Name a reggae or dancehall artist",
+      "difficulty": 3,
+      "gem": "Lee \"Scratch\" Perry",
+      "redHerrings": ["UB40"],
+      "tiers": {
+        "plankton": ["Bob Marley", "Sean Paul", "Shaggy", "Damian Marley", "Peter Tosh"],
+        "shoal": ["Jimmy Cliff", "Toots and the Maytals", "Ziggy Marley", "Bunny Wailer", "Beenie Man", "Buju Banton", "Vybz Kartel", "Popcaan", "Chronixx"],
+        "rare_catch": ["Burning Spear", "Gregory Isaacs", "Dennis Brown", "Steel Pulse", "Black Uhuru", "Shabba Ranks", "Super Cat", "Koffee", "Protoje", "Spice", "Shenseea", "Stephen Marley", "Inner Circle", "Third World", "Desmond Dekker", "Aswad", "Chaka Demus & Pliers"],
+        "deep_cut": ["King Tubby", "Augustus Pablo", "Culture", "The Abyssinians", "Israel Vibration", "Horace Andy", "Sugar Minott", "Barrington Levy", "Yellowman", "Eek-A-Mouse", "Sizzla", "Capleton", "Bounty Killer", "Lady Saw", "Prince Buster", "Millie Small", "Mad Professor", "Sly and Robbie"]
+      },
+      "aliases": {
+        "Toots and the Maytals": ["Toots Hibbert", "The Maytals"],
+        "Lee \"Scratch\" Perry": ["Lee Perry", "Scratch Perry"]
+      }
+    },
+    {
+      "slug": "british-band",
+      "text": "Name a British band",
+      "difficulty": 1,
+      "gem": "The Kinks",
+      "redHerrings": ["The Beatles"],
+      "tiers": {
+        "plankton": ["The Rolling Stones", "Queen", "Coldplay", "Oasis", "One Direction"],
+        "shoal": ["Led Zeppelin", "Pink Floyd", "The Who", "Radiohead", "Arctic Monkeys", "Blur", "Muse", "Spice Girls", "Little Mix", "Duran Duran"],
+        "rare_catch": ["The Smiths", "Depeche Mode", "The Cure", "Joy Division", "New Order", "Black Sabbath", "Iron Maiden", "Deep Purple", "Genesis", "Pulp", "The Police", "Take That", "Bastille", "The 1975", "Florence and the Machine", "Mumford & Sons", "Gorillaz", "Def Leppard"],
+        "deep_cut": ["The Fall", "Wire", "Buzzcocks", "Gang of Four", "The Stone Roses", "Happy Mondays", "Inspiral Carpets", "My Bloody Valentine", "Slowdive", "Ride", "Suede", "Elbow", "Doves", "The Libertines", "Kaiser Chiefs", "Fontaines D.C.", "Black Midi", "The Zombies"]
+      },
+      "aliases": {
+        "Florence and the Machine": ["Florence + the Machine"]
+      }
+    },
+    {
+      "slug": "musical-term",
+      "text": "Name a musical term (like tempo or dynamics)",
+      "difficulty": 3,
+      "gem": "Rubato",
+      "redHerrings": ["Crescendo"],
+      "tiers": {
+        "plankton": ["Forte", "Piano", "Allegro", "Tempo", "Staccato"],
+        "shoal": ["Fortissimo", "Pianissimo", "Diminuendo", "Legato", "Adagio", "Andante", "Largo", "Presto", "Fermata", "Encore"],
+        "rare_catch": ["Mezzo forte", "Mezzo piano", "Ritardando", "Accelerando", "Sforzando", "Vibrato", "Glissando", "A cappella", "Coda", "Da capo", "Dal segno", "Moderato", "Lento", "Vivace", "Pizzicato", "Arpeggio", "Tremolo", "Syncopation"],
+        "deep_cut": ["Ostinato", "Cantabile", "Dolce", "Tenuto", "Marcato", "Morendo", "Smorzando", "Allargando", "Rallentando", "Prestissimo", "Larghetto", "Grave", "Arco", "Col legno", "Sul ponticello", "Con brio", "Senza sordino", "Hemiola"]
+      },
+      "aliases": {
+        "A cappella": ["Acapella"]
+      }
+    },
+    {
+      "slug": "alt-rock-band",
+      "text": "Name a grunge or alternative rock band",
+      "difficulty": 2,
+      "gem": "Mudhoney",
+      "redHerrings": ["Nirvana"],
+      "tiers": {
+        "plankton": ["Pearl Jam", "Foo Fighters", "Red Hot Chili Peppers", "Green Day", "Soundgarden"],
+        "shoal": ["Alice in Chains", "Stone Temple Pilots", "Radiohead", "R.E.M.", "Smashing Pumpkins", "The White Stripes", "Weezer", "Linkin Park", "The Strokes", "Incubus"],
+        "rare_catch": ["Pixies", "Sonic Youth", "Hole", "Bush", "Silverchair", "Live", "Collective Soul", "Third Eye Blind", "Matchbox Twenty", "Garbage", "Jane's Addiction", "Rage Against the Machine", "Audioslave", "The Killers", "Arcade Fire", "Muse", "Queens of the Stone Age", "Cage the Elephant"],
+        "deep_cut": ["Screaming Trees", "Mother Love Bone", "Temple of the Dog", "Melvins", "Green River", "Tad", "L7", "Babes in Toyland", "Dinosaur Jr.", "Hüsker Dü", "The Replacements", "Pavement", "Built to Spill", "Guided by Voices", "Archers of Loaf", "Superchunk", "Veruca Salt", "Failure"]
+      },
+      "aliases": {
+        "Red Hot Chili Peppers": ["RHCP", "Chili Peppers"]
+      }
+    },
+    {
+      "slug": "music-producer",
+      "text": "Name a famous record producer",
+      "difficulty": 3,
+      "gem": "Joe Meek",
+      "redHerrings": ["Dr. Dre"],
+      "tiers": {
+        "plankton": ["Quincy Jones", "Timbaland", "Pharrell Williams", "Max Martin", "Kanye West"],
+        "shoal": ["George Martin", "Rick Rubin", "Phil Spector", "Metro Boomin", "Mark Ronson", "Jack Antonoff", "Diplo", "The Neptunes", "Calvin Harris"],
+        "rare_catch": ["Brian Eno", "Butch Vig", "Nile Rodgers", "Mutt Lange", "Babyface", "Jimmy Jam and Terry Lewis", "Swizz Beatz", "Mike Will Made It", "Finneas", "Dr. Luke", "Scott Storch", "J Dilla", "DJ Premier", "Madlib", "Teddy Riley", "Jermaine Dupri", "Rodney Jerkins", "No I.D."],
+        "deep_cut": ["Lee \"Scratch\" Perry", "Conny Plank", "Martin Hannett", "Steve Albini", "Nigel Godrich", "Trevor Horn", "Giorgio Moroder", "Arif Mardin", "Jerry Wexler", "Tom Dowd", "Sam Phillips", "Berry Gordy", "Holland-Dozier-Holland", "Norman Whitfield", "Mike Dean", "Hit-Boy", "Pete Rock", "RZA"]
+      },
+      "aliases": {
+        "Pharrell Williams": ["Pharrell"],
+        "Kanye West": ["Ye", "Kanye"],
+        "Mutt Lange": ["Robert John Lange"]
+      }
+    },
+    {
+      "slug": "coldplay-song",
+      "text": "Name a Coldplay song",
+      "difficulty": 2,
+      "gem": "Life in Technicolor",
+      "redHerrings": ["Yellow"],
+      "tiers": {
+        "plankton": ["Viva la Vida", "The Scientist", "Fix You", "Clocks", "Paradise"],
+        "shoal": ["A Sky Full of Stars", "Something Just Like This", "Adventure of a Lifetime", "Hymn for the Weekend", "Speed of Sound", "Trouble", "Higher Power", "My Universe", "In My Place"],
+        "rare_catch": ["Every Teardrop Is a Waterfall", "Magic", "Shiver", "Talk", "Violet Hill", "Lovers in Japan", "Princess of China", "Charlie Brown", "Up&Up", "Orphans", "Don't Panic", "Christmas Lights", "Lost!", "Strawberry Swing", "Midnight", "Politik", "Feelslikeimfallinginlove"],
+        "deep_cut": ["Sparks", "Moving to Mars", "Amsterdam", "Warning Sign", "Green Eyes", "White Shadows", "Swallowed in the Sea", "Square One", "Cemeteries of London", "42", "Yes", "Us Against the World", "Ink", "Ghost Story", "Everglow", "Birds", "Champion of the World", "Daddy"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "rihanna-song",
+      "text": "Name a Rihanna song",
+      "difficulty": 2,
+      "gem": "Pon de Replay",
+      "redHerrings": ["Umbrella"],
+      "tiers": {
+        "plankton": ["Diamonds", "We Found Love", "Work", "Only Girl (In the World)", "Don't Stop the Music"],
+        "shoal": ["Rude Boy", "S&M", "What's My Name?", "Disturbia", "Stay", "Needed Me", "Love on the Brain", "Bitch Better Have My Money", "Take a Bow", "Shut Up and Drive"],
+        "rare_catch": ["SOS", "Unfaithful", "Hate That I Love You", "Russian Roulette", "Man Down", "Cheers (Drink to That)", "Where Have You Been", "Pour It Up", "California King Bed", "Lift Me Up", "Kiss It Better", "FourFiveSeconds", "The Monster", "Love the Way You Lie", "Run This Town", "This Is What You Came For", "Wild Thoughts", "Te Amo"],
+        "deep_cut": ["Hard", "Rehab", "Breakin' Dishes", "Question Existing", "Cockiness", "Birthday Cake", "Jump", "Numb", "Same Ol' Mistakes", "Higher", "Desperado", "Consideration", "Sex with Me", "Haunted", "Fire Bomb", "Bad", "Photographs", "If It's Lovin' That You Want"]
+      },
+      "aliases": {
+        "Only Girl (In the World)": ["Only Girl"],
+        "Cheers (Drink to That)": ["Cheers"],
+        "Bitch Better Have My Money": ["BBHMM"]
+      }
+    },
+    {
+      "slug": "famous-pianist",
+      "text": "Name a famous pianist (any genre)",
+      "difficulty": 3,
+      "gem": "Glenn Gould",
+      "redHerrings": ["Mozart"],
+      "tiers": {
+        "plankton": ["Elton John", "Billy Joel", "Liberace", "Lang Lang", "Ray Charles"],
+        "shoal": ["Alicia Keys", "Chopin", "Liszt", "Beethoven", "Jerry Lee Lewis", "Little Richard", "Stevie Wonder", "Yiruma", "Ludovico Einaudi"],
+        "rare_catch": ["Vladimir Horowitz", "Arthur Rubinstein", "Sergei Rachmaninoff", "Martha Argerich", "Thelonious Monk", "Herbie Hancock", "Oscar Peterson", "Bill Evans", "Nina Simone", "Fats Domino", "Tori Amos", "Ben Folds", "Yuja Wang", "Clara Schumann", "Daniel Barenboim", "Richard Clayderman", "Yann Tiersen"],
+        "deep_cut": ["Sviatoslav Richter", "Emil Gilels", "Alfred Brendel", "Maurizio Pollini", "Mitsuko Uchida", "András Schiff", "Krystian Zimerman", "Evgeny Kissin", "Claudio Arrau", "Wilhelm Kempff", "Art Tatum", "Bud Powell", "McCoy Tyner", "Keith Jarrett", "Brad Mehldau", "Professor Longhair", "Dr. John", "Nils Frahm"]
+      },
+      "aliases": {
+        "Chopin": ["Frédéric Chopin"],
+        "Liszt": ["Franz Liszt"],
+        "Beethoven": ["Ludwig van Beethoven"],
+        "Mozart": ["Wolfgang Amadeus Mozart"],
+        "Sergei Rachmaninoff": ["Rachmaninoff", "Rachmaninov"]
+      }
+    }
+  ]
+}

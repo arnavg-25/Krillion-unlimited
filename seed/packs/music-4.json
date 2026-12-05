@@ -1,0 +1,173 @@
+{
+  "$schema": "../schema.json",
+  "pack": "music",
+  "prompts": [
+    {
+      "slug": "elvis-song",
+      "text": "Name an Elvis Presley song",
+      "difficulty": 2,
+      "gem": "Mystery Train",
+      "redHerrings": ["Blue Suede Shoes"],
+      "tiers": {
+        "plankton": ["Hound Dog", "Jailhouse Rock", "Can't Help Falling in Love", "Love Me Tender", "Suspicious Minds"],
+        "shoal": ["Heartbreak Hotel", "All Shook Up", "Don't Be Cruel", "Return to Sender", "In the Ghetto", "Burning Love", "A Little Less Conversation", "Viva Las Vegas", "It's Now or Never"],
+        "rare_catch": ["Are You Lonesome Tonight?", "Teddy Bear", "Always on My Mind", "Blue Christmas", "Devil in Disguise", "Way Down", "Good Luck Charm", "Crying in the Chapel", "Kentucky Rain", "That's All Right", "Too Much", "Wooden Heart", "Surrender", "Treat Me Nice", "Hard Headed Woman", "Stuck on You", "An American Trilogy"],
+        "deep_cut": ["Polk Salad Annie", "Guitar Man", "Little Sister", "Trouble", "King Creole", "Bossa Nova Baby", "Moody Blue", "Separate Ways", "Promised Land", "Steamroller Blues", "If I Can Dream", "Big Hunk o' Love", "One Night", "I Got Stung", "Wear My Ring Around Your Neck", "Rubberneckin'", "Memories", "(Marie's the Name) His Latest Flame"]
+      },
+      "aliases": {
+        "Teddy Bear": ["(Let Me Be Your) Teddy Bear"],
+        "Devil in Disguise": ["(You're the) Devil in Disguise"],
+        "That's All Right": ["That's All Right Mama"],
+        "(Marie's the Name) His Latest Flame": ["His Latest Flame"]
+      }
+    },
+    {
+      "slug": "queen-song",
+      "text": "Name a Queen song",
+      "difficulty": 2,
+      "gem": "'39",
+      "redHerrings": ["Bohemian Rhapsody"],
+      "tiers": {
+        "plankton": ["We Will Rock You", "We Are the Champions", "Don't Stop Me Now", "Another One Bites the Dust", "Somebody to Love"],
+        "shoal": ["Under Pressure", "Radio Ga Ga", "I Want to Break Free", "Killer Queen", "Bicycle Race", "Fat Bottomed Girls", "Crazy Little Thing Called Love", "Who Wants to Live Forever", "The Show Must Go On"],
+        "rare_catch": ["A Kind of Magic", "I Want It All", "Innuendo", "You're My Best Friend", "Flash", "Now I'm Here", "Love of My Life", "Seven Seas of Rhye", "Tie Your Mother Down", "Hammer to Fall", "Friends Will Be Friends", "These Are the Days of Our Lives", "Too Much Love Will Kill You", "Heaven for Everyone", "Breakthru", "Spread Your Wings", "Princes of the Universe"],
+        "deep_cut": ["Brighton Rock", "Stone Cold Crazy", "Liar", "Keep Yourself Alive", "Ogre Battle", "The Prophet's Song", "Death on Two Legs", "Good Old-Fashioned Lover Boy", "Sheer Heart Attack", "Mustapha", "Bijou", "Headlong", "One Vision", "Body Language", "Las Palabras de Amor", "Mother Love", "It's a Hard Life", "The March of the Black Queen"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "abba-song",
+      "text": "Name an ABBA song",
+      "difficulty": 2,
+      "gem": "Eagle",
+      "redHerrings": ["Dancing Queen"],
+      "tiers": {
+        "plankton": ["Mamma Mia", "Waterloo", "Gimme! Gimme! Gimme!", "Take a Chance on Me", "Super Trouper"],
+        "shoal": ["The Winner Takes It All", "Fernando", "Knowing Me, Knowing You", "Money, Money, Money", "Voulez-Vous", "Chiquitita", "SOS", "Lay All Your Love on Me", "Thank You for the Music"],
+        "rare_catch": ["Does Your Mother Know", "I Have a Dream", "Honey, Honey", "Ring Ring", "One of Us", "Summer Night City", "The Name of the Game", "Angeleyes", "Slipping Through My Fingers", "Our Last Summer", "I Do, I Do, I Do, I Do, I Do", "Hasta Mañana", "When All Is Said and Done", "Head over Heels", "Under Attack", "Happy New Year", "I Still Have Faith in You"],
+        "deep_cut": ["Kisses of Fire", "Andante, Andante", "Move On", "Hole in Your Soul", "Tiger", "Why Did It Have to Be Me", "When I Kissed the Teacher", "The Day Before You Came", "So Long", "Bang-A-Boomerang", "Dum Dum Diddle", "Two for the Price of One", "Cassandra", "The Visitors", "Lovelight", "On and On and On", "Don't Shut Me Down", "Arrival"]
+      },
+      "aliases": {
+        "Gimme! Gimme! Gimme!": ["Gimme Gimme Gimme (A Man After Midnight)"],
+        "I Do, I Do, I Do, I Do, I Do": ["I Do I Do I Do"]
+      }
+    },
+    {
+      "slug": "beyonce-song",
+      "text": "Name a Beyoncé or Destiny's Child song",
+      "difficulty": 2,
+      "gem": "Me, Myself and I",
+      "redHerrings": ["Single Ladies"],
+      "tiers": {
+        "plankton": ["Crazy in Love", "Halo", "Formation", "Irreplaceable", "Survivor"],
+        "shoal": ["Say My Name", "Run the World (Girls)", "Drunk in Love", "Love on Top", "Texas Hold 'Em", "Break My Soul", "Bootylicious", "Independent Women", "Baby Boy", "If I Were a Boy"],
+        "rare_catch": ["Partition", "Sorry", "Hold Up", "Freedom", "Cuff It", "Déjà Vu", "Sweet Dreams", "Diva", "Ego", "Best Thing I Never Had", "Countdown", "XO", "7/11", "Bills, Bills, Bills", "Jumpin', Jumpin'", "Lose My Breath", "Spirit", "Naughty Girl"],
+        "deep_cut": ["Check On It", "Ring the Alarm", "Upgrade U", "Get Me Bodied", "Green Light", "Broken-Hearted Girl", "Pretty Hurts", "Flawless", "Mine", "Daddy Lessons", "Sandcastles", "All Night", "Alien Superstar", "Virgo's Groove", "16 Carriages", "II Most Wanted", "Ya Ya", "Bug a Boo"]
+      },
+      "aliases": {
+        "Run the World (Girls)": ["Run the World"],
+        "Single Ladies": ["Single Ladies (Put a Ring on It)"]
+      }
+    },
+    {
+      "slug": "christmas-song",
+      "text": "Name a Christmas song",
+      "difficulty": 1,
+      "gem": "Fairytale of New York",
+      "redHerrings": ["All I Want for Christmas Is You"],
+      "tiers": {
+        "plankton": ["Jingle Bells", "Last Christmas", "Silent Night", "White Christmas", "Rudolph the Red-Nosed Reindeer"],
+        "shoal": ["Jingle Bell Rock", "Let It Snow", "Feliz Navidad", "Frosty the Snowman", "Deck the Halls", "Santa Claus Is Coming to Town", "Rockin' Around the Christmas Tree", "Little Drummer Boy", "Silver Bells", "Joy to the World"],
+        "rare_catch": ["Do They Know It's Christmas?", "Happy Xmas (War Is Over)", "Wonderful Christmastime", "Santa Baby", "Blue Christmas", "It's Beginning to Look a Lot Like Christmas", "Have Yourself a Merry Little Christmas", "O Holy Night", "Hark! The Herald Angels Sing", "The Christmas Song", "Underneath the Tree", "Mistletoe", "Merry Christmas Everyone", "Driving Home for Christmas", "Step into Christmas", "Sleigh Ride", "We Wish You a Merry Christmas", "O Come, All Ye Faithful"],
+        "deep_cut": ["Christmas Wrapping", "2000 Miles", "Stop the Cavalry", "I Wish It Could Be Christmas Everyday", "Merry Xmas Everybody", "Mistletoe and Wine", "Baby, It's Cold Outside", "Christmas in Hollis", "Father Christmas", "Good King Wenceslas", "In the Bleak Midwinter", "The Holly and the Ivy", "Carol of the Bells", "Away in a Manger", "O Little Town of Bethlehem", "We Three Kings", "Here Comes Santa Claus", "Snoopy's Christmas"]
+      },
+      "aliases": {
+        "Let It Snow": ["Let It Snow! Let It Snow! Let It Snow!"],
+        "Rudolph the Red-Nosed Reindeer": ["Rudolph"],
+        "The Christmas Song": ["Chestnuts Roasting on an Open Fire"],
+        "Happy Xmas (War Is Over)": ["Happy Xmas", "War Is Over"]
+      }
+    },
+    {
+      "slug": "jazz-musician",
+      "text": "Name a jazz musician",
+      "difficulty": 3,
+      "gem": "Thelonious Monk",
+      "redHerrings": ["Kenny G"],
+      "tiers": {
+        "plankton": ["Louis Armstrong", "Miles Davis", "John Coltrane", "Ella Fitzgerald", "Duke Ellington"],
+        "shoal": ["Billie Holiday", "Charlie Parker", "Dizzy Gillespie", "Nina Simone", "Frank Sinatra", "Herbie Hancock", "Count Basie", "Dave Brubeck", "Benny Goodman"],
+        "rare_catch": ["Chet Baker", "Charles Mingus", "Sarah Vaughan", "Art Blakey", "Bill Evans", "Sonny Rollins", "Oscar Peterson", "Wynton Marsalis", "Nat King Cole", "Django Reinhardt", "Stan Getz", "Ornette Coleman", "Chick Corea", "Jelly Roll Morton", "Fats Waller", "Glenn Miller", "Esperanza Spalding"],
+        "deep_cut": ["Bud Powell", "Art Tatum", "Coleman Hawkins", "Lester Young", "Max Roach", "Cannonball Adderley", "Wayne Shorter", "Eric Dolphy", "Sun Ra", "Pharoah Sanders", "Alice Coltrane", "Mary Lou Williams", "Sidney Bechet", "Bix Beiderbecke", "Lee Morgan", "Wes Montgomery", "Kamasi Washington", "Ahmad Jamal"]
+      },
+      "aliases": {
+        "Louis Armstrong": ["Satchmo"],
+        "Charlie Parker": ["Bird"],
+        "Nat King Cole": ["Nat Cole"]
+      }
+    },
+    {
+      "slug": "country-singer",
+      "text": "Name a country music singer",
+      "difficulty": 2,
+      "gem": "Townes Van Zandt",
+      "redHerrings": ["Taylor Swift"],
+      "tiers": {
+        "plankton": ["Dolly Parton", "Johnny Cash", "Garth Brooks", "Luke Bryan", "Carrie Underwood"],
+        "shoal": ["Shania Twain", "Willie Nelson", "Morgan Wallen", "Kenny Chesney", "Blake Shelton", "Keith Urban", "Tim McGraw", "Faith Hill", "Luke Combs", "Reba McEntire"],
+        "rare_catch": ["Chris Stapleton", "Kacey Musgraves", "Miranda Lambert", "George Strait", "Patsy Cline", "Hank Williams", "Loretta Lynn", "Alan Jackson", "Zach Bryan", "Jason Aldean", "Brad Paisley", "Florida Georgia Line", "Lainey Wilson", "Kenny Rogers", "Toby Keith", "Trisha Yearwood", "Waylon Jennings", "Merle Haggard"],
+        "deep_cut": ["Tammy Wynette", "George Jones", "Emmylou Harris", "Sturgill Simpson", "Tyler Childers", "Jason Isbell", "Gram Parsons", "Kris Kristofferson", "Glen Campbell", "Conway Twitty", "Buck Owens", "Charley Pride", "Bobbie Gentry", "Lefty Frizzell", "Marty Robbins", "John Prine", "Ernest Tubb", "Patty Loveless"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "girl-group",
+      "text": "Name a girl group",
+      "difficulty": 2,
+      "gem": "The Shangri-Las",
+      "redHerrings": ["Spice Girls"],
+      "tiers": {
+        "plankton": ["Destiny's Child", "Little Mix", "The Supremes", "TLC", "Fifth Harmony"],
+        "shoal": ["Pussycat Dolls", "Blackpink", "Girls Aloud", "Sugababes", "The Ronettes", "En Vogue", "Bananarama", "All Saints", "The Bangles", "Twice"],
+        "rare_catch": ["Salt-N-Pepa", "The Go-Go's", "Wilson Phillips", "The Pointer Sisters", "The Shirelles", "Atomic Kitten", "Cherish", "Danity Kane", "3LW", "702", "SWV", "Xscape", "The Saturdays", "The Cheetah Girls", "Red Velvet", "Aespa", "NewJeans", "Haim"],
+        "deep_cut": ["The Chiffons", "The Crystals", "The Marvelettes", "Martha and the Vandellas", "The Andrews Sisters", "The Chordettes", "Labelle", "Sister Sledge", "The Three Degrees", "Shakespears Sister", "B*Witched", "Eternal", "Mis-Teeq", "Cleopatra", "Dream", "Wild Orchid", "Bikini Kill", "The Slits"]
+      },
+      "aliases": {
+        "The Supremes": ["Diana Ross & the Supremes"]
+      }
+    },
+    {
+      "slug": "famous-drummer",
+      "text": "Name a famous drummer",
+      "difficulty": 3,
+      "gem": "Buddy Rich",
+      "redHerrings": ["Ringo Starr"],
+      "tiers": {
+        "plankton": ["Dave Grohl", "Travis Barker", "Phil Collins", "John Bonham", "Neil Peart"],
+        "shoal": ["Keith Moon", "Lars Ulrich", "Tommy Lee", "Charlie Watts", "Roger Taylor", "Taylor Hawkins", "Chad Smith", "Questlove", "Meg White"],
+        "rare_catch": ["Ginger Baker", "Stewart Copeland", "Danny Carey", "Mick Fleetwood", "Sheila E.", "Karen Carpenter", "Josh Dun", "Joey Jordison", "Dave Lombardo", "Mike Portnoy", "Matt Cameron", "Larry Mullen Jr.", "Tré Cool", "Jimmy Chamberlin", "Nick Mason", "Bill Bruford", "Matt Helders"],
+        "deep_cut": ["Gene Krupa", "Max Roach", "Elvin Jones", "Tony Williams", "Art Blakey", "Clyde Stubblefield", "Jabo Starks", "Bernard Purdie", "Steve Gadd", "Jeff Porcaro", "Hal Blaine", "Benny Benjamin", "Tony Allen", "Carter Beauford", "Cindy Blackman", "Terry Bozzio", "Vinnie Colaiuta", "Mitch Mitchell"]
+      },
+      "aliases": {
+        "Questlove": ["Ahmir Thompson"]
+      }
+    },
+    {
+      "slug": "one-name-singer",
+      "text": "Name a singer known by one name",
+      "difficulty": 1,
+      "gem": "Sade",
+      "redHerrings": ["Madonna"],
+      "tiers": {
+        "plankton": ["Beyoncé", "Rihanna", "Adele", "Shakira", "Cher"],
+        "shoal": ["Prince", "Drake", "Eminem", "Lizzo", "Usher", "Sia", "Pink", "Bono", "Sting", "Rosalía"],
+        "rare_catch": ["Seal", "Moby", "Lorde", "Björk", "Enya", "Brandy", "Monica", "Aaliyah", "Ciara", "Halsey", "Zendaya", "SZA", "Akon", "Nelly", "Mýa", "Kesha", "Selena", "Grimes"],
+        "deep_cut": ["Nico", "Donovan", "Lulu", "Melanie", "Dido", "Morrissey", "Shaggy", "Sisqó", "Ashanti", "Jewel", "Tiffany", "Anastacia", "Falco", "Nena", "Yanni", "Fergie", "Kelis", "Raye"]
+      },
+      "aliases": {
+        "Pink": ["P!nk"],
+        "Kesha": ["Ke$ha"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "romantic-comedy",
+      "text": "Name a romantic comedy movie",
+      "difficulty": 2,
+      "gem": "The Shop Around the Corner",
+      "redHerrings": ["The Notebook"],
+      "tiers": {
+        "plankton": ["When Harry Met Sally", "Notting Hill", "Pretty Woman", "Love Actually", "10 Things I Hate About You"],
+        "shoal": ["How to Lose a Guy in 10 Days", "The Proposal", "Crazy Rich Asians", "Bridget Jones's Diary", "Sleepless in Seattle", "You've Got Mail", "27 Dresses", "Clueless", "Crazy, Stupid, Love", "Anyone but You"],
+        "rare_catch": ["Four Weddings and a Funeral", "My Big Fat Greek Wedding", "The Wedding Singer", "Hitch", "50 First Dates", "13 Going on 30", "Silver Linings Playbook", "Knocked Up", "Pretty in Pink", "Groundhog Day", "Annie Hall", "Moonstruck", "The Holiday", "Sweet Home Alabama", "She's All That", "Runaway Bride", "Easy A", "The Big Sick"],
+        "deep_cut": ["It Happened One Night", "Bringing Up Baby", "The Philadelphia Story", "His Girl Friday", "Roman Holiday", "Some Like It Hot", "The Apartment", "Pillow Talk", "Say Anything", "Amélie", "Palm Springs", "Obvious Child", "Sabrina", "Moonrise Kingdom", "Roxanne", "While You Were Sleeping", "Kate & Leopold", "Two Weeks Notice"]
+      },
+      "aliases": {
+        "Bridget Jones's Diary": ["Bridget Jones"]
+      }
+    },
+    {
+      "slug": "the-office-character",
+      "text": "Name a character from The Office (US)",
+      "difficulty": 2,
+      "gem": "Creed Bratton",
+      "redHerrings": ["Dwight Schrute"],
+      "tiers": {
+        "plankton": ["Michael Scott", "Jim Halpert", "Pam Beesly", "Andy Bernard", "Kevin Malone"],
+        "shoal": ["Angela Martin", "Ryan Howard", "Stanley Hudson", "Oscar Martinez", "Kelly Kapoor", "Toby Flenderson", "Darryl Philbin", "Phyllis Vance", "Meredith Palmer", "Erin Hannon"],
+        "rare_catch": ["Jan Levinson", "Holly Flax", "Gabe Lewis", "Karen Filippelli", "Roy Anderson", "David Wallace", "Robert California", "Nellie Bertram", "Clark Green", "Pete Miller", "Todd Packer", "Mose Schrute", "Bob Vance", "Hank", "Nate Nickerson", "Jo Bennett", "Charles Miner"],
+        "deep_cut": ["Deangelo Vickers", "Senator Lipton", "Cathy Simms", "Danny Cordray", "Hannah Smoterich-Barr", "Devon White", "Katy Moore", "Val Johnson", "Hide", "Glenn", "Esther Bruegger", "Isabel Poreba", "Carol Stills", "Helene Beesly", "Jessica", "Brian Wittle", "Cece Halpert", "Astrid Levinson"]
+      },
+      "aliases": {
+        "Michael Scott": ["Michael"],
+        "Dwight Schrute": ["Dwight"],
+        "Jim Halpert": ["Jim"],
+        "Pam Beesly": ["Pam", "Pam Halpert"],
+        "Andy Bernard": ["Andy"],
+        "Kevin Malone": ["Kevin"],
+        "Angela Martin": ["Angela"],
+        "Creed Bratton": ["Creed"],
+        "Stanley Hudson": ["Stanley"],
+        "Toby Flenderson": ["Toby"],
+        "Meredith Palmer": ["Meredith"],
+        "Phyllis Vance": ["Phyllis"],
+        "Darryl Philbin": ["Darryl"],
+        "Erin Hannon": ["Erin"],
+        "Kelly Kapoor": ["Kelly"],
+        "Oscar Martinez": ["Oscar"],
+        "Ryan Howard": ["Ryan"],
+        "Jan Levinson": ["Jan"],
+        "Holly Flax": ["Holly"]
+      }
+    },
+    {
+      "slug": "star-trek-character",
+      "text": "Name a Star Trek character",
+      "difficulty": 2,
+      "gem": "Q",
+      "redHerrings": ["Spock"],
+      "tiers": {
+        "plankton": ["Captain Kirk", "Captain Picard", "Data", "Worf", "Scotty"],
+        "shoal": ["Uhura", "Sulu", "Chekov", "Bones McCoy", "Riker", "Geordi La Forge", "Deanna Troi", "Captain Janeway", "Seven of Nine", "Khan"],
+        "rare_catch": ["Beverly Crusher", "Wesley Crusher", "Guinan", "Captain Sisko", "Odo", "Quark", "Kira Nerys", "Jadzia Dax", "Miles O'Brien", "The Doctor", "Neelix", "Tuvok", "Chakotay", "B'Elanna Torres", "Tom Paris", "Harry Kim", "Borg Queen", "Locutus"],
+        "deep_cut": ["Garak", "Gul Dukat", "Weyoun", "Nog", "Rom", "Ezri Dax", "Kes", "Lwaxana Troi", "Ro Laren", "Tasha Yar", "Lore", "Captain Archer", "T'Pol", "Michael Burnham", "Saru", "Captain Pike", "Christine Chapel", "Janice Rand"]
+      },
+      "aliases": {
+        "Captain Kirk": ["Kirk", "James T. Kirk"],
+        "Captain Picard": ["Picard", "Jean-Luc Picard"],
+        "Spock": ["Mr. Spock"],
+        "Bones McCoy": ["Bones", "McCoy", "Leonard McCoy"],
+        "Scotty": ["Montgomery Scott"],
+        "Riker": ["William Riker", "Number One"],
+        "Captain Janeway": ["Janeway", "Kathryn Janeway"],
+        "Captain Sisko": ["Sisko", "Benjamin Sisko"],
+        "Geordi La Forge": ["Geordi", "La Forge"],
+        "Captain Archer": ["Jonathan Archer"],
+        "Captain Pike": ["Christopher Pike"]
+      }
+    },
+    {
+      "slug": "x-men-character",
+      "text": "Name an X-Men character, hero or villain",
+      "difficulty": 2,
+      "gem": "Nightcrawler",
+      "redHerrings": ["Deadpool"],
+      "tiers": {
+        "plankton": ["Wolverine", "Professor X", "Magneto", "Storm", "Cyclops"],
+        "shoal": ["Jean Grey", "Rogue", "Mystique", "Beast", "Gambit", "Iceman", "Phoenix", "Sabretooth", "Jubilee", "Colossus"],
+        "rare_catch": ["Kitty Pryde", "Juggernaut", "Psylocke", "Cable", "Emma Frost", "Apocalypse", "Angel", "Quicksilver", "Scarlet Witch", "Bishop", "Havok", "Toad", "Mister Sinister", "Sentinels", "Domino", "Pyro", "X-23", "Polaris"],
+        "deep_cut": ["Banshee", "Sunfire", "Dazzler", "Forge", "Longshot", "Cannonball", "Magik", "Multiple Man", "Strong Guy", "Omega Red", "Mojo", "Onslaught", "Legion", "Moira MacTaggert", "Exodus", "Blob", "Avalanche", "Mimic"]
+      },
+      "aliases": {
+        "Professor X": ["Charles Xavier", "Professor Xavier"],
+        "Kitty Pryde": ["Shadowcat"],
+        "X-23": ["Laura Kinney"],
+        "Angel": ["Archangel"],
+        "Multiple Man": ["Jamie Madrox"]
+      }
+    },
+    {
+      "slug": "sports-movie",
+      "text": "Name a sports movie",
+      "difficulty": 2,
+      "gem": "Hoosiers",
+      "redHerrings": ["Rocky"],
+      "tiers": {
+        "plankton": ["Space Jam", "Remember the Titans", "The Blind Side", "Moneyball", "Creed"],
+        "shoal": ["Rudy", "Friday Night Lights", "Coach Carter", "The Karate Kid", "Happy Gilmore", "Miracle", "Raging Bull", "Million Dollar Baby", "Cool Runnings", "Ford v Ferrari"],
+        "rare_catch": ["Field of Dreams", "A League of Their Own", "Bull Durham", "The Sandlot", "Major League", "Caddyshack", "Jerry Maguire", "The Mighty Ducks", "Rush", "Invictus", "Warrior", "The Fighter", "Dodgeball", "Talladega Nights", "Bend It Like Beckham", "Slap Shot", "Seabiscuit", "Challengers"],
+        "deep_cut": ["Chariots of Fire", "Breaking Away", "The Natural", "Eight Men Out", "Hoop Dreams", "White Men Can't Jump", "Any Given Sunday", "He Got Game", "Tin Cup", "Kingpin", "Rollerball", "Senna", "The Wrestler", "Foxcatcher", "I, Tonya", "Le Mans", "The Longest Yard", "North Dallas Forty"]
+      },
+      "aliases": {
+        "Talladega Nights": ["Talladega Nights: The Ballad of Ricky Bobby"],
+        "Ford v Ferrari": ["Le Mans '66", "Ford vs Ferrari"]
+      }
+    },
+    {
+      "slug": "marvel-movie",
+      "text": "Name a Marvel movie (any studio)",
+      "difficulty": 2,
+      "gem": "Howard the Duck",
+      "redHerrings": ["Avengers: Endgame"],
+      "tiers": {
+        "plankton": ["Iron Man", "The Avengers", "Black Panther", "Spider-Man: No Way Home", "Guardians of the Galaxy"],
+        "shoal": ["Thor", "Captain America: The First Avenger", "Avengers: Infinity War", "Doctor Strange", "Captain Marvel", "Ant-Man", "Deadpool", "Logan", "Captain America: Civil War", "Thor: Ragnarok"],
+        "rare_catch": ["The Incredible Hulk", "Iron Man 2", "Iron Man 3", "Captain America: The Winter Soldier", "Avengers: Age of Ultron", "Spider-Man: Homecoming", "Black Widow", "Shang-Chi", "Eternals", "X-Men", "X2", "Blade", "Venom", "Spider-Man 2", "Deadpool & Wolverine", "Thunderbolts", "The Marvels", "Morbius"],
+        "deep_cut": ["Daredevil", "Elektra", "Ghost Rider", "The Punisher", "Fantastic Four", "Hulk", "Man-Thing", "X-Men Origins: Wolverine", "The New Mutants", "Dark Phoenix", "Madame Web", "Kraven the Hunter", "Blade: Trinity", "Punisher: War Zone", "Ant-Man and the Wasp: Quantumania", "Thor: The Dark World", "X-Men: Days of Future Past", "Captain America (1990)"]
+      },
+      "aliases": {
+        "Captain America: The First Avenger": ["Captain America", "The First Avenger"],
+        "Captain America: The Winter Soldier": ["The Winter Soldier"],
+        "Captain America: Civil War": ["Civil War"],
+        "Avengers: Endgame": ["Endgame"],
+        "Avengers: Infinity War": ["Infinity War"],
+        "Spider-Man: No Way Home": ["No Way Home"],
+        "Spider-Man: Homecoming": ["Homecoming"],
+        "Shang-Chi": ["Shang-Chi and the Legend of the Ten Rings"],
+        "Thor: Ragnarok": ["Ragnarok"]
+      }
+    },
+    {
+      "slug": "fictional-spaceship",
+      "text": "Name a famous fictional spaceship",
+      "difficulty": 3,
+      "gem": "Heart of Gold",
+      "redHerrings": ["Death Star"],
+      "tiers": {
+        "plankton": ["Millennium Falcon", "USS Enterprise", "TARDIS", "X-wing", "Star Destroyer"],
+        "shoal": ["Serenity", "Nostromo", "TIE fighter", "Battlestar Galactica", "Planet Express Ship", "Discovery One", "Slave I", "Borg cube", "Razor Crest"],
+        "rare_catch": ["Klingon Bird of Prey", "USS Voyager", "USS Defiant", "Rocinante", "Sulaco", "Event Horizon", "Normandy", "Executor", "Endurance", "Hermes", "Red Dwarf", "Bebop", "Milano", "Jupiter 2", "Ghost", "Prometheus", "Ebon Hawk"],
+        "deep_cut": ["Liberator", "Moya", "Eagle", "Space Battleship Yamato", "Arcadia", "Thunderbird 3", "Andromeda Ascendant", "Destiny", "Daedalus", "Icarus II", "Avalon", "Gunstar", "Spaceball One", "Eagle 5", "Swordfish II", "Pegasus", "Benatar", "Lewis and Clark"]
+      },
+      "aliases": {
+        "USS Enterprise": ["Enterprise", "Starship Enterprise"],
+        "Planet Express Ship": ["Planet Express"],
+        "Battlestar Galactica": ["Galactica"],
+        "Normandy": ["SSV Normandy"]
+      }
+    },
+    {
+      "slug": "movie-franchise",
+      "text": "Name a movie franchise",
+      "difficulty": 1,
+      "gem": "The Thin Man",
+      "redHerrings": ["Fast & Furious"],
+      "tiers": {
+        "plankton": ["Star Wars", "Harry Potter", "James Bond", "Marvel Cinematic Universe", "Jurassic Park"],
+        "shoal": ["The Lord of the Rings", "Mission: Impossible", "Indiana Jones", "Toy Story", "Pirates of the Caribbean", "Transformers", "The Hunger Games", "Twilight", "Shrek", "John Wick"],
+        "rare_catch": ["Rocky", "Alien", "Terminator", "Die Hard", "The Matrix", "Back to the Future", "Ice Age", "Despicable Me", "Saw", "Halloween", "Scream", "Friday the 13th", "Planet of the Apes", "Men in Black", "X-Men", "Star Trek", "Godzilla", "Paddington"],
+        "deep_cut": ["Police Academy", "Lethal Weapon", "Beverly Hills Cop", "Rambo", "Mad Max", "Death Wish", "Dirty Harry", "The Pink Panther", "Carry On", "Gamera", "Zatoichi", "Tora-san", "The Conjuring", "Final Destination", "Paranormal Activity", "Hellraiser", "A Nightmare on Elm Street", "Bad Boys"]
+      },
+      "aliases": {
+        "Fast & Furious": ["The Fast and the Furious"],
+        "Marvel Cinematic Universe": ["MCU", "Marvel", "Avengers"],
+        "The Lord of the Rings": ["LOTR"],
+        "Carry On": ["Carry On films"],
+        "Tora-san": ["Otoko wa Tsurai yo"]
+      }
+    }
+  ]
+}

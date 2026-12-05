@@ -1,0 +1,157 @@
+{
+  "$schema": "../schema.json",
+  "pack": "sports",
+  "prompts": [
+    {
+      "slug": "gymnastics-move",
+      "text": "Name a gymnastics event or move",
+      "difficulty": 3,
+      "gem": "Yurchenko",
+      "redHerrings": ["Backflip"],
+      "tiers": {
+        "plankton": ["Cartwheel", "Handstand", "Balance beam", "Vault", "Somersault"],
+        "shoal": ["Floor exercise", "Uneven bars", "Rings", "Pommel horse", "Parallel bars", "Splits", "Round-off", "Back handspring", "High bar"],
+        "rare_catch": ["Front flip", "Aerial", "Walkover", "Handspring", "Tuck", "Pike", "Layout", "Twist", "Dismount", "Rhythmic gymnastics", "Trampoline", "Iron cross", "Bridge", "Headstand", "Back walkover", "Full twisting layout", "Tumbling"],
+        "deep_cut": ["Biles II", "Tsukahara", "Amanar", "Produnova", "Tkachev", "Kovacs", "Gienger", "Jaeger", "Thomas flair", "Maltese cross", "Planche", "Kip", "Giant swing", "Arabian", "Wolf turn", "Valdez", "Straddle jump", "Shushunova"]
+      },
+      "aliases": {
+        "Balance beam": ["Beam"],
+        "Floor exercise": ["Floor"],
+        "Uneven bars": ["Bars", "Asymmetric bars"],
+        "High bar": ["Horizontal bar"],
+        "Rings": ["Still rings"],
+        "Back handspring": ["Flic-flac"],
+        "Somersault": ["Forward roll"]
+      }
+    },
+    {
+      "slug": "motor-race-track",
+      "text": "Name a famous motor race or racetrack",
+      "difficulty": 3,
+      "gem": "Isle of Man TT",
+      "redHerrings": ["Daytona 500"],
+      "tiers": {
+        "plankton": ["Indianapolis 500", "Monaco Grand Prix", "24 Hours of Le Mans", "Silverstone", "Monza"],
+        "shoal": ["Nürburgring", "Spa-Francorchamps", "Talladega", "Daytona International Speedway", "Suzuka", "Interlagos", "British Grand Prix", "Bristol Motor Speedway", "Dakar Rally"],
+        "rare_catch": ["Imola", "Brands Hatch", "Laguna Seca", "Circuit of the Americas", "Bathurst", "Watkins Glen", "Sebring", "Las Vegas Grand Prix", "Singapore Grand Prix", "Abu Dhabi Grand Prix", "Mount Panorama", "Mugello", "Hockenheim", "Zandvoort", "Montreal Grand Prix", "Baku", "Charlotte Motor Speedway"],
+        "deep_cut": ["Mille Miglia", "Targa Florio", "Carrera Panamericana", "Pikes Peak", "Goodwood", "Macau Grand Prix", "Brooklands", "Paul Ricard", "Estoril", "Kyalami", "Adelaide", "Long Beach Grand Prix", "Le Mans Classic", "Rallye Monte-Carlo", "Snaefell Mountain Course", "Bonneville Salt Flats", "Darlington Raceway", "Martinsville"]
+      },
+      "aliases": {
+        "Indianapolis 500": ["Indy 500"],
+        "24 Hours of Le Mans": ["Le Mans"],
+        "Nürburgring": ["The Ring"],
+        "Spa-Francorchamps": ["Spa"],
+        "Circuit of the Americas": ["COTA"],
+        "Bathurst": ["Bathurst 1000"],
+        "Pikes Peak": ["Pikes Peak Hill Climb"],
+        "Montreal Grand Prix": ["Canadian Grand Prix", "Circuit Gilles Villeneuve"]
+      }
+    },
+    {
+      "slug": "sports-mascot",
+      "text": "Name a sports team mascot",
+      "difficulty": 3,
+      "gem": "Gritty",
+      "redHerrings": ["Phillie Phanatic"],
+      "tiers": {
+        "plankton": ["Mr. Met", "Benny the Bull", "Bucky Badger", "Sparty", "Mike the Tiger"],
+        "shoal": ["The San Diego Chicken", "Uga", "Big Red", "Rocky the Mountain Lion", "Youppi!", "Wally the Green Monster", "Bernie Brewer", "Stanford Tree", "Brutus Buckeye"],
+        "rare_catch": ["The Oriole Bird", "Clutch the Bear", "Go the Gorilla", "Hugo the Hornet", "Rally Monkey", "Slider", "Rangers Captain", "Dinger", "Fredbird", "Mr. Redlegs", "Southpaw", "Bullwinkle", "Bevo", "Aubie", "Ralphie", "Smokey", "Hairy Dawg"],
+        "deep_cut": ["Gunnar", "Raymond", "Paws", "Screech", "Lou Seal", "Junction Jack", "Baxter", "Pirate Parrot", "Orbit", "Stomper", "Swoop", "Blitz", "Rowdy", "Sourdough Sam", "Toro", "Big Al", "Cocky", "Otto the Orange"]
+      },
+      "aliases": {
+        "The San Diego Chicken": ["The Famous Chicken"],
+        "Phillie Phanatic": ["The Phanatic"],
+        "Brutus Buckeye": ["Brutus"]
+      }
+    },
+    {
+      "slug": "nhl-player",
+      "text": "Name an NHL player, past or present",
+      "difficulty": 3,
+      "gem": "Guy Lafleur",
+      "redHerrings": ["Wayne Gretzky"],
+      "tiers": {
+        "plankton": ["Sidney Crosby", "Alex Ovechkin", "Connor McDavid", "Mario Lemieux", "Bobby Orr"],
+        "shoal": ["Gordie Howe", "Mark Messier", "Patrick Roy", "Auston Matthews", "Jaromír Jágr", "Steve Yzerman", "Martin Brodeur", "Nathan MacKinnon", "Patrick Kane", "Leon Draisaitl"],
+        "rare_catch": ["Maurice Richard", "Bobby Hull", "Brett Hull", "Joe Sakic", "Nicklas Lidström", "Ray Bourque", "Dominik Hašek", "Pavel Datsyuk", "Jonathan Toews", "Henrik Lundqvist", "Carey Price", "Cale Makar", "Nikita Kucherov", "Teemu Selänne", "Eric Lindros", "Chris Chelios", "Marc-André Fleury", "Steven Stamkos"],
+        "deep_cut": ["Jean Béliveau", "Howie Morenz", "Terry Sawchuk", "Jacques Plante", "Stan Mikita", "Phil Esposito", "Bobby Clarke", "Denis Potvin", "Bryan Trottier", "Mike Bossy", "Paul Coffey", "Peter Forsberg", "Pavel Bure", "Sergei Fedorov", "Scott Niedermayer", "Ken Dryden", "Glenn Hall", "Tim Horton"]
+      },
+      "aliases": {
+        "Maurice Richard": ["Rocket Richard"]
+      }
+    },
+    {
+      "slug": "horse-race-racehorse",
+      "text": "Name a famous horse race or racehorse",
+      "difficulty": 3,
+      "gem": "Phar Lap",
+      "redHerrings": ["Seabiscuit"],
+      "tiers": {
+        "plankton": ["Kentucky Derby", "Secretariat", "Grand National", "Belmont Stakes", "Preakness Stakes"],
+        "shoal": ["Royal Ascot", "Melbourne Cup", "Triple Crown", "Cheltenham Gold Cup", "Breeders' Cup", "War Admiral", "American Pharoah", "Red Rum", "Epsom Derby"],
+        "rare_catch": ["Man o' War", "Citation", "Seattle Slew", "Affirmed", "Justify", "Frankel", "Arkle", "Shergar", "Desert Orchid", "Dubai World Cup", "Prix de l'Arc de Triomphe", "Kauto Star", "Winx", "Zenyatta", "Black Caviar", "Eclipse", "Native Dancer"],
+        "deep_cut": ["Sea the Stars", "Nijinsky", "Mill Reef", "Brigadier Gerard", "Dancing Brave", "Galileo", "Northern Dancer", "Sunday Silence", "Easy Goer", "Ruffian", "Cigar", "Funny Cide", "Smarty Jones", "Rich Strike", "Japan Cup", "Pegasus World Cup", "Hambletonian", "Tiger Roll"]
+      },
+      "aliases": {
+        "Epsom Derby": ["The Derby"],
+        "Prix de l'Arc de Triomphe": ["Arc de Triomphe", "The Arc"],
+        "Preakness Stakes": ["Preakness"],
+        "Belmont Stakes": ["Belmont"]
+      }
+    },
+    {
+      "slug": "extreme-sport",
+      "text": "Name an extreme or action sport",
+      "difficulty": 2,
+      "gem": "Wingsuit flying",
+      "redHerrings": ["Skydiving"],
+      "tiers": {
+        "plankton": ["Skateboarding", "Snowboarding", "Surfing", "Bungee jumping", "BMX"],
+        "shoal": ["Rock climbing", "Base jumping", "Motocross", "Paragliding", "Parkour", "White-water rafting", "Mountain biking", "Wakeboarding", "Kitesurfing"],
+        "rare_catch": ["Hang gliding", "Free solo climbing", "Ice climbing", "Cliff diving", "Big wave surfing", "Freestyle skiing", "Heli-skiing", "Free diving", "Zorbing", "Sandboarding", "Canyoning", "Highlining", "Inline skating", "Downhill mountain biking", "Snowkiting", "Street luge", "Mountaineering"],
+        "deep_cut": ["Volcano boarding", "Slacklining", "Speed flying", "Ski flying", "Proximity flying", "Bossaball", "Kayak waterfall running", "Flyboarding", "Bouldering", "Deep water soloing", "Ski touring", "Downhill longboarding", "Barefoot skiing", "Cave diving", "Fell running", "Free running", "Tow-in surfing", "Buildering"]
+      },
+      "aliases": {
+        "Free solo climbing": ["Free soloing", "Free solo"],
+        "Parkour": ["Freerunning parkour"],
+        "Inline skating": ["Rollerblading"],
+        "Wingsuit flying": ["Wingsuiting"]
+      }
+    },
+    {
+      "slug": "olympic-host-city",
+      "text": "Name a city that has hosted the Olympics",
+      "difficulty": 2,
+      "gem": "Squaw Valley",
+      "redHerrings": ["Athens"],
+      "tiers": {
+        "plankton": ["London", "Paris", "Beijing", "Tokyo", "Los Angeles"],
+        "shoal": ["Rio de Janeiro", "Sydney", "Atlanta", "Barcelona", "Moscow", "Seoul", "Berlin", "Vancouver", "Salt Lake City"],
+        "rare_catch": ["Montreal", "Munich", "Mexico City", "Rome", "Melbourne", "Helsinki", "Amsterdam", "Lake Placid", "Calgary", "Sochi", "Turin", "Nagano", "Lillehammer", "Sarajevo", "PyeongChang", "Stockholm", "St. Louis", "Antwerp"],
+        "deep_cut": ["Chamonix", "St. Moritz", "Garmisch-Partenkirchen", "Oslo", "Cortina d'Ampezzo", "Innsbruck", "Grenoble", "Sapporo", "Albertville", "Milan", "Lausanne", "Nanjing", "Singapore", "Buenos Aires", "Gangwon"]
+      },
+      "aliases": {
+        "Rio de Janeiro": ["Rio"],
+        "Turin": ["Torino"],
+        "Squaw Valley": ["Palisades Tahoe"]
+      }
+    },
+    {
+      "slug": "sprinter-runner",
+      "text": "Name a famous runner or sprinter",
+      "difficulty": 2,
+      "gem": "Emil Zátopek",
+      "redHerrings": ["Usain Bolt"],
+      "tiers": {
+        "plankton": ["Carl Lewis", "Jesse Owens", "Michael Johnson", "Florence Griffith Joyner", "Mo Farah"],
+        "shoal": ["Eliud Kipchoge", "Noah Lyles", "Sha'Carri Richardson", "Shelly-Ann Fraser-Pryce", "Allyson Felix", "Yohan Blake", "Tyson Gay", "Justin Gatlin", "Roger Bannister"],
+        "rare_catch": ["Haile Gebrselassie", "Paula Radcliffe", "Kelly Holmes", "Sebastian Coe", "Steve Ovett", "Steve Prefontaine", "Hicham El Guerrouj", "Kenenisa Bekele", "Wayde van Niekerk", "Elaine Thompson-Herah", "David Rudisha", "Cathy Freeman", "Asafa Powell", "Ben Johnson", "Maurice Greene", "Donovan Bailey", "Linford Christie", "Marion Jones"],
+        "deep_cut": ["Paavo Nurmi", "Abebe Bikila", "Lasse Virén", "Kip Keino", "Filbert Bayi", "Said Aouita", "Noureddine Morceli", "Tirunesh Dibaba", "Faith Kipyegon", "Jakob Ingebrigtsen", "Sifan Hassan", "Joan Benoit", "Grete Waitz", "Frank Shorter", "Wilma Rudolph", "Femke Bol", "Julien Alfred", "Letsile Tebogo"]
+      },
+      "aliases": {
+        "Florence Griffith Joyner": ["Flo-Jo"]
+      }
+    }
+  ]
+}

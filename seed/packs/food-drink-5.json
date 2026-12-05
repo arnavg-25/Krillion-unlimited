@@ -1,0 +1,232 @@
+{
+  "$schema": "../schema.json",
+  "pack": "food-drink",
+  "prompts": [
+    {
+      "slug": "wine-grape-style",
+      "text": "Name a wine grape or style of wine",
+      "difficulty": 2,
+      "gem": "Txakoli",
+      "redHerrings": ["Rosé"],
+      "tiers": {
+        "plankton": ["Merlot", "Chardonnay", "Cabernet Sauvignon", "Pinot Noir", "Champagne"],
+        "shoal": ["Sauvignon Blanc", "Pinot Grigio", "Riesling", "Prosecco", "Malbec", "Shiraz", "Zinfandel", "Moscato", "Port", "Sangria"],
+        "rare_catch": ["Chianti", "Rioja", "Bordeaux", "Burgundy", "Sherry", "Cava", "Beaujolais", "Tempranillo", "Sangiovese", "Grenache", "Chenin Blanc", "Gewürztraminer", "Viognier", "Madeira", "Marsala", "Lambrusco", "Mulled wine", "Pinotage"],
+        "deep_cut": ["Nebbiolo", "Barolo", "Albariño", "Grüner Veltliner", "Carménère", "Mourvèdre", "Petit Verdot", "Vermentino", "Torrontés", "Furmint", "Tokaji", "Sauternes", "Vinho Verde", "Assyrtiko", "Retsina", "Amarone", "Muscadet", "Orange wine"]
+      },
+      "aliases": {
+        "Pinot Grigio": ["Pinot Gris"],
+        "Shiraz": ["Syrah"],
+        "Port": ["Port wine"],
+        "Grenache": ["Garnacha"],
+        "Cabernet Sauvignon": ["Cabernet", "Cab Sav"],
+        "Sauvignon Blanc": ["Sav Blanc"],
+        "Mourvèdre": ["Monastrell"]
+      }
+    },
+    {
+      "slug": "spirit-liquor",
+      "text": "Name a spirit or liquor",
+      "difficulty": 1,
+      "gem": "Mezcal",
+      "redHerrings": ["Absinthe"],
+      "tiers": {
+        "plankton": ["Vodka", "Whiskey", "Rum", "Tequila", "Gin"],
+        "shoal": ["Bourbon", "Brandy", "Scotch", "Cognac", "Schnapps", "Moonshine", "Baileys", "Kahlúa", "Jägermeister"],
+        "rare_catch": ["Sake", "Soju", "Sambuca", "Ouzo", "Limoncello", "Amaretto", "Triple sec", "Grand Marnier", "Cointreau", "Malibu", "Fireball", "Rye whiskey", "Armagnac", "Calvados", "Grappa", "Pisco", "Campari", "Vermouth"],
+        "deep_cut": ["Baijiu", "Shochu", "Arak", "Raki", "Cachaça", "Aquavit", "Slivovitz", "Pálinka", "Chartreuse", "Bénédictine", "Drambuie", "Frangelico", "Chambord", "Pastis", "Poitín", "Fernet", "Aperol", "Rakija"]
+      },
+      "aliases": {
+        "Whiskey": ["Whisky"],
+        "Scotch": ["Scotch whisky"],
+        "Jägermeister": ["Jager"],
+        "Fireball": ["Fireball whisky"],
+        "Aquavit": ["Akvavit"],
+        "Fernet": ["Fernet-Branca"],
+        "Baileys": ["Irish cream"]
+      }
+    },
+    {
+      "slug": "potato-dish",
+      "text": "Name a potato dish",
+      "difficulty": 1,
+      "gem": "Aligot",
+      "redHerrings": ["Potato salad"],
+      "tiers": {
+        "plankton": ["French fries", "Mashed potatoes", "Baked potato", "Hash browns", "Potato chips"],
+        "shoal": ["Roast potatoes", "Tater tots", "Scalloped potatoes", "Potato wedges", "Au gratin potatoes", "Curly fries", "Loaded potato skins", "Home fries", "Sweet potato fries", "Jacket potato"],
+        "rare_catch": ["Gnocchi", "Latkes", "Shepherd's pie", "Rösti", "Poutine", "Hasselback potatoes", "Duchess potatoes", "Patatas bravas", "Bubble and squeak", "Colcannon", "Pierogi", "Twice-baked potato", "Potato croquettes", "Bangers and mash", "Spanish omelette", "Aloo gobi", "Samosa"],
+        "deep_cut": ["Pommes Anna", "Boxty", "Champ", "Stoemp", "Dauphinoise", "Lyonnaise potatoes", "Pommes soufflées", "Kugel", "Papas a la Huancaína", "Llapingachos", "Aloo tikki", "Tartiflette", "Raclette", "Kartoffelpuffer", "Pyttipanna", "Hutspot", "Stamppot", "Rumbledethumps"]
+      },
+      "aliases": {
+        "French fries": ["Fries", "Chips"],
+        "Mashed potatoes": ["Mash", "Mashed potato"],
+        "Baked potato": ["Baked potatoes"],
+        "Hash browns": ["Hash brown"],
+        "Potato chips": ["Crisps"],
+        "Roast potatoes": ["Roasties"],
+        "Latkes": ["Latke", "Potato pancakes"],
+        "Spanish omelette": ["Tortilla española"],
+        "Dauphinoise": ["Gratin dauphinois"],
+        "Loaded potato skins": ["Potato skins"]
+      }
+    },
+    {
+      "slug": "berry",
+      "text": "Name a berry",
+      "difficulty": 2,
+      "gem": "Cloudberry",
+      "redHerrings": ["Strawberry"],
+      "tiers": {
+        "plankton": ["Blueberry", "Raspberry", "Blackberry", "Cranberry", "Gooseberry"],
+        "shoal": ["Boysenberry", "Elderberry", "Goji berry", "Acai berry", "Mulberry", "Huckleberry", "Blackcurrant", "Redcurrant"],
+        "rare_catch": ["Lingonberry", "Loganberry", "Juniper berry", "Bilberry", "Marionberry", "Dewberry", "Barberry", "Chokeberry", "Grape", "Saskatoon berry", "Cape gooseberry", "Whitecurrant", "Holly berry", "Tayberry", "Sea buckthorn", "Haskap", "Serviceberry"],
+        "deep_cut": ["Salmonberry", "Thimbleberry", "Wineberry", "Crowberry", "Bearberry", "Hackberry", "Miracle berry", "Jostaberry", "Mayhaw", "Rowan berry", "Sloe", "Schisandra berry", "Muscadine", "Bunchberry", "Bayberry", "Snowberry", "Barbados cherry"]
+      },
+      "aliases": {
+        "Goji berry": ["Goji", "Wolfberry"],
+        "Acai berry": ["Acai"],
+        "Cape gooseberry": ["Physalis", "Golden berry"],
+        "Haskap": ["Honeyberry"],
+        "Chokeberry": ["Aronia"],
+        "Saskatoon berry": ["Saskatoon"],
+        "Sloe": ["Sloe berry", "Blackthorn"]
+      }
+    },
+    {
+      "slug": "rice-dish",
+      "text": "Name a rice dish from anywhere in the world",
+      "difficulty": 2,
+      "gem": "Tahdig",
+      "redHerrings": ["Sushi"],
+      "tiers": {
+        "plankton": ["Fried rice", "Risotto", "Paella", "Biryani", "Rice pudding"],
+        "shoal": ["Jambalaya", "Pilaf", "Rice and beans", "Jollof rice", "Spanish rice", "Congee", "Bibimbap", "Stuffed peppers", "Dirty rice"],
+        "rare_catch": ["Arroz con pollo", "Kedgeree", "Onigiri", "Nasi goreng", "Arancini", "Dolma", "Donburi", "Gumbo", "Kimbap", "Mochi", "Rice krispie treat", "Horchata", "Coconut rice", "Pulao", "Hoppin' John", "Kheer", "Mango sticky rice"],
+        "deep_cut": ["Plov", "Maqluba", "Kabsa", "Mandi", "Nasi lemak", "Arroz negro", "Hainanese chicken rice", "Lo mai gai", "Khichdi", "Bisi bele bath", "Arroz caldo", "Champorado", "Zongzi", "Omurice", "Loco moco", "Mujaddara", "Thieboudienne", "Gallo pinto"]
+      },
+      "aliases": {
+        "Pilaf": ["Pilau"],
+        "Pulao": ["Pullao"],
+        "Rice and beans": ["Rice and peas"],
+        "Dolma": ["Dolmades", "Stuffed vine leaves"],
+        "Kimbap": ["Gimbap"],
+        "Rice krispie treat": ["Rice crispy treat"],
+        "Hoppin' John": ["Hopping John"],
+        "Plov": ["Osh"],
+        "Gallo pinto": ["Pinto"]
+      }
+    },
+    {
+      "slug": "french-dish",
+      "text": "Name a French dish",
+      "difficulty": 2,
+      "gem": "Pot-au-feu",
+      "redHerrings": ["French fries"],
+      "tiers": {
+        "plankton": ["Croissant", "Crêpe", "Quiche", "French onion soup", "Escargot"],
+        "shoal": ["Ratatouille", "Coq au vin", "Crème brûlée", "Boeuf bourguignon", "Soufflé", "Baguette", "Macaron", "Croque monsieur", "Bouillabaisse", "Éclair"],
+        "rare_catch": ["Cassoulet", "Duck confit", "Foie gras", "Steak frites", "Profiteroles", "Tarte tatin", "Madeleine", "Pain au chocolat", "Niçoise salad", "Moules frites", "Gratin dauphinois", "Vichyssoise", "Mousse au chocolat", "Frog legs", "Beef tartare", "Clafoutis", "Croque madame"],
+        "deep_cut": ["Blanquette de veau", "Choucroute garnie", "Tartiflette", "Aligot", "Pissaladière", "Brandade", "Quenelles", "Galette des rois", "Paris-Brest", "Canelé", "Kouign-amann", "Pâté en croûte", "Rillettes", "Hachis Parmentier", "Navarin", "Gougères", "Far breton", "Socca"]
+      },
+      "aliases": {
+        "Crêpe": ["Crepes"],
+        "Escargot": ["Snails", "Escargots"],
+        "Boeuf bourguignon": ["Beef bourguignon", "Beef burgundy"],
+        "Duck confit": ["Confit de canard"],
+        "Niçoise salad": ["Salade niçoise", "Nicoise"],
+        "Moules frites": ["Moules marinières", "Mussels"],
+        "Mousse au chocolat": ["Chocolate mousse"],
+        "Beef tartare": ["Steak tartare", "Tartare"],
+        "Frog legs": ["Cuisses de grenouille"],
+        "Gratin dauphinois": ["Dauphinoise"]
+      }
+    },
+    {
+      "slug": "southeast-asian-dish",
+      "text": "Name a Thai or Vietnamese dish",
+      "difficulty": 2,
+      "gem": "Khao soi",
+      "redHerrings": ["Sriracha"],
+      "tiers": {
+        "plankton": ["Pad Thai", "Pho", "Green curry", "Spring rolls", "Banh mi"],
+        "shoal": ["Tom yum", "Red curry", "Massaman curry", "Pad see ew", "Tom kha gai", "Summer rolls", "Satay", "Bun cha", "Panang curry"],
+        "rare_catch": ["Larb", "Som tam", "Mango sticky rice", "Drunken noodles", "Thai basil chicken", "Yellow curry", "Bun bo Hue", "Com tam", "Banh xeo", "Thai fried rice", "Cao lau", "Goi cuon", "Thai iced tea", "Ca phe sua da", "Bun thit nuong", "Pad krapow", "Khao man gai"],
+        "deep_cut": ["Gaeng som", "Jungle curry", "Kai jeow", "Moo ping", "Nam tok", "Hor mok", "Khanom krok", "Mi Quang", "Hu tieu", "Banh cuon", "Cha ca", "Bo la lot", "Canh chua", "Banh khot", "Xoi", "Che", "Thit kho", "Sai ua"]
+      },
+      "aliases": {
+        "Som tam": ["Papaya salad", "Green papaya salad"],
+        "Drunken noodles": ["Pad kee mao"],
+        "Thai basil chicken": ["Gai pad krapow"],
+        "Summer rolls": ["Fresh spring rolls"],
+        "Ca phe sua da": ["Vietnamese iced coffee"],
+        "Larb": ["Laab", "Larb gai"]
+      }
+    },
+    {
+      "slug": "savory-snack",
+      "text": "Name a savory snack food",
+      "difficulty": 1,
+      "gem": "Chicharrón",
+      "redHerrings": ["Trail mix"],
+      "tiers": {
+        "plankton": ["Chips", "Popcorn", "Pretzels", "Nachos", "Crackers"],
+        "shoal": ["Cheese puffs", "Peanuts", "Beef jerky", "Tortilla chips", "Pork rinds", "Goldfish crackers", "Mozzarella sticks", "Onion rings", "Hummus and pita", "Chex Mix"],
+        "rare_catch": ["Doritos", "Cheetos", "Pringles", "Fritos", "Bugles", "Rice cakes", "Edamame", "Seaweed snacks", "Cheez-Its", "Pita chips", "Bagel bites", "Pizza rolls", "Sausage roll", "Spring rolls", "Samosa", "Bombay mix", "Pigs in a blanket", "Corn nuts"],
+        "deep_cut": ["Wasabi peas", "Takis", "Funyuns", "Twiglets", "Scampi Fries", "Pork scratchings", "Biltong", "Chakli", "Murukku", "Plantain chips", "Kale chips", "Roasted chickpeas", "Arancini", "Takoyaki", "Shrimp chips", "Pakora", "Seeded crackers"]
+      },
+      "aliases": {
+        "Chips": ["Crisps", "Potato chips"],
+        "Cheese puffs": ["Cheese curls"],
+        "Pork rinds": ["Cracklings"],
+        "Goldfish crackers": ["Goldfish"],
+        "Cheez-Its": ["Cheez-It"],
+        "Pigs in a blanket": ["Pigs in blankets"],
+        "Shrimp chips": ["Prawn crackers"],
+        "Chicharrón": ["Chicharrones"]
+      }
+    },
+    {
+      "slug": "pastry",
+      "text": "Name a pastry",
+      "difficulty": 2,
+      "gem": "Kouign-amann",
+      "redHerrings": ["Donut"],
+      "tiers": {
+        "plankton": ["Croissant", "Danish", "Éclair", "Cinnamon roll", "Pain au chocolat"],
+        "shoal": ["Baklava", "Cream puff", "Turnover", "Strudel", "Churro", "Puff pastry", "Profiterole", "Cannoli", "Scone", "Bear claw"],
+        "rare_catch": ["Mille-feuille", "Palmier", "Pastel de nata", "Empanada", "Kolache", "Bakewell tart", "Eccles cake", "Sausage roll", "Pasty", "Pop-Tart", "Toaster strudel", "Napoleon", "Choux bun", "Beignet", "Sfogliatella", "Rugelach", "Hand pie"],
+        "deep_cut": ["Kanelbulle", "Kringle", "Börek", "Spanakopita", "Galaktoboureko", "Paris-Brest", "Religieuse", "Chausson aux pommes", "Pain aux raisins", "Gibassier", "Bougatsa", "Jesuita", "Vol-au-vent", "Pithivier", "Saint-Honoré", "Cronut", "Morning bun", "Ensaïmada"]
+      },
+      "aliases": {
+        "Danish": ["Danish pastry"],
+        "Pain au chocolat": ["Chocolate croissant", "Chocolatine"],
+        "Cream puff": ["Choux à la crème"],
+        "Pastel de nata": ["Portuguese custard tart", "Pastéis de nata"],
+        "Pasty": ["Cornish pasty"],
+        "Kanelbulle": ["Swedish cinnamon bun"],
+        "Napoleon": ["Napoleon pastry"]
+      }
+    },
+    {
+      "slug": "ice-cream-flavor",
+      "text": "Name an ice cream flavor",
+      "difficulty": 1,
+      "gem": "Ube",
+      "redHerrings": ["Neapolitan"],
+      "tiers": {
+        "plankton": ["Vanilla", "Chocolate", "Strawberry", "Cookies and cream", "Mint chocolate chip"],
+        "shoal": ["Rocky road", "Cookie dough", "Butter pecan", "Pistachio", "Coffee", "Salted caramel", "Rum raisin", "Chocolate chip", "Moose tracks"],
+        "rare_catch": ["Birthday cake", "Black cherry", "Cherry Garcia", "Chunky Monkey", "Peanut butter cup", "Coconut", "Mango", "Matcha", "Tutti frutti", "Raspberry ripple", "Banana", "Lemon", "Butterscotch", "Dulce de leche", "Hokey pokey", "Peach", "Cotton candy"],
+        "deep_cut": ["Black sesame", "Lavender", "Honeycomb", "Stracciatella", "Earl Grey", "Olive oil", "Brown bread", "Rose", "Taro", "Pumpkin", "Licorice", "Maple walnut", "Spumoni", "Superman", "Blue moon", "Cheesecake", "Malted milk", "Fior di latte"]
+      },
+      "aliases": {
+        "Cookies and cream": ["Cookies n cream", "Oreo"],
+        "Mint chocolate chip": ["Mint choc chip", "Mint chip"],
+        "Cookie dough": ["Chocolate chip cookie dough"],
+        "Matcha": ["Green tea"],
+        "Licorice": ["Liquorice"]
+      }
+    }
+  ]
+}

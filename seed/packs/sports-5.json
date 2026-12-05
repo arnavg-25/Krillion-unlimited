@@ -1,0 +1,241 @@
+{
+  "$schema": "../schema.json",
+  "pack": "sports",
+  "prompts": [
+    {
+      "slug": "sports-trophy-competition",
+      "text": "Name a famous sports trophy or competition",
+      "difficulty": 2,
+      "gem": "The Ashes",
+      "redHerrings": ["Super Bowl"],
+      "tiers": {
+        "plankton": ["World Cup", "Olympics", "Stanley Cup", "World Series", "Wimbledon"],
+        "shoal": ["Champions League", "NBA Finals", "Tour de France", "The Masters", "Ryder Cup", "Premier League", "Larry O'Brien Trophy", "Heisman Trophy", "FA Cup", "Daytona 500"],
+        "rare_catch": ["Indianapolis 500", "Kentucky Derby", "US Open", "French Open", "Australian Open", "Copa América", "Euros", "Six Nations", "Rugby World Cup", "Cricket World Cup", "Davis Cup", "Grey Cup", "Vince Lombardi Trophy", "Ballon d'Or", "Monaco Grand Prix", "America's Cup", "Le Mans 24 Hours"],
+        "deep_cut": ["Calcutta Cup", "Bledisloe Cup", "Webb Ellis Cup", "Claret Jug", "Commissioner's Trophy", "Jules Rimet Trophy", "Copa Libertadores", "Africa Cup of Nations", "Solheim Cup", "Walker Cup", "Thomas Cup", "Sam Maguire Cup", "Melbourne Cup", "Grand National", "Boat Race", "Iditarod", "Little Brown Jug", "Conn Smythe Trophy"]
+      },
+      "aliases": {
+        "World Cup": ["FIFA World Cup"],
+        "Olympics": ["Olympic Games"],
+        "Champions League": ["UEFA Champions League"],
+        "Euros": ["European Championship", "Euro"],
+        "Le Mans 24 Hours": ["24 Hours of Le Mans", "Le Mans"],
+        "Indianapolis 500": ["Indy 500"],
+        "Vince Lombardi Trophy": ["Lombardi Trophy"],
+        "Webb Ellis Cup": ["William Webb Ellis Cup"],
+        "Claret Jug": ["The Open Championship", "The Open"]
+      }
+    },
+    {
+      "slug": "coach-manager",
+      "text": "Name a famous sports coach or manager",
+      "difficulty": 3,
+      "gem": "Brian Clough",
+      "redHerrings": ["Bill Belichick"],
+      "tiers": {
+        "plankton": ["Alex Ferguson", "Phil Jackson", "Pep Guardiola", "Vince Lombardi", "Jürgen Klopp"],
+        "shoal": ["José Mourinho", "Arsène Wenger", "Gregg Popovich", "Nick Saban", "Steve Kerr", "Carlo Ancelotti", "Andy Reid", "Pat Riley", "Red Auerbach", "Mike Krzyzewski"],
+        "rare_catch": ["John Wooden", "Bear Bryant", "Tom Landry", "Don Shula", "Bill Walsh", "Scotty Bowman", "Joe Torre", "Tony La Russa", "Johan Cruyff", "Vicente del Bosque", "Diego Simeone", "Mikel Arteta", "Sean McVay", "Erik Spoelstra", "Mike Tomlin", "Lou Holtz", "Mike Ditka"],
+        "deep_cut": ["Bill Shankly", "Bob Paisley", "Matt Busby", "Rinus Michels", "Arrigo Sacchi", "Helenio Herrera", "Bill Parcells", "Chuck Noll", "Knute Rockne", "Dean Smith", "Adolph Rupp", "Pat Summitt", "Geno Auriemma", "Bobby Knight", "Jerry Sloan", "Toe Blake", "Casey Stengel", "Connie Mack"]
+      },
+      "aliases": {
+        "Alex Ferguson": ["Sir Alex Ferguson", "Fergie"],
+        "Jürgen Klopp": ["Klopp"],
+        "Mike Krzyzewski": ["Coach K"],
+        "Pep Guardiola": ["Guardiola"],
+        "José Mourinho": ["Mourinho"]
+      }
+    },
+    {
+      "slug": "female-athlete",
+      "text": "Name a famous female athlete",
+      "difficulty": 2,
+      "gem": "Babe Didrikson Zaharias",
+      "redHerrings": ["Serena Williams"],
+      "tiers": {
+        "plankton": ["Simone Biles", "Venus Williams", "Caitlin Clark", "Megan Rapinoe", "Naomi Osaka"],
+        "shoal": ["Alex Morgan", "Mia Hamm", "Ronda Rousey", "Lindsey Vonn", "Katie Ledecky", "Florence Griffith Joyner", "Billie Jean King", "Steffi Graf", "Martina Navratilova", "Danica Patrick"],
+        "rare_catch": ["Jackie Joyner-Kersee", "Shelly-Ann Fraser-Pryce", "Sha'Carri Richardson", "Allyson Felix", "Missy Franklin", "Gabby Douglas", "Nadia Comăneci", "Mikaela Shiffrin", "Chloe Kim", "Sue Bird", "Lisa Leslie", "Candace Parker", "A'ja Wilson", "Sabrina Ionescu", "Marta", "Aitana Bonmatí", "Iga Świątek", "Coco Gauff"],
+        "deep_cut": ["Wilma Rudolph", "Althea Gibson", "Fanny Blankers-Koen", "Olga Korbut", "Mary Lou Retton", "Kristi Yamaguchi", "Michelle Kwan", "Bonnie Blair", "Annika Sörenstam", "Nancy Lopez", "Paula Radcliffe", "Kelly Holmes", "Jessica Ennis-Hill", "Cathy Freeman", "Faith Kipyegon", "Sydney McLaughlin-Levrone", "Dawn Fraser", "Gertrude Ederle"]
+      },
+      "aliases": {
+        "Florence Griffith Joyner": ["Flo-Jo"]
+      }
+    },
+    {
+      "slug": "racket-bat-stick-sport",
+      "text": "Name a sport played with a racket, bat or stick",
+      "difficulty": 2,
+      "gem": "Hurling",
+      "redHerrings": ["Golf"],
+      "tiers": {
+        "plankton": ["Tennis", "Baseball", "Cricket", "Ice hockey", "Badminton"],
+        "shoal": ["Table tennis", "Squash", "Field hockey", "Lacrosse", "Softball", "Pickleball", "Racquetball", "Polo", "Croquet"],
+        "rare_catch": ["Padel", "Rounders", "Bandy", "Floorball", "Roller hockey", "Platform tennis", "Paddle tennis", "Street hockey", "Ringette", "Kickball", "Beach tennis", "Stickball", "Wiffle ball", "Shinty", "Camogie", "Water polo", "Billiards"],
+        "deep_cut": ["Jai alai", "Pelota", "Real tennis", "Rackets", "Fives", "Pesäpallo", "Gilli-danda", "Knattleikr", "Chueca", "Underwater hockey", "Unicycle hockey", "Bike polo", "Elephant polo", "Hornussen", "Lapta", "Snooker", "Speedminton"]
+      },
+      "aliases": {
+        "Ice hockey": ["Hockey"],
+        "Table tennis": ["Ping pong"],
+        "Real tennis": ["Court tennis", "Royal tennis"],
+        "Paddle tennis": ["POP tennis"],
+        "Jai alai": ["Basque pelota"]
+      }
+    },
+    {
+      "slug": "gym-exercise",
+      "text": "Name a gym exercise",
+      "difficulty": 1,
+      "gem": "Turkish get-up",
+      "redHerrings": ["Burpee"],
+      "tiers": {
+        "plankton": ["Push-up", "Squat", "Bench press", "Deadlift", "Sit-up"],
+        "shoal": ["Pull-up", "Plank", "Lunge", "Bicep curl", "Crunch", "Jumping jack", "Shoulder press", "Leg press", "Chin-up", "Dip"],
+        "rare_catch": ["Lat pulldown", "Mountain climber", "Box jump", "Kettlebell swing", "Clean and jerk", "Snatch", "Hip thrust", "Calf raise", "Tricep extension", "Romanian deadlift", "Leg curl", "Leg extension", "Russian twist", "Wall sit", "Bent-over row", "Lateral raise", "Farmer's walk", "Thruster"],
+        "deep_cut": ["Pistol squat", "Muscle-up", "Face pull", "Good morning", "Zercher squat", "Bulgarian split squat", "Arnold press", "Skull crusher", "Pallof press", "Dragon flag", "Hollow hold", "Bear crawl", "Sled push", "Landmine press", "Nordic curl", "Glute bridge", "Hanging leg raise", "Pullover"]
+      },
+      "aliases": {
+        "Push-up": ["Press-up"],
+        "Bicep curl": ["Curl", "Biceps curl"],
+        "Jumping jack": ["Star jump"],
+        "Shoulder press": ["Overhead press", "Military press"],
+        "Bent-over row": ["Barbell row", "Row"],
+        "Farmer's walk": ["Farmer's carry"],
+        "Skull crusher": ["Lying tricep extension"],
+        "Nordic curl": ["Nordic hamstring curl"]
+      }
+    },
+    {
+      "slug": "college-football-program",
+      "text": "Name a college football program",
+      "difficulty": 2,
+      "gem": "Army",
+      "redHerrings": ["Notre Dame"],
+      "tiers": {
+        "plankton": ["Alabama", "Ohio State", "Michigan", "Georgia", "Texas"],
+        "shoal": ["LSU", "Clemson", "USC", "Oklahoma", "Florida", "Penn State", "Oregon", "Auburn", "Tennessee", "Florida State"],
+        "rare_catch": ["Nebraska", "Miami", "Texas A&M", "Wisconsin", "Iowa", "Michigan State", "Ole Miss", "UCLA", "Washington", "Oklahoma State", "Virginia Tech", "TCU", "Baylor", "Utah", "Boise State", "BYU", "Arkansas", "South Carolina"],
+        "deep_cut": ["Navy", "Air Force", "Tulane", "Rice", "Vanderbilt", "Northwestern", "Purdue", "Indiana", "Rutgers", "Duke", "Wake Forest", "Appalachian State", "Liberty", "Coastal Carolina", "James Madison", "Toledo", "Marshall", "Hawaii"]
+      },
+      "aliases": {
+        "Alabama": ["Crimson Tide", "Bama"],
+        "Ohio State": ["Buckeyes"],
+        "Michigan": ["Wolverines"],
+        "Georgia": ["Bulldogs", "UGA"],
+        "Texas": ["Longhorns"],
+        "Notre Dame": ["Fighting Irish"],
+        "LSU": ["Tigers"],
+        "USC": ["Trojans"],
+        "Oklahoma": ["Sooners"],
+        "Florida": ["Gators"],
+        "Penn State": ["Nittany Lions"],
+        "Oregon": ["Ducks"],
+        "Tennessee": ["Volunteers", "Vols"],
+        "Florida State": ["Seminoles", "FSU"],
+        "Nebraska": ["Cornhuskers"],
+        "Miami": ["Hurricanes"],
+        "Texas A&M": ["Aggies"],
+        "Wisconsin": ["Badgers"],
+        "Iowa": ["Hawkeyes"],
+        "Army": ["Black Knights", "West Point"],
+        "Navy": ["Midshipmen"]
+      }
+    },
+    {
+      "slug": "non-english-soccer-club",
+      "text": "Name a soccer club outside England",
+      "difficulty": 2,
+      "gem": "Red Star Belgrade",
+      "redHerrings": ["Real Madrid"],
+      "tiers": {
+        "plankton": ["Barcelona", "Bayern Munich", "Juventus", "Paris Saint-Germain", "AC Milan"],
+        "shoal": ["Inter Milan", "Borussia Dortmund", "Ajax", "Atlético Madrid", "Celtic", "Rangers", "Benfica", "Porto", "Inter Miami", "Al-Nassr"],
+        "rare_catch": ["Napoli", "Roma", "Lazio", "Sevilla", "Valencia", "Bayer Leverkusen", "RB Leipzig", "Marseille", "Lyon", "Monaco", "PSV Eindhoven", "Feyenoord", "Sporting CP", "Galatasaray", "Boca Juniors", "River Plate", "LA Galaxy", "Flamengo"],
+        "deep_cut": ["Fenerbahçe", "Beşiktaş", "Olympiacos", "Panathinaikos", "Dinamo Zagreb", "Shakhtar Donetsk", "Dynamo Kyiv", "Spartak Moscow", "Anderlecht", "Club Brugge", "Basel", "Young Boys", "Red Bull Salzburg", "Santos", "Corinthians", "Peñarol", "Al Ahly", "Kaizer Chiefs"]
+      },
+      "aliases": {
+        "Barcelona": ["Barça", "FC Barcelona"],
+        "Bayern Munich": ["Bayern", "FC Bayern"],
+        "Paris Saint-Germain": ["PSG"],
+        "AC Milan": ["Milan"],
+        "Inter Milan": ["Inter", "Internazionale"],
+        "Borussia Dortmund": ["Dortmund", "BVB"],
+        "Atlético Madrid": ["Atleti"],
+        "PSV Eindhoven": ["PSV"],
+        "Sporting CP": ["Sporting Lisbon"],
+        "Red Star Belgrade": ["Crvena Zvezda"]
+      }
+    },
+    {
+      "slug": "team-sport-position",
+      "text": "Name a position in any team sport",
+      "difficulty": 2,
+      "gem": "Libero",
+      "redHerrings": ["Quarterback"],
+      "tiers": {
+        "plankton": ["Goalkeeper", "Pitcher", "Point guard", "Striker", "Catcher"],
+        "shoal": ["Center", "Shortstop", "Running back", "Wide receiver", "Defender", "Midfielder", "Linebacker", "Forward", "Goalie", "First baseman"],
+        "rare_catch": ["Shooting guard", "Small forward", "Power forward", "Tight end", "Cornerback", "Safety", "Left wing", "Right wing", "Outfielder", "Third baseman", "Second baseman", "Designated hitter", "Kicker", "Punter", "Fullback", "Winger", "Setter", "Sweeper"],
+        "deep_cut": ["Hooker", "Fly-half", "Scrum-half", "Prop", "Lock", "Flanker", "Number eight", "Wicket-keeper", "Silly point", "Long stop", "Slip", "Gully", "Nose tackle", "Long snapper", "Holder", "Rover", "Wing attack", "Goal shooter"]
+      },
+      "aliases": {
+        "Goalkeeper": ["Keeper"],
+        "Center": ["Centre"],
+        "Running back": ["RB", "Halfback"],
+        "Wide receiver": ["WR", "Receiver"],
+        "Defender": ["Defence", "Centre-back", "Center back"],
+        "Linebacker": ["LB"],
+        "Designated hitter": ["DH"],
+        "Fly-half": ["Stand-off", "First five-eighth"],
+        "Shooting guard": ["SG"],
+        "Tight end": ["TE"],
+        "Cornerback": ["CB"]
+      }
+    },
+    {
+      "slug": "ufc-fighter",
+      "text": "Name a UFC fighter",
+      "difficulty": 2,
+      "gem": "Royce Gracie",
+      "redHerrings": ["Conor McGregor"],
+      "tiers": {
+        "plankton": ["Jon Jones", "Khabib Nurmagomedov", "Ronda Rousey", "Israel Adesanya", "Anderson Silva"],
+        "shoal": ["Georges St-Pierre", "Alex Pereira", "Nate Diaz", "Francis Ngannou", "Dustin Poirier", "Islam Makhachev", "Amanda Nunes", "Daniel Cormier", "Brock Lesnar", "Chuck Liddell"],
+        "rare_catch": ["Stipe Miocic", "Kamaru Usman", "Max Holloway", "Alexander Volkanovski", "Sean O'Malley", "Justin Gaethje", "Charles Oliveira", "Tony Ferguson", "Valentina Shevchenko", "Zhang Weili", "Jorge Masvidal", "Tito Ortiz", "Randy Couture", "Michael Bisping", "José Aldo", "Dominick Cruz", "Cain Velasquez", "Ilia Topuria"],
+        "deep_cut": ["Ken Shamrock", "Dan Severn", "Mark Coleman", "Matt Hughes", "B.J. Penn", "Forrest Griffin", "Stephan Bonnar", "Rich Franklin", "Quinton Jackson", "Wanderlei Silva", "Mauricio Rua", "Lyoto Machida", "Demetrious Johnson", "Henry Cejudo", "Cris Cyborg", "Holly Holm", "Rose Namajunas", "Matt Serra"]
+      },
+      "aliases": {
+        "Khabib Nurmagomedov": ["Khabib"],
+        "Georges St-Pierre": ["GSP"],
+        "Quinton Jackson": ["Rampage Jackson", "Rampage"],
+        "Mauricio Rua": ["Shogun Rua", "Shogun"],
+        "Demetrious Johnson": ["Mighty Mouse"],
+        "Sean O'Malley": ["Sugar Sean"]
+      }
+    },
+    {
+      "slug": "chess-term",
+      "text": "Name a chess term, piece or opening",
+      "difficulty": 2,
+      "gem": "Zugzwang",
+      "redHerrings": ["Checkmate"],
+      "tiers": {
+        "plankton": ["King", "Queen", "Pawn", "Knight", "Bishop"],
+        "shoal": ["Rook", "Check", "Stalemate", "Castling", "En passant", "Gambit", "Queen's Gambit", "Grandmaster", "Promotion", "Fork"],
+        "rare_catch": ["Pin", "Skewer", "Sicilian Defence", "Ruy Lopez", "French Defence", "Italian Game", "Caro-Kann", "King's Indian Defence", "Discovered attack", "Opening", "Endgame", "Middlegame", "Blitz", "Fianchetto", "Smothered mate", "Back-rank mate", "Scholar's mate", "Fool's mate"],
+        "deep_cut": ["Zwischenzug", "Desperado", "Prophylaxis", "Outpost", "Opposition", "Triangulation", "Lucena position", "Philidor position", "Nimzo-Indian", "Grünfeld", "Dragon variation", "Najdorf", "Benko Gambit", "Evans Gambit", "London System", "Alekhine's Defence", "Pirc Defence", "Bongcloud"]
+      },
+      "aliases": {
+        "Rook": ["Castle"],
+        "Castling": ["Castle (move)"],
+        "Sicilian Defence": ["Sicilian", "Sicilian Defense"],
+        "French Defence": ["French Defense"],
+        "King's Indian Defence": ["King's Indian", "King's Indian Defense"],
+        "Ruy Lopez": ["Spanish Game", "Spanish Opening"],
+        "Italian Game": ["Giuoco Piano"],
+        "Alekhine's Defence": ["Alekhine's Defense"],
+        "Pirc Defence": ["Pirc Defense"]
+      }
+    }
+  ]
+}

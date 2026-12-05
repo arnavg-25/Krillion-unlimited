@@ -1,0 +1,199 @@
+{
+  "$schema": "../schema.json",
+  "pack": "random",
+  "prompts": [
+    {
+      "slug": "hobby",
+      "text": "Name a hobby",
+      "difficulty": 1,
+      "gem": "Birdwatching",
+      "redHerrings": ["Reading"],
+      "tiers": {
+        "plankton": ["Painting", "Gardening", "Cooking", "Knitting", "Fishing"],
+        "shoal": ["Photography", "Hiking", "Gaming", "Drawing", "Baking", "Writing", "Dancing", "Singing", "Yoga", "Running", "Camping", "Puzzles", "Woodworking"],
+        "rare_catch": ["Sewing", "Crocheting", "Pottery", "Stamp Collecting", "Coin Collecting", "Scrapbooking", "Rock Climbing", "Surfing", "Chess", "Origami", "Calligraphy", "Journaling", "Hunting", "Golf", "Embroidery", "Skateboarding", "Model Trains", "Magic Tricks"],
+        "deep_cut": ["Geocaching", "Metal Detecting", "Beekeeping", "Falconry", "Bonsai", "Taxidermy", "Lock Picking", "Juggling", "Kite Flying", "Astronomy", "Trainspotting", "Genealogy", "Cosplay", "LARPing", "Whittling", "Candle Making", "Soap Making", "Quilting"]
+      },
+      "aliases": {
+        "Gaming": ["Video Games"],
+        "Puzzles": ["Jigsaw Puzzles", "Jigsaws"],
+        "Stamp Collecting": ["Philately"],
+        "Coin Collecting": ["Numismatics"],
+        "Birdwatching": ["Birding"],
+        "Rock Climbing": ["Climbing", "Bouldering"],
+        "Astronomy": ["Stargazing"]
+      }
+    },
+    {
+      "slug": "halloween-costume",
+      "text": "Name a popular Halloween costume",
+      "difficulty": 1,
+      "gem": "Sexy Cat",
+      "redHerrings": ["Witch"],
+      "tiers": {
+        "plankton": ["Ghost", "Vampire", "Zombie", "Pirate", "Skeleton"],
+        "shoal": ["Princess", "Superhero", "Spider-Man", "Batman", "Mummy", "Frankenstein", "Werewolf", "Clown", "Devil", "Angel", "Cat", "Ninja"],
+        "rare_catch": ["Dracula", "Pumpkin", "Wednesday Addams", "Harley Quinn", "Joker", "Elsa", "Fairy", "Cowboy", "Firefighter", "Doctor", "Dinosaur", "Minion", "Ghostface", "Michael Myers", "Jason", "Freddy Krueger", "Pennywise", "Grim Reaper"],
+        "deep_cut": ["Bob Ross", "Where's Waldo", "Sexy Nurse", "Toga", "Hot Dog", "Banana", "Shark", "Unicorn", "Astronaut", "Mermaid", "Scarecrow", "Barbie", "Beetlejuice", "Chucky", "Squid Game Guard", "Ken", "Pikachu", "Sanderson Sisters"]
+      },
+      "aliases": {
+        "Frankenstein": ["Frankenstein's Monster"],
+        "Devil": ["Demon"],
+        "Ghostface": ["Scream"],
+        "Jason": ["Jason Voorhees"],
+        "Where's Waldo": ["Waldo", "Wally"]
+      }
+    },
+    {
+      "slug": "famous-duo",
+      "text": "Name a famous duo or pair (give one or both names)",
+      "difficulty": 2,
+      "gem": "Penn & Teller",
+      "redHerrings": ["Batman and Robin"],
+      "tiers": {
+        "plankton": ["Tom and Jerry", "Romeo and Juliet", "Bonnie and Clyde", "Mario and Luigi", "Sherlock Holmes and Watson"],
+        "shoal": ["Laurel and Hardy", "Simon and Garfunkel", "Thelma and Louise", "Ben and Jerry", "Bert and Ernie", "Timon and Pumbaa", "Lilo and Stitch", "Jay and Silent Bob", "Key and Peele", "Rick and Morty", "SpongeBob and Patrick", "Woody and Buzz"],
+        "rare_catch": ["Abbott and Costello", "Cheech and Chong", "Hall and Oates", "Sonny and Cher", "Lewis and Clark", "Wallace and Gromit", "Calvin and Hobbes", "Beavis and Butt-Head", "Pinky and the Brain", "Ren and Stimpy", "Phineas and Ferb", "Bill and Ted", "Wayne and Garth", "Mulder and Scully", "Starsky and Hutch", "Siegfried and Roy", "Lennon and McCartney", "Daft Punk"],
+        "deep_cut": ["Gilbert and Sullivan", "Rodgers and Hammerstein", "Lerner and Loewe", "Lewis and Martin", "Burns and Allen", "Rowan and Martin", "Smothers Brothers", "Marty and Doc", "Frodo and Sam", "Holmes and Moriarty", "Antony and Cleopatra", "Tristan and Isolde", "Lancelot and Guinevere", "Castor and Pollux", "Romulus and Remus", "Wright Brothers", "Watson and Crick", "Hewlett and Packard"]
+      },
+      "aliases": {
+        "Batman and Robin": ["Batman", "Robin"],
+        "Tom and Jerry": ["Tom", "Jerry"],
+        "Bonnie and Clyde": ["Bonnie", "Clyde"],
+        "Mario and Luigi": ["Mario", "Luigi"],
+        "Sherlock Holmes and Watson": ["Sherlock Holmes", "Holmes and Watson", "Watson"],
+        "Romeo and Juliet": ["Romeo", "Juliet"],
+        "Bert and Ernie": ["Bert", "Ernie"],
+        "Timon and Pumbaa": ["Timon", "Pumbaa"],
+        "Lilo and Stitch": ["Lilo", "Stitch"],
+        "Rick and Morty": ["Rick", "Morty"],
+        "Wallace and Gromit": ["Wallace", "Gromit"],
+        "Calvin and Hobbes": ["Calvin", "Hobbes"],
+        "Mulder and Scully": ["Mulder", "Scully"],
+        "Penn & Teller": ["Penn", "Teller"],
+        "Marty and Doc": ["Marty McFly", "Doc Brown"],
+        "Frodo and Sam": ["Frodo", "Samwise"]
+      }
+    },
+    {
+      "slug": "famous-robot",
+      "text": "Name a famous robot or AI",
+      "difficulty": 2,
+      "gem": "Robby the Robot",
+      "redHerrings": ["R2-D2"],
+      "tiers": {
+        "plankton": ["WALL-E", "C-3PO", "Terminator", "Optimus Prime", "Siri"],
+        "shoal": ["HAL 9000", "Bender", "Baymax", "Data", "Alexa", "Iron Giant", "BB-8", "Ultron", "Johnny 5", "Megatron", "Bumblebee", "ChatGPT"],
+        "rare_catch": ["EVE", "Rosie", "Marvin", "Robocop", "Vision", "JARVIS", "Sonny", "Roomba", "ASIMO", "Sophia", "K-2SO", "Chappie", "Ava", "Samantha", "Skynet", "GLaDOS", "Mega Man", "Astro Boy"],
+        "deep_cut": ["Gort", "Maria", "Tik-Tok", "Twiki", "K-9", "Daleks", "Cylons", "Bishop", "Ash", "Dolores", "Mother", "Mechagodzilla", "Gigolo Joe", "David", "Kryten", "Huey, Dewey and Louie", "Deep Blue", "Watson"]
+      },
+      "aliases": {
+        "C-3PO": ["Threepio"],
+        "R2-D2": ["Artoo"],
+        "Terminator": ["T-800"],
+        "HAL 9000": ["HAL"],
+        "Johnny 5": ["Number 5"],
+        "Rosie": ["Rosie the Robot", "Rosey"],
+        "Marvin": ["Marvin the Paranoid Android"]
+      }
+    },
+    {
+      "slug": "famous-wizard-witch",
+      "text": "Name a famous wizard, witch or sorcerer",
+      "difficulty": 2,
+      "gem": "Prospero",
+      "redHerrings": ["Harry Potter"],
+      "tiers": {
+        "plankton": ["Gandalf", "Merlin", "Dumbledore", "Hermione Granger", "Voldemort"],
+        "shoal": ["Doctor Strange", "Saruman", "Wicked Witch of the West", "Glinda", "Elphaba", "Sabrina", "Maleficent", "Ursula", "Jafar", "Yen Sid", "Snape", "Scarlet Witch"],
+        "rare_catch": ["Rincewind", "Harry Dresden", "Howl", "Yennefer", "Triss Merigold", "Morgan le Fay", "Circe", "Baba Yaga", "Willow Rosenberg", "Piper Halliwell", "Samantha Stephens", "The Sanderson Sisters", "Kiki", "Mildred Hubble", "Nimue", "Radagast", "Zatanna", "Raven"],
+        "deep_cut": ["Ged", "Elminster", "Raistlin", "Allanon", "Belgarath", "Pug", "Kvothe", "Quentin Coldwater", "Jonathan Strange", "Mr Norrell", "Medea", "Hecate", "Agnes Nutter", "Granny Weatherwax", "Tim the Enchanter", "Mad Madam Mim", "Tia Dalma", "Shazam"]
+      },
+      "aliases": {
+        "Dumbledore": ["Albus Dumbledore"],
+        "Hermione Granger": ["Hermione"],
+        "Voldemort": ["Lord Voldemort", "Tom Riddle"],
+        "Doctor Strange": ["Dr. Strange", "Stephen Strange"],
+        "Wicked Witch of the West": ["Wicked Witch"],
+        "Elphaba": ["Elphaba Thropp"],
+        "Snape": ["Severus Snape"],
+        "Scarlet Witch": ["Wanda Maximoff", "Wanda"],
+        "Sabrina": ["Sabrina Spellman"]
+      }
+    },
+    {
+      "slug": "superpower",
+      "text": "Name a superpower",
+      "difficulty": 1,
+      "gem": "Technopathy",
+      "redHerrings": ["Flight"],
+      "tiers": {
+        "plankton": ["Invisibility", "Super Strength", "Telekinesis", "Teleportation", "Super Speed"],
+        "shoal": ["Mind Reading", "Time Travel", "X-ray Vision", "Shapeshifting", "Healing", "Immortality", "Laser Eyes", "Invulnerability", "Time Freeze", "Weather Control", "Fire Powers", "Ice Powers"],
+        "rare_catch": ["Telepathy", "Mind Control", "Precognition", "Shrinking", "Growing", "Elasticity", "Wall Crawling", "Spider Sense", "Talking to Animals", "Breathing Underwater", "Super Hearing", "Night Vision", "Force Field", "Electricity", "Magnetism", "Duplication", "Phasing", "Power Absorption"],
+        "deep_cut": ["Probability Manipulation", "Reality Warping", "Necromancy", "Pyrokinesis", "Cryokinesis", "Hydrokinesis", "Aerokinesis", "Astral Projection", "Sonic Scream", "Density Control", "Superhuman Agility", "Omnilingualism", "Photographic Memory", "Plant Control", "Light Manipulation", "Darkness Manipulation", "Portal Creation", "Echolocation"]
+      },
+      "aliases": {
+        "Flight": ["Flying"],
+        "Super Strength": ["Strength"],
+        "Super Speed": ["Speed"],
+        "Mind Reading": ["Read Minds"],
+        "Healing": ["Regeneration", "Healing Factor"],
+        "Laser Eyes": ["Heat Vision"],
+        "Time Freeze": ["Stopping Time", "Freezing Time"],
+        "Talking to Animals": ["Animal Communication"],
+        "Duplication": ["Cloning"],
+        "Phasing": ["Walking Through Walls", "Intangibility"],
+        "Fire Powers": ["Fire"],
+        "Ice Powers": ["Ice"]
+      }
+    },
+    {
+      "slug": "slang-for-money",
+      "text": "Name a slang word for money",
+      "difficulty": 2,
+      "gem": "Simoleons",
+      "redHerrings": ["Cash"],
+      "tiers": {
+        "plankton": ["Bucks", "Dough", "Bread", "Moolah", "Bills"],
+        "shoal": ["Benjamins", "Cheddar", "Bands", "Racks", "Stacks", "Grand", "Dosh", "Quid", "Loot", "Green"],
+        "rare_catch": ["Paper", "Guap", "Scratch", "Clams", "Bones", "Smackers", "Greenbacks", "Dinero", "C-notes", "Ducats", "Fivers", "Tenners", "Wonga", "Bank", "Coin", "Lettuce", "Cabbage", "Funds"],
+        "deep_cut": ["Lolly", "Readies", "Spondulicks", "Shekels", "Bobs", "Pony", "Monkey", "Ton", "Score", "Lucre", "Wampum", "Gelt", "Skrilla", "Cheese", "Chips", "Big Ones", "Dead Presidents", "Fetti"]
+      },
+      "aliases": {
+        "Bucks": ["Buck"],
+        "Benjamins": ["Benji", "Hundreds"],
+        "Grand": ["G", "Thousand"],
+        "Racks": ["Rack"],
+        "Bands": ["Band"]
+      }
+    },
+    {
+      "slug": "car-part",
+      "text": "Name a part of a car",
+      "difficulty": 1,
+      "gem": "Catalytic Converter",
+      "redHerrings": ["Engine"],
+      "tiers": {
+        "plankton": ["Wheel", "Steering Wheel", "Tire", "Brakes", "Seat"],
+        "shoal": ["Windshield", "Battery", "Door", "Mirror", "Headlights", "Hood", "Trunk", "Bumper", "Horn", "Seatbelt", "Exhaust", "Gearbox"],
+        "rare_catch": ["Radiator", "Transmission", "Windshield Wipers", "Airbag", "Dashboard", "Glove Box", "Spark Plug", "Muffler", "Alternator", "Clutch", "Accelerator", "Gas Tank", "Axle", "Fender", "Speedometer", "Spare Tire", "Sunroof", "License Plate"],
+        "deep_cut": ["Carburetor", "Fuel Injector", "Timing Belt", "Crankshaft", "Camshaft", "Piston", "Cylinder Head", "Drive Shaft", "Differential", "Shock Absorber", "Strut", "Tie Rod", "Ball Joint", "Brake Pads", "Rotor", "Hubcap", "Odometer", "Starter Motor"]
+      },
+      "aliases": {
+        "Tire": ["Tyre", "Tires"],
+        "Windshield": ["Windscreen"],
+        "Hood": ["Bonnet"],
+        "Trunk": ["Boot"],
+        "Gearbox": ["Gear Stick", "Gear Shift"],
+        "Accelerator": ["Gas Pedal"],
+        "Gas Tank": ["Fuel Tank", "Petrol Tank"],
+        "Muffler": ["Silencer"],
+        "Fender": ["Wing", "Mudguard"],
+        "License Plate": ["Number Plate"],
+        "Windshield Wipers": ["Wipers"],
+        "Headlights": ["Headlamps"]
+      }
+    }
+  ]
+}

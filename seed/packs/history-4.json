@@ -1,0 +1,231 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "british-prime-minister",
+      "text": "Name a British prime minister",
+      "difficulty": 2,
+      "gem": "Robert Walpole",
+      "redHerrings": ["Winston Churchill"],
+      "tiers": {
+        "plankton": ["Margaret Thatcher", "Tony Blair", "Boris Johnson", "Theresa May", "David Cameron"],
+        "shoal": ["Gordon Brown", "Rishi Sunak", "Liz Truss", "Keir Starmer", "John Major", "Clement Attlee", "Harold Wilson", "Neville Chamberlain", "Benjamin Disraeli"],
+        "rare_catch": ["William Gladstone", "Edward Heath", "James Callaghan", "Harold Macmillan", "Anthony Eden", "Stanley Baldwin", "Ramsay MacDonald", "David Lloyd George", "William Pitt the Younger", "Alec Douglas-Home", "Herbert Asquith", "Robert Peel", "Lord Palmerston", "Duke of Wellington", "Lord Melbourne", "Arthur Balfour", "Lord Salisbury"],
+        "deep_cut": ["William Pitt the Elder", "Lord North", "Spencer Perceval", "Lord Liverpool", "George Canning", "Earl Grey", "Lord John Russell", "Lord Derby", "Lord Aberdeen", "Lord Rosebery", "Henry Campbell-Bannerman", "Bonar Law", "Henry Pelham", "Lord Bute", "George Grenville", "Lord Rockingham", "Duke of Grafton", "Lord Goderich"]
+      },
+      "aliases": {
+        "Margaret Thatcher": ["Thatcher"],
+        "Winston Churchill": ["Churchill"],
+        "Duke of Wellington": ["Wellington", "Arthur Wellesley"],
+        "Lord Palmerston": ["Palmerston", "Henry John Temple"],
+        "Lord Melbourne": ["William Lamb"],
+        "Lord Salisbury": ["Robert Gascoyne-Cecil"],
+        "William Pitt the Younger": ["Pitt the Younger"],
+        "William Pitt the Elder": ["Pitt the Elder"],
+        "Earl Grey": ["Charles Grey"]
+      }
+    },
+    {
+      "slug": "famous-queen",
+      "text": "Name a famous queen from history",
+      "difficulty": 2,
+      "gem": "Nzinga",
+      "redHerrings": ["Cleopatra"],
+      "tiers": {
+        "plankton": ["Elizabeth II", "Queen Victoria", "Elizabeth I", "Marie Antoinette", "Nefertiti"],
+        "shoal": ["Mary, Queen of Scots", "Catherine the Great", "Anne Boleyn", "Isabella of Castile", "Boudica", "Queen Anne", "Mary I", "Catherine of Aragon", "Eleanor of Aquitaine", "Hatshepsut"],
+        "rare_catch": ["Queen Liliuokalani", "Maria Theresa", "Queen of Sheba", "Empress Wu", "Cixi", "Jane Seymour", "Catherine Parr", "Anne of Cleves", "Catherine Howard", "Lady Jane Grey", "Mary II", "Queen Margrethe", "Queen Silvia", "Josephine", "Empress Matilda", "Christina of Sweden", "Queen Mother", "Wilhelmina"],
+        "deep_cut": ["Zenobia", "Tamar of Georgia", "Seondeok of Silla", "Himiko", "Amanirenas", "Ranavalona I", "Rani of Jhansi", "Theodora", "Irene of Athens", "Margaret I of Denmark", "Jadwiga of Poland", "Blanche of Castile", "Berenice", "Artemisia", "Salote Tupou III", "Yaa Asantewaa", "Makeda", "Tomyris"]
+      },
+      "aliases": {
+        "Elizabeth II": ["Queen Elizabeth II", "Queen Elizabeth"],
+        "Elizabeth I": ["Queen Elizabeth I"],
+        "Queen Victoria": ["Victoria"],
+        "Mary, Queen of Scots": ["Mary Stuart"],
+        "Mary I": ["Bloody Mary", "Mary Tudor"],
+        "Boudica": ["Boadicea"],
+        "Isabella of Castile": ["Isabella I", "Queen Isabella"],
+        "Queen Liliuokalani": ["Liliʻuokalani", "Liliuokalani"],
+        "Cixi": ["Empress Dowager Cixi"],
+        "Josephine": ["Empress Joséphine"],
+        "Nzinga": ["Queen Nzinga", "Njinga"],
+        "Queen Mother": ["Queen Elizabeth the Queen Mother"],
+        "Rani of Jhansi": ["Lakshmibai"],
+        "Makeda": ["Queen Makeda"]
+      }
+    },
+    {
+      "slug": "founding-father",
+      "text": "Name a Founding Father of the United States",
+      "difficulty": 2,
+      "gem": "Button Gwinnett",
+      "redHerrings": ["Paul Revere"],
+      "tiers": {
+        "plankton": ["George Washington", "Thomas Jefferson", "Benjamin Franklin", "John Adams", "Alexander Hamilton"],
+        "shoal": ["James Madison", "John Hancock", "John Jay", "Samuel Adams", "James Monroe", "Patrick Henry", "Thomas Paine", "Aaron Burr"],
+        "rare_catch": ["Gouverneur Morris", "Roger Sherman", "John Marshall", "Benjamin Rush", "George Mason", "Robert Morris", "Richard Henry Lee", "John Dickinson", "Elbridge Gerry", "Charles Carroll", "Henry Knox", "Nathanael Greene", "Marquis de Lafayette", "Edmund Randolph", "Caesar Rodney", "Charles Pinckney", "James Wilson"],
+        "deep_cut": ["Stephen Hopkins", "Lyman Hall", "George Wythe", "Francis Hopkinson", "Thomas McKean", "Oliver Wolcott", "Josiah Bartlett", "Robert Treat Paine", "John Witherspoon", "Philip Livingston", "William Paca", "Thomas Heyward Jr.", "Arthur Middleton", "Carter Braxton", "Abraham Clark", "Rufus King", "William Few", "Haym Salomon"]
+      },
+      "aliases": {
+        "Marquis de Lafayette": ["Lafayette"],
+        "Charles Carroll": ["Charles Carroll of Carrollton"]
+      }
+    },
+    {
+      "slug": "egyptian-god",
+      "text": "Name an ancient Egyptian god or goddess",
+      "difficulty": 2,
+      "gem": "Taweret",
+      "redHerrings": ["Anubis"],
+      "tiers": {
+        "plankton": ["Ra", "Osiris", "Isis", "Horus", "Set"],
+        "shoal": ["Thoth", "Bastet", "Hathor", "Sekhmet", "Amun", "Ptah", "Nut", "Sobek"],
+        "rare_catch": ["Geb", "Shu", "Tefnut", "Nephthys", "Khnum", "Maat", "Apep", "Bes", "Khonsu", "Mut", "Aten", "Atum", "Khepri", "Hapi", "Neith", "Amun-Ra", "Serqet", "Wadjet"],
+        "deep_cut": ["Nekhbet", "Montu", "Min", "Anuket", "Satet", "Heqet", "Meretseger", "Ammit", "Wepwawet", "Imhotep", "Seshat", "Renenutet", "Mafdet", "Babi", "Hapy", "Heka", "Nefertem", "Aker"]
+      },
+      "aliases": {
+        "Ra": ["Re"],
+        "Set": ["Seth"],
+        "Thoth": ["Djehuty"],
+        "Bastet": ["Bast"],
+        "Amun": ["Amon"],
+        "Apep": ["Apophis"],
+        "Serqet": ["Selket"]
+      }
+    },
+    {
+      "slug": "norse-mythology",
+      "text": "Name a figure from Norse mythology",
+      "difficulty": 2,
+      "gem": "Ratatoskr",
+      "redHerrings": ["Thor"],
+      "tiers": {
+        "plankton": ["Odin", "Loki", "Freya", "Valkyries", "Frigg"],
+        "shoal": ["Baldur", "Heimdall", "Tyr", "Fenrir", "Jörmungandr", "Hel", "Sleipnir", "Ymir", "Yggdrasil"],
+        "rare_catch": ["Freyr", "Njord", "Sif", "Bragi", "Idun", "Vidar", "Vali", "Skadi", "Surtr", "Hugin and Munin", "Mjölnir", "Ragnarök", "Valhalla", "Asgard", "Fafnir", "Sigurd", "Hodr", "Mimir"],
+        "deep_cut": ["Nidhogg", "Garmr", "Hati", "Sköll", "Ullr", "Forseti", "Eir", "Gefjon", "Sigyn", "Angrboda", "Narfi", "Ran", "Aegir", "Kvasir", "Hrungnir", "Thrym", "Utgard-Loki", "Audhumla"]
+      },
+      "aliases": {
+        "Freya": ["Freyja"],
+        "Baldur": ["Balder", "Baldr"],
+        "Jörmungandr": ["Midgard Serpent", "World Serpent"],
+        "Valkyries": ["Valkyrie"],
+        "Hel": ["Hela"],
+        "Hugin and Munin": ["Huginn", "Muninn"],
+        "Nidhogg": ["Níðhöggr"],
+        "Hodr": ["Hod"],
+        "Njord": ["Njörðr"]
+      }
+    },
+    {
+      "slug": "roman-god",
+      "text": "Name a Roman god or goddess",
+      "difficulty": 2,
+      "gem": "Janus",
+      "redHerrings": ["Cupid"],
+      "tiers": {
+        "plankton": ["Jupiter", "Mars", "Venus", "Neptune", "Mercury"],
+        "shoal": ["Pluto", "Juno", "Minerva", "Apollo", "Diana", "Bacchus", "Vulcan", "Saturn"],
+        "rare_catch": ["Ceres", "Vesta", "Aurora", "Fortuna", "Faunus", "Uranus", "Terra", "Luna", "Sol", "Victoria", "Bellona", "Proserpina", "Flora", "Pomona", "Somnus", "Mors", "Fama", "Discordia"],
+        "deep_cut": ["Quirinus", "Lares", "Penates", "Terminus", "Portunus", "Vertumnus", "Libitina", "Orcus", "Dis Pater", "Ops", "Liber", "Libera", "Sancus", "Robigus", "Carmenta", "Egeria", "Laverna", "Mithras"]
+      },
+      "aliases": {
+        "Pluto": ["Dis"],
+        "Proserpina": ["Proserpine"],
+        "Sol": ["Sol Invictus"],
+        "Terra": ["Tellus"]
+      }
+    },
+    {
+      "slug": "revolution",
+      "text": "Name a revolution from history",
+      "difficulty": 2,
+      "gem": "Haitian Revolution",
+      "redHerrings": ["Industrial Revolution"],
+      "tiers": {
+        "plankton": ["French Revolution", "American Revolution", "Russian Revolution", "Cuban Revolution", "Chinese Revolution"],
+        "shoal": ["Glorious Revolution", "Mexican Revolution", "Iranian Revolution", "Cultural Revolution", "Arab Spring", "Velvet Revolution", "Scientific Revolution", "Agricultural Revolution", "Digital Revolution"],
+        "rare_catch": ["October Revolution", "February Revolution", "Revolutions of 1848", "July Revolution", "Hungarian Revolution", "Orange Revolution", "Rose Revolution", "Carnation Revolution", "Xinhai Revolution", "Egyptian Revolution", "Tunisian Revolution", "Euromaidan", "Sexual Revolution", "Green Revolution", "Neolithic Revolution", "Meiji Restoration", "Sandinista Revolution", "Quiet Revolution"],
+        "deep_cut": ["Singing Revolution", "Saffron Revolution", "Cedar Revolution", "Tulip Revolution", "Bulldozer Revolution", "People Power Revolution", "Young Turk Revolution", "Mexican War of Independence", "Texas Revolution", "Belgian Revolution", "Greek War of Independence", "Taiping Rebellion", "Zanzibar Revolution", "Bolivarian Revolution", "Jasmine Revolution", "Bloodless Revolution", "Iranian Constitutional Revolution"]
+      },
+      "aliases": {
+        "American Revolution": ["American Revolutionary War", "War of Independence"],
+        "Russian Revolution": ["Bolshevik Revolution"],
+        "Chinese Revolution": ["Chinese Communist Revolution"],
+        "Iranian Revolution": ["Islamic Revolution"],
+        "Carnation Revolution": ["25 April Revolution"],
+        "Xinhai Revolution": ["1911 Revolution"],
+        "Euromaidan": ["Revolution of Dignity"],
+        "People Power Revolution": ["EDSA Revolution"]
+      }
+    },
+    {
+      "slug": "royal-dynasty",
+      "text": "Name a royal house or dynasty",
+      "difficulty": 3,
+      "gem": "Plantagenet",
+      "redHerrings": ["Tudor"],
+      "tiers": {
+        "plankton": ["Windsor", "Romanov", "Habsburg", "Ming", "Bourbon"],
+        "shoal": ["Stuart", "Medici", "Qing", "Han", "Tang", "Ottoman", "Mughal", "Hanover", "York", "Lancaster"],
+        "rare_catch": ["Capetian", "Valois", "Carolingian", "Merovingian", "Hohenzollern", "Bonaparte", "Song", "Yuan", "Zhou", "Qin", "Ptolemaic", "Julio-Claudian", "Borgia", "Sforza", "Savoy", "Orange-Nassau", "Saxe-Coburg and Gotha", "Grimaldi"],
+        "deep_cut": ["Wittelsbach", "Wettin", "Jagiellonian", "Piast", "Árpád", "Rurik", "Oldenburg", "Vasa", "Bernadotte", "Glücksburg", "Braganza", "Trastámara", "Abbasid", "Umayyad", "Fatimid", "Safavid", "Joseon", "Tokugawa"]
+      },
+      "aliases": {
+        "Windsor": ["House of Windsor"],
+        "Romanov": ["House of Romanov", "Romanovs"],
+        "Habsburg": ["Hapsburg", "House of Habsburg"],
+        "Ming": ["Ming dynasty"],
+        "Bourbon": ["House of Bourbon"],
+        "Tudor": ["Tudors", "House of Tudor"],
+        "Stuart": ["Stewart", "House of Stuart"],
+        "Qing": ["Qing dynasty"],
+        "Han": ["Han dynasty"],
+        "Tang": ["Tang dynasty"],
+        "Plantagenet": ["Plantagenets", "Angevin"],
+        "Medici": ["House of Medici"],
+        "Tokugawa": ["Tokugawa shogunate"]
+      }
+    },
+    {
+      "slug": "historical-era",
+      "text": "Name a historical era or period",
+      "difficulty": 2,
+      "gem": "Belle Époque",
+      "redHerrings": ["Middle Ages"],
+      "tiers": {
+        "plankton": ["Stone Age", "Bronze Age", "Iron Age", "Renaissance", "Victorian era"],
+        "shoal": ["Dark Ages", "Ice Age", "Industrial Revolution", "Cold War", "Roaring Twenties", "Great Depression", "Enlightenment", "Medieval period", "Jurassic"],
+        "rare_catch": ["Elizabethan era", "Tudor period", "Georgian era", "Edwardian era", "Regency era", "Gilded Age", "Progressive Era", "Reconstruction", "Prohibition", "Baroque", "Classical antiquity", "Late antiquity", "Age of Exploration", "Age of Discovery", "Space Age", "Information Age", "Jazz Age", "Neolithic"],
+        "deep_cut": ["Paleolithic", "Mesolithic", "Chalcolithic", "Hellenistic period", "Archaic period", "Migration Period", "Carolingian Renaissance", "Interwar period", "Edo period", "Meiji era", "Heian period", "Sengoku period", "Warring States period", "Spring and Autumn period", "Pax Romana", "Long Peace", "Fin de siècle", "Antebellum"]
+      },
+      "aliases": {
+        "Victorian era": ["Victorian"],
+        "Middle Ages": ["Medieval"],
+        "Medieval period": ["Medieval times"],
+        "Enlightenment": ["Age of Enlightenment", "Age of Reason"]
+      }
+    },
+    {
+      "slug": "civil-rights-figure",
+      "text": "Name a civil rights or social justice figure",
+      "difficulty": 2,
+      "gem": "Bayard Rustin",
+      "redHerrings": ["Martin Luther King Jr."],
+      "tiers": {
+        "plankton": ["Rosa Parks", "Malcolm X", "Nelson Mandela", "Harriet Tubman", "Frederick Douglass"],
+        "shoal": ["John Lewis", "Gandhi", "Susan B. Anthony", "Sojourner Truth", "Cesar Chavez", "Harvey Milk", "Thurgood Marshall", "Medgar Evers", "W.E.B. Du Bois"],
+        "rare_catch": ["Booker T. Washington", "Ruby Bridges", "Coretta Scott King", "Angela Davis", "Fannie Lou Hamer", "Ida B. Wells", "Elizabeth Cady Stanton", "Emmeline Pankhurst", "Dolores Huerta", "Stokely Carmichael", "Jesse Jackson", "Desmond Tutu", "Gloria Steinem", "Marsha P. Johnson", "Claudette Colvin", "Ralph Abernathy", "Mary McLeod Bethune", "Huey Newton"],
+        "deep_cut": ["Ella Baker", "A. Philip Randolph", "Diane Nash", "James Farmer", "Fred Shuttlesworth", "Septima Clark", "Daisy Bates", "Dorothy Height", "Pauli Murray", "Fred Korematsu", "Yuri Kochiyama", "Sylvia Rivera", "Steve Biko", "Albert Luthuli", "B.R. Ambedkar", "Aung San Suu Kyi", "Wangari Maathai", "Rigoberta Menchú"]
+      },
+      "aliases": {
+        "Martin Luther King Jr.": ["MLK", "Martin Luther King"],
+        "Gandhi": ["Mahatma Gandhi", "Mohandas Gandhi"],
+        "W.E.B. Du Bois": ["Du Bois"],
+        "B.R. Ambedkar": ["Ambedkar"],
+        "Stokely Carmichael": ["Kwame Ture"]
+      }
+    }
+  ]
+}

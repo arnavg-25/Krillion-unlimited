@@ -1,0 +1,211 @@
+{
+  "$schema": "../schema.json",
+  "pack": "video-games",
+  "prompts": [
+    {
+      "slug": "open-world-game",
+      "text": "Name an open-world video game",
+      "difficulty": 1,
+      "gem": "Shenmue",
+      "redHerrings": ["Grand Theft Auto V"],
+      "tiers": {
+        "plankton": ["Red Dead Redemption 2", "The Legend of Zelda: Breath of the Wild", "Skyrim", "Minecraft", "Elden Ring"],
+        "shoal": ["The Witcher 3", "Cyberpunk 2077", "Fallout 4", "Ghost of Tsushima", "Horizon Zero Dawn", "Spider-Man", "Assassin's Creed", "Far Cry", "Tears of the Kingdom", "Hogwarts Legacy", "No Man's Sky", "Starfield"],
+        "rare_catch": ["Just Cause", "Saints Row", "Watch Dogs", "Sleeping Dogs", "Mafia", "L.A. Noire", "Days Gone", "Infamous", "Prototype", "Crackdown", "Batman: Arkham City", "Middle-earth: Shadow of Mordor", "Dying Light", "Death Stranding", "Mad Max", "Fallout: New Vegas", "Oblivion", "Genshin Impact"],
+        "deep_cut": ["Morrowind", "Gothic", "Risen", "Outward", "Kenshi", "Dragon's Dogma", "Xenoblade Chronicles", "Elite", "Mercenaries", "Bully", "Scarface: The World Is Yours", "The Simpsons: Hit & Run", "Spider-Man 2 (2004)", "The Saboteur", "Mount & Blade", "Kingdom Come: Deliverance", "Sunset Overdrive", "Tchia"]
+      },
+      "aliases": {
+        "Grand Theft Auto V": ["GTA V", "GTA 5", "GTA", "Grand Theft Auto"],
+        "Red Dead Redemption 2": ["RDR2", "Red Dead Redemption", "Red Dead"],
+        "The Legend of Zelda: Breath of the Wild": ["Breath of the Wild", "BOTW"],
+        "Tears of the Kingdom": ["TOTK", "Zelda: Tears of the Kingdom"],
+        "Skyrim": ["The Elder Scrolls V: Skyrim"],
+        "The Witcher 3": ["The Witcher"],
+        "Spider-Man": ["Marvel's Spider-Man"],
+        "Batman: Arkham City": ["Arkham City"],
+        "Middle-earth: Shadow of Mordor": ["Shadow of Mordor"]
+      }
+    },
+    {
+      "slug": "mmo-online-game",
+      "text": "Name an online multiplayer game",
+      "difficulty": 1,
+      "gem": "RuneScape",
+      "redHerrings": ["Fortnite"],
+      "tiers": {
+        "plankton": ["World of Warcraft", "League of Legends", "Roblox", "Among Us", "Call of Duty: Warzone"],
+        "shoal": ["Apex Legends", "Valorant", "Counter-Strike", "Overwatch", "Dota 2", "Rocket League", "PUBG", "Destiny", "Final Fantasy XIV", "Rainbow Six Siege", "Fall Guys", "Team Fortress 2"],
+        "rare_catch": ["Sea of Thieves", "Rust", "DayZ", "Elder Scrolls Online", "Guild Wars 2", "EVE Online", "Lost Ark", "Black Desert", "Club Penguin", "Neopets", "Habbo", "Second Life", "Toontown", "MapleStory", "Smite", "Paladins", "Dead by Daylight", "Lethal Company"],
+        "deep_cut": ["Ultima Online", "EverQuest", "Star Wars Galaxies", "Asheron's Call", "Dark Age of Camelot", "Lineage", "City of Heroes", "Anarchy Online", "Tibia", "Wizard101", "Poptropica", "Free Realms", "Phantasy Star Online", "Diablo II", "Ragnarok Online", "Albion Online", "Path of Exile", "Warframe"]
+      },
+      "aliases": {
+        "World of Warcraft": ["WoW"],
+        "League of Legends": ["League", "LoL"],
+        "Call of Duty: Warzone": ["Warzone", "Call of Duty", "COD"],
+        "Counter-Strike": ["CS:GO", "CS2"],
+        "PUBG": ["PlayerUnknown's Battlegrounds"],
+        "Final Fantasy XIV": ["FFXIV", "FF14"],
+        "Rainbow Six Siege": ["Rainbow Six", "R6"],
+        "Team Fortress 2": ["TF2"],
+        "RuneScape": ["Old School RuneScape", "OSRS"]
+      }
+    },
+    {
+      "slug": "platformer-game",
+      "text": "Name a platformer video game",
+      "difficulty": 2,
+      "gem": "Celeste",
+      "redHerrings": ["Super Mario Bros."],
+      "tiers": {
+        "plankton": ["Sonic the Hedgehog", "Crash Bandicoot", "Donkey Kong Country", "Super Mario 64", "Mega Man"],
+        "shoal": ["Spyro", "Rayman", "Kirby", "Super Mario Odyssey", "Banjo-Kazooie", "Ratchet & Clank", "Jak and Daxter", "Hollow Knight", "Super Meat Boy", "Cuphead", "Little Big Planet", "Castlevania"],
+        "rare_catch": ["Ori and the Blind Forest", "Shovel Knight", "Super Mario Galaxy", "Super Mario World", "Yoshi's Island", "Sly Cooper", "Psychonauts", "A Hat in Time", "Limbo", "Inside", "Braid", "Fez", "Spelunky", "Metroid", "Prince of Persia", "Astro Bot", "It Takes Two", "Super Mario Bros. Wonder"],
+        "deep_cut": ["Earthworm Jim", "Aladdin", "Pitfall!", "Ghosts 'n Goblins", "Adventure Island", "Bubsy", "Gex", "Croc", "Conker's Bad Fur Day", "Kao the Kangaroo", "Klonoa", "Ape Escape", "Glover", "Tomba!", "Mischief Makers", "Wario Land", "Yooka-Laylee", "Rain World", "N++", "VVVVVV"]
+      },
+      "aliases": {
+        "Super Mario Bros.": ["Mario", "Super Mario"],
+        "Sonic the Hedgehog": ["Sonic"],
+        "Ori and the Blind Forest": ["Ori"],
+        "Super Mario World": ["SMW"]
+      }
+    },
+    {
+      "slug": "puzzle-game",
+      "text": "Name a puzzle video game",
+      "difficulty": 2,
+      "gem": "The Witness",
+      "redHerrings": ["Tetris"],
+      "tiers": {
+        "plankton": ["Candy Crush", "Portal", "Bejeweled", "Wordle", "2048"],
+        "shoal": ["Dr. Mario", "Puyo Puyo", "Lemmings", "Professor Layton", "Monument Valley", "Cut the Rope", "Angry Birds", "Minesweeper", "Sudoku", "Myst", "Puzzle Bobble", "Threes"],
+        "rare_catch": ["Human Resource Machine", "The Talos Principle", "Baba Is You", "Return of the Obra Dinn", "Captain Toad: Treasure Tracker", "World of Goo", "Braid", "Antichamber", "Catherine", "Zuma", "Peggle", "Snakebird", "The Room", "Unpacking", "Lumines", "Hexic", "Meteos", "Picross"],
+        "deep_cut": ["Puzzle Quest", "Chu Chu Rocket", "Kula World", "Intelligent Qube", "Adventures of Lolo", "Kwirk", "Sokoban", "Columns", "Klax", "Pipe Dream", "Pushmo", "Fez", "Q.U.B.E.", "Superliminal", "Opus Magnum", "SpaceChem", "Patrick's Parabox", "Stephen's Sausage Roll"]
+      },
+      "aliases": {
+        "Candy Crush": ["Candy Crush Saga"],
+        "Puzzle Bobble": ["Bust-a-Move"],
+        "Puyo Puyo": ["Dr. Robotnik's Mean Bean Machine"],
+        "Professor Layton": ["Professor Layton and the Curious Village"],
+        "Picross": ["Nonograms"]
+      }
+    },
+    {
+      "slug": "gaming-streamer",
+      "text": "Name a gaming YouTuber or streamer",
+      "difficulty": 2,
+      "gem": "Dunkey",
+      "redHerrings": ["PewDiePie"],
+      "tiers": {
+        "plankton": ["Ninja", "MrBeast", "Markiplier", "xQc", "Dream"],
+        "shoal": ["Jacksepticeye", "Pokimane", "Kai Cenat", "IShowSpeed", "DanTDM", "Shroud", "TommyInnit", "Technoblade", "Dr Disrespect", "Valkyrae", "Sykkuno", "Corpse Husband"],
+        "rare_catch": ["Asmongold", "Ludwig", "MoistCr1TiKaL", "Tfue", "TimTheTatman", "CouRage", "Summit1g", "Lirik", "Sodapoppin", "GeorgeNotFound", "Sapnap", "Ranboo", "Quackity", "Hasan Piker", "Mizkif", "Jynxzi", "Caseoh", "Game Theorists"],
+        "deep_cut": ["Angry Video Game Nerd", "TotalBiscuit", "Yahtzee Croshaw", "Jerma985", "Vinesauce", "Northernlion", "Day9", "Grand POOBear", "Smosh Games", "Game Grumps", "Achievement Hunter", "Yogscast", "Captainsparklez", "Stampy", "SSundee", "Muselk", "VanossGaming", "H2ODelirious"]
+      },
+      "aliases": {
+        "PewDiePie": ["Felix Kjellberg", "Pewds"],
+        "MrBeast": ["Jimmy Donaldson"],
+        "MoistCr1TiKaL": ["Penguinz0", "Charlie", "Cr1TiKaL"],
+        "IShowSpeed": ["Speed"],
+        "Dr Disrespect": ["Doc"],
+        "Angry Video Game Nerd": ["AVGN", "James Rolfe"],
+        "Game Theorists": ["MatPat", "Game Theory"],
+        "Dunkey": ["videogamedunkey"]
+      }
+    },
+    {
+      "slug": "playstation-game",
+      "text": "Name a PlayStation exclusive game",
+      "difficulty": 2,
+      "gem": "Shadow of the Colossus",
+      "redHerrings": ["God of War"],
+      "tiers": {
+        "plankton": ["The Last of Us", "Uncharted", "Spider-Man", "Ghost of Tsushima", "Horizon Zero Dawn"],
+        "shoal": ["Gran Turismo", "Ratchet & Clank", "Bloodborne", "Crash Bandicoot", "Spyro", "Days Gone", "Little Big Planet", "Sly Cooper", "Jak and Daxter", "Infamous", "Returnal", "Astro Bot"],
+        "rare_catch": ["Killzone", "Resistance", "Twisted Metal", "Ape Escape", "Ico", "The Last Guardian", "Heavy Rain", "Detroit: Become Human", "Until Dawn", "Demon's Souls", "Sackboy: A Big Adventure", "MLB The Show", "Gravity Rush", "Journey", "Flower", "Concrete Genie", "Wipeout", "MediEvil"],
+        "deep_cut": ["Legend of Dragoon", "Dark Cloud", "Rogue Galaxy", "Primal", "Siren", "Tearaway", "Puppeteer", "Knack", "Folklore", "Motorstorm", "Warhawk", "Socom", "Syphon Filter", "Parappa the Rapper", "Vib-Ribbon", "Everybody's Golf", "Jumping Flash!", "Dreams"]
+      },
+      "aliases": {
+        "Spider-Man": ["Marvel's Spider-Man"],
+        "Parappa the Rapper": ["PaRappa"],
+        "Everybody's Golf": ["Hot Shots Golf"]
+      }
+    },
+    {
+      "slug": "xbox-game",
+      "text": "Name an Xbox exclusive game",
+      "difficulty": 2,
+      "gem": "Blinx: The Time Sweeper",
+      "redHerrings": ["Halo"],
+      "tiers": {
+        "plankton": ["Gears of War", "Forza Horizon", "Fable", "Forza Motorsport", "Sea of Thieves"],
+        "shoal": ["Starfield", "State of Decay", "Crackdown", "Banjo-Kazooie: Nuts & Bolts", "Perfect Dark Zero", "Viva Piñata", "Microsoft Flight Simulator", "Alan Wake", "Ori and the Blind Forest", "Kinect Sports"],
+        "rare_catch": ["Quantum Break", "Sunset Overdrive", "Ryse: Son of Rome", "Lost Odyssey", "Blue Dragon", "Dead Rising", "Mass Effect", "Project Gotham Racing", "Jet Set Radio Future", "Halo Wars", "Grounded", "Hi-Fi Rush", "Hellblade", "Pentiment", "Avowed", "Psychonauts 2", "Ninja Gaiden", "Kameo"],
+        "deep_cut": ["Brute Force", "Azurik", "Voodoo Vince", "Mech Assault", "Crimson Skies", "Phantom Dust", "Shadowrun", "Too Human", "Scalebound", "Recore", "Rare Replay", "Lips", "Dead or Alive 3", "Conker: Live & Reloaded", "Steel Battalion", "Otogi", "Jade Empire", "Fuzion Frenzy"]
+      },
+      "aliases": {
+        "Halo": ["Halo: Combat Evolved"],
+        "Hellblade": ["Hellblade: Senua's Sacrifice"]
+      }
+    },
+    {
+      "slug": "party-game",
+      "text": "Name a party or couch co-op video game",
+      "difficulty": 2,
+      "gem": "Bomberman",
+      "redHerrings": ["Mario Party"],
+      "tiers": {
+        "plankton": ["Mario Kart", "Overcooked", "Super Smash Bros.", "Wii Sports", "Just Dance"],
+        "shoal": ["Jackbox Party Pack", "It Takes Two", "Fall Guys", "Among Us", "Guitar Hero", "Rock Band", "Gang Beasts", "Pummel Party", "Rayman Raving Rabbids", "Cuphead", "Wii Party", "Moving Out"],
+        "rare_catch": ["Ultimate Chicken Horse", "Stick Fight", "Towerfall", "Lovers in a Dangerous Spacetime", "Unravel Two", "Heave Ho", "Human: Fall Flat", "Snipperclips", "Super Mario Party Jamboree", "Nintendo Land", "WarioWare", "1-2-Switch", "Sing Star", "Buzz!", "Keep Talking and Nobody Explodes", "Castle Crashers", "Golf With Your Friends", "Crash Bash"],
+        "deep_cut": ["Fuzion Frenzy", "Monkey Ball", "Kirby Air Ride", "Four Swords", "Crystal Chronicles", "Gauntlet", "Teenage Mutant Ninja Turtles: Turtles in Time", "The Simpsons Arcade", "Mario Tennis", "Death Squared", "Spelunky 2", "Duck Game", "Nidhogg", "Samurai Gunn", "Lethal League", "Videoball", "Sportsfriends", "Johann Sebastian Joust"]
+      },
+      "aliases": {
+        "Jackbox Party Pack": ["Jackbox"],
+        "Super Smash Bros.": ["Smash", "Smash Bros"],
+        "Rayman Raving Rabbids": ["Raving Rabbids"],
+        "Monkey Ball": ["Super Monkey Ball"],
+        "Four Swords": ["Zelda: Four Swords"],
+        "Crystal Chronicles": ["Final Fantasy Crystal Chronicles"]
+      }
+    },
+    {
+      "slug": "video-game-sidekick",
+      "text": "Name a video game sidekick or companion",
+      "difficulty": 3,
+      "gem": "Dogmeat",
+      "redHerrings": ["Luigi"],
+      "tiers": {
+        "plankton": ["Tails", "Navi", "Yoshi", "Daxter", "Cortana"],
+        "shoal": ["Diddy Kong", "Clank", "Kazooie", "Ellie", "Atreus", "Alyx Vance", "Elena", "Sully", "Midna", "Toad", "Pikachu", "Wheatley"],
+        "rare_catch": ["Garrus", "Tali", "Liara", "Morrigan", "HK-47", "Bastila", "D-Dog", "Agro", "Trico", "Elizabeth", "Lydia", "Mimir", "Chloe Frazer", "Bentley", "Murray", "Ashley Graham", "Claptrap", "Ghost"],
+        "deep_cut": ["Paarthurnax", "Barbas", "Serana", "Boone", "ED-E", "Companion Cube", "Yorda", "Epona", "Fi", "Tatl", "Ezlo", "King of Red Lions", "Paimon", "Slippy", "Peppy", "Falco", "Roll", "Rush"]
+      },
+      "aliases": {
+        "Tails": ["Miles Prower"],
+        "Kazooie": ["Banjo-Kazooie"],
+        "Elena": ["Elena Fisher"],
+        "Sully": ["Victor Sullivan"],
+        "Rush": ["Rush the dog"]
+      }
+    },
+    {
+      "slug": "overwatch-hero",
+      "text": "Name an Overwatch hero",
+      "difficulty": 3,
+      "gem": "Torbjörn",
+      "redHerrings": ["Tracer"],
+      "tiers": {
+        "plankton": ["Mercy", "Reaper", "Genji", "D.Va", "Widowmaker"],
+        "shoal": ["Reinhardt", "Hanzo", "Soldier: 76", "Lúcio", "Winston", "Ana", "Pharah", "Mei", "Cassidy", "Bastion"],
+        "rare_catch": ["Zarya", "Roadhog", "Junkrat", "Symmetra", "Zenyatta", "Moira", "Sombra", "Doomfist", "Orisa", "Brigitte", "Ashe", "Baptiste", "Sigma", "Echo", "Kiriko", "Junker Queen", "Lifeweaver", "Illari"],
+        "deep_cut": ["Wrecking Ball", "Sojourn", "Ramattra", "Mauga", "Venture", "Juno", "Hazard", "Freja", "Wuyang"]
+      },
+      "aliases": {
+        "D.Va": ["Hana Song"],
+        "Soldier: 76": ["Soldier"],
+        "Cassidy": ["McCree"],
+        "Wrecking Ball": ["Hammond"]
+      }
+    }
+  ]
+}

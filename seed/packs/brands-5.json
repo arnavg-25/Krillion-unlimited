@@ -1,0 +1,193 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "bank-payment-company",
+      "text": "Name a bank or payment company",
+      "difficulty": 2,
+      "gem": "Monzo",
+      "redHerrings": ["PayPal"],
+      "tiers": {
+        "plankton": ["Chase", "Bank of America", "Wells Fargo", "Visa", "Mastercard"],
+        "shoal": ["Citibank", "American Express", "Capital One", "Venmo", "Goldman Sachs", "HSBC", "Barclays", "Discover", "Stripe", "Zelle"],
+        "rare_catch": ["Morgan Stanley", "US Bank", "PNC", "TD Bank", "Santander", "Lloyds", "NatWest", "Deutsche Bank", "BNP Paribas", "UBS", "Credit Suisse", "Cash App", "Apple Pay", "Klarna", "Revolut", "Square", "Ally Bank", "Charles Schwab"],
+        "deep_cut": ["Afterpay", "Affirm", "Chime", "SoFi", "Wise", "Adyen", "Alipay", "WeChat Pay", "Paytm", "Nubank", "Starling", "N26", "ING", "Rabobank", "Mizuho", "ICBC", "Western Union", "Diners Club"]
+      },
+      "aliases": {
+        "Chase": ["JPMorgan Chase", "JP Morgan"],
+        "American Express": ["Amex"],
+        "Citibank": ["Citi"],
+        "Wise": ["TransferWise"],
+        "Square": ["Block"]
+      }
+    },
+    {
+      "slug": "newspaper-magazine",
+      "text": "Name a newspaper or magazine",
+      "difficulty": 2,
+      "gem": "The New Yorker",
+      "redHerrings": ["The New York Times"],
+      "tiers": {
+        "plankton": ["Time", "Vogue", "The Washington Post", "USA Today", "The Wall Street Journal"],
+        "shoal": ["People", "Rolling Stone", "National Geographic", "Forbes", "The Guardian", "Sports Illustrated", "Cosmopolitan", "Playboy", "The Economist", "Vanity Fair"],
+        "rare_catch": ["The Times", "Financial Times", "Los Angeles Times", "Chicago Tribune", "New York Post", "Daily Mail", "The Sun", "Newsweek", "The Atlantic", "Wired", "GQ", "Elle", "Harper's Bazaar", "Esquire", "Reader's Digest", "TV Guide", "Mad", "Teen Vogue"],
+        "deep_cut": ["The Spectator", "Private Eye", "New Statesman", "Le Monde", "Der Spiegel", "Die Zeit", "El País", "Asahi Shimbun", "The Onion", "The Village Voice", "Harper's Magazine", "Mother Jones", "The Nation", "Popular Mechanics", "Scientific American", "Highlights", "Tiger Beat", "Life"]
+      },
+      "aliases": {
+        "The New York Times": ["NYT"],
+        "The Wall Street Journal": ["WSJ"],
+        "Time": ["Time magazine"],
+        "Mad": ["Mad Magazine"]
+      }
+    },
+    {
+      "slug": "phone-brand",
+      "text": "Name a phone brand",
+      "difficulty": 2,
+      "gem": "Nothing",
+      "redHerrings": ["Apple"],
+      "tiers": {
+        "plankton": ["Samsung", "Google Pixel", "Motorola", "Nokia", "BlackBerry"],
+        "shoal": ["Huawei", "Xiaomi", "OnePlus", "LG", "Sony", "HTC", "Oppo", "Vivo"],
+        "rare_catch": ["Realme", "Honor", "ZTE", "Alcatel", "Lenovo", "Asus", "Palm", "Siemens", "Ericsson", "Sony Ericsson", "Kyocera", "Fairphone", "Poco", "Tecno", "Infinix", "Meizu", "Sharp", "Microsoft Lumia"],
+        "deep_cut": ["Doro", "Cat", "Blu", "Essential", "Vertu", "Sagem", "Panasonic", "NEC", "Fujitsu", "Pantech", "Danger Hiptop", "Handspring", "Itel", "Wiko", "Micromax", "Lava", "Coolpad", "Light Phone"]
+      },
+      "aliases": {
+        "Apple": ["iPhone"],
+        "Google Pixel": ["Pixel", "Google"],
+        "Microsoft Lumia": ["Lumia", "Windows Phone"],
+        "Danger Hiptop": ["Sidekick", "T-Mobile Sidekick"],
+        "Handspring": ["Treo"]
+      }
+    },
+    {
+      "slug": "motorcycle-brand",
+      "text": "Name a motorcycle brand",
+      "difficulty": 2,
+      "gem": "Royal Enfield",
+      "redHerrings": ["Harley-Davidson"],
+      "tiers": {
+        "plankton": ["Honda", "Yamaha", "Kawasaki", "Ducati", "Suzuki"],
+        "shoal": ["BMW", "Triumph", "KTM", "Indian", "Vespa", "Aprilia", "MV Agusta"],
+        "rare_catch": ["Moto Guzzi", "Husqvarna", "Norton", "Benelli", "Buell", "Victory", "Can-Am", "Zero", "Piaggio", "Bajaj", "Hero", "TVS", "Husaberg", "Gas Gas", "Beta", "Kymco", "Lambretta"],
+        "deep_cut": ["BSA", "Vincent", "Brough Superior", "Matchless", "AJS", "Velocette", "Bimota", "Cagiva", "Laverda", "Excelsior", "Henderson", "Ural", "Jawa", "CZ", "MZ", "Sherco", "Energica", "LiveWire"]
+      },
+      "aliases": {
+        "Harley-Davidson": ["Harley"],
+        "Indian": ["Indian Motorcycle"]
+      }
+    },
+    {
+      "slug": "denim-brand",
+      "text": "Name a jeans or denim brand",
+      "difficulty": 2,
+      "gem": "Lee",
+      "redHerrings": ["Levi's"],
+      "tiers": {
+        "plankton": ["Wrangler", "Diesel", "Calvin Klein", "Guess", "American Eagle"],
+        "shoal": ["Gap", "Old Navy", "True Religion", "Abercrombie & Fitch", "Hollister", "Tommy Hilfiger", "Lucky Brand", "Pepe Jeans", "G-Star Raw"],
+        "rare_catch": ["7 For All Mankind", "AG Jeans", "Citizens of Humanity", "Paige", "Frame", "Mother", "Hudson", "Joe's Jeans", "Silver Jeans", "Buckle", "Miss Me", "Rock Revival", "Madewell", "Uniqlo", "Zara", "Mavi", "Replay", "Lee Cooper"],
+        "deep_cut": ["Acne Studios", "Nudie Jeans", "A.P.C.", "Evisu", "Edwin", "Momotaro", "Iron Heart", "Naked & Famous", "Rogue Territory", "3sixteen", "Agolde", "Re/Done", "Ksubi", "Rag & Bone", "J Brand", "Fiorucci", "Jordache", "Gloria Vanderbilt"]
+      },
+      "aliases": {
+        "Levi's": ["Levi Strauss"],
+        "Abercrombie & Fitch": ["Abercrombie"],
+        "7 For All Mankind": ["Seven for All Mankind"]
+      }
+    },
+    {
+      "slug": "department-store",
+      "text": "Name a department store",
+      "difficulty": 2,
+      "gem": "Selfridges",
+      "redHerrings": ["Walmart"],
+      "tiers": {
+        "plankton": ["Macy's", "Nordstrom", "Kohl's", "JCPenney", "Target"],
+        "shoal": ["Sears", "Bloomingdale's", "Saks Fifth Avenue", "Neiman Marcus", "Dillard's", "Harrods", "John Lewis", "Marks & Spencer", "Belk"],
+        "rare_catch": ["Lord & Taylor", "Barneys New York", "Bergdorf Goodman", "Debenhams", "House of Fraser", "Liberty", "Harvey Nichols", "Galeries Lafayette", "Printemps", "KaDeWe", "El Corte Inglés", "Hudson's Bay", "Kmart", "Boscov's", "Von Maur", "Mervyn's", "Montgomery Ward", "Marshall Field's"],
+        "deep_cut": ["Wanamaker's", "Gimbels", "Hecht's", "Filene's", "Kaufmann's", "Burdines", "Rich's", "Bon Marché", "La Rinascente", "Isetan", "Takashimaya", "Mitsukoshi", "Lotte Department Store", "David Jones", "Myer", "Woolworths", "BHS", "Fortnum & Mason"]
+      },
+      "aliases": {
+        "JCPenney": ["Penney's"],
+        "Marks & Spencer": ["M&S"],
+        "Bon Marché": ["Le Bon Marché"],
+        "Hudson's Bay": ["The Bay"]
+      }
+    },
+    {
+      "slug": "cleaning-product-brand",
+      "text": "Name a cleaning or household product brand",
+      "difficulty": 2,
+      "gem": "Bar Keepers Friend",
+      "redHerrings": ["Clorox"],
+      "tiers": {
+        "plankton": ["Lysol", "Windex", "Tide", "Dawn", "Mr. Clean"],
+        "shoal": ["Febreze", "Swiffer", "Pledge", "Comet", "Cascade", "Bounty", "Clorox wipes", "OxiClean", "Scrubbing Bubbles", "Glade"],
+        "rare_catch": ["Pine-Sol", "Ajax", "Soft Scrub", "Gain", "Downy", "Arm & Hammer", "Fabuloso", "Method", "Seventh Generation", "Mrs. Meyer's", "Palmolive", "Finish", "Persil", "Purex", "Brillo", "S.O.S", "Drano", "Kaboom"],
+        "deep_cut": ["Zep", "Goo Gone", "Bon Ami", "Murphy Oil Soap", "Old English", "Endust", "Jet-Dry", "Cillit Bang", "Flash", "Domestos", "Fairy", "Mr Muscle", "Vanish", "Zoflora", "Bold", "Ariel", "Ecover", "Shout"]
+      },
+      "aliases": {
+        "Mr. Clean": ["Mister Clean", "Mr Clean Magic Eraser"],
+        "S.O.S": ["SOS pads"]
+      }
+    },
+    {
+      "slug": "toiletry-brand",
+      "text": "Name a shampoo, soap or toiletry brand",
+      "difficulty": 2,
+      "gem": "Dr. Bronner's",
+      "redHerrings": ["Dove"],
+      "tiers": {
+        "plankton": ["Head & Shoulders", "Pantene", "Colgate", "Old Spice", "Axe"],
+        "shoal": ["Crest", "Herbal Essences", "Garnier", "Suave", "Gillette", "Neutrogena", "Nivea", "Irish Spring", "Olay", "Degree"],
+        "rare_catch": ["Aveeno", "CeraVe", "Cetaphil", "Dial", "Ivory", "Secret", "Native", "Burt's Bees", "TRESemmé", "Aussie", "OGX", "Sensodyne", "Listerine", "Q-tips", "Johnson's", "Vaseline", "Eucerin", "Lever 2000"],
+        "deep_cut": ["Palmolive", "Lux", "Imperial Leather", "Radox", "Sure", "Pears", "Neal's Yard", "L'Occitane", "Lush", "The Body Shop", "Molton Brown", "Aesop", "Kiehl's", "Clinique", "Paul Mitchell", "Redken", "Kérastase", "Selsun Blue"]
+      },
+      "aliases": {
+        "Johnson's": ["Johnson & Johnson", "Johnson's Baby"]
+      }
+    },
+    {
+      "slug": "fashion-designer",
+      "text": "Name a fashion designer",
+      "difficulty": 2,
+      "gem": "Elsa Schiaparelli",
+      "redHerrings": ["Coco Chanel"],
+      "tiers": {
+        "plankton": ["Ralph Lauren", "Calvin Klein", "Versace", "Gucci", "Tommy Hilfiger"],
+        "shoal": ["Giorgio Armani", "Christian Dior", "Vera Wang", "Michael Kors", "Marc Jacobs", "Donna Karan", "Tom Ford", "Valentino", "Yves Saint Laurent", "Karl Lagerfeld"],
+        "rare_catch": ["Stella McCartney", "Alexander McQueen", "Vivienne Westwood", "Kate Spade", "Christian Louboutin", "Diane von Fürstenberg", "Oscar de la Renta", "Carolina Herrera", "Hubert de Givenchy", "Jean Paul Gaultier", "Virgil Abloh", "Miuccia Prada", "Donatella Versace", "Betsey Johnson", "Tory Burch", "Manolo Blahnik", "Jimmy Choo", "Stella Jean"],
+        "deep_cut": ["Cristóbal Balenciaga", "Halston", "Issey Miyake", "Rei Kawakubo", "Yohji Yamamoto", "Comme des Garçons", "Martin Margiela", "Helmut Lang", "Azzedine Alaïa", "Pierre Cardin", "Paul Poiret", "Madeleine Vionnet", "Claire McCardell", "Thierry Mugler", "John Galliano", "Phoebe Philo", "Dries Van Noten", "Iris van Herpen"]
+      },
+      "aliases": {
+        "Christian Dior": ["Dior"],
+        "Yves Saint Laurent": ["YSL", "Saint Laurent"],
+        "Giorgio Armani": ["Armani"],
+        "Coco Chanel": ["Chanel"],
+        "Diane von Fürstenberg": ["DVF"],
+        "Hubert de Givenchy": ["Givenchy"],
+        "Cristóbal Balenciaga": ["Balenciaga"],
+        "Thierry Mugler": ["Mugler"],
+        "Martin Margiela": ["Maison Margiela", "Margiela"]
+      }
+    },
+    {
+      "slug": "ice-cream-brand",
+      "text": "Name an ice cream brand or chain",
+      "difficulty": 2,
+      "gem": "Jeni's",
+      "redHerrings": ["Ben & Jerry's"],
+      "tiers": {
+        "plankton": ["Häagen-Dazs", "Baskin-Robbins", "Dairy Queen", "Breyers", "Blue Bell"],
+        "shoal": ["Cold Stone Creamery", "Magnum", "Dreyer's", "Edy's", "Talenti", "Halo Top", "Carvel", "Friendly's", "Tillamook", "Good Humor"],
+        "rare_catch": ["Klondike", "Drumstick", "Popsicle", "Marble Slab", "Bruster's", "Graeter's", "Turkey Hill", "Blue Bunny", "Wall's", "Carte D'Or", "Cornetto", "Mister Softee", "Dippin' Dots", "Rita's", "Culver's", "Kemps", "Hood", "Tip Top"],
+        "deep_cut": ["Salt & Straw", "Van Leeuwen", "Molly Moon's", "McConnell's", "Amy's Ice Creams", "Bi-Rite", "Humphry Slocombe", "Ample Hills", "Morelli's", "Kelly's", "Movenpick", "Grom", "Amorino", "Pidapipo", "Nightingale", "Alden's", "Three Twins", "Lappert's"]
+      },
+      "aliases": {
+        "Baskin-Robbins": ["31 Flavors"],
+        "Dairy Queen": ["DQ"]
+      }
+    }
+  ]
+}

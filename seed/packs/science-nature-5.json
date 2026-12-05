@@ -1,0 +1,203 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "snake",
+      "text": "Name a type of snake",
+      "difficulty": 2,
+      "gem": "Boomslang",
+      "redHerrings": ["Cobra"],
+      "tiers": {
+        "plankton": ["Rattlesnake", "Python", "Anaconda", "King Cobra", "Garter Snake"],
+        "shoal": ["Black Mamba", "Boa Constrictor", "Viper", "Copperhead", "Cottonmouth", "Corn Snake", "Ball Python", "King Snake", "Sea Snake", "Coral Snake", "Adder"],
+        "rare_catch": ["Green Mamba", "Taipan", "Milk Snake", "Rat Snake", "Gopher Snake", "Hognose Snake", "Indigo Snake", "Reticulated Python", "Burmese Python", "Sidewinder", "Bushmaster", "Fer-de-lance", "Puff Adder", "Gaboon Viper", "Krait", "Tree Boa", "Black Racer", "Grass Snake"],
+        "deep_cut": ["Inland Taipan", "Eastern Brown Snake", "Tiger Snake", "Death Adder", "Saw-scaled Viper", "Russell's Viper", "Mojave Rattlesnake", "Eyelash Viper", "Flying Snake", "Egg-eating Snake", "Blind Snake", "Rubber Boa", "Ribbon Snake", "Rainbow Boa", "Emerald Tree Boa", "Vine Snake", "Wolf Snake", "Titanoboa"]
+      },
+      "aliases": {
+        "Boa Constrictor": ["Boa"],
+        "Cottonmouth": ["Water Moccasin"],
+        "Hognose Snake": ["Hognose"]
+      }
+    },
+    {
+      "slug": "shark-ray",
+      "text": "Name a type of shark or ray",
+      "difficulty": 3,
+      "gem": "Goblin Shark",
+      "redHerrings": ["Great White"],
+      "tiers": {
+        "plankton": ["Hammerhead", "Tiger Shark", "Whale Shark", "Bull Shark", "Stingray"],
+        "shoal": ["Mako", "Manta Ray", "Nurse Shark", "Megalodon", "Blue Shark", "Basking Shark", "Lemon Shark", "Reef Shark", "Thresher Shark", "Electric Ray"],
+        "rare_catch": ["Greenland Shark", "Blacktip Shark", "Whitetip Reef Shark", "Oceanic Whitetip", "Sand Tiger", "Bamboo Shark", "Leopard Shark", "Angel Shark", "Dogfish", "Cookiecutter Shark", "Sawfish", "Eagle Ray", "Skate", "Wobbegong", "Porbeagle", "Frilled Shark", "Megamouth", "Zebra Shark"],
+        "deep_cut": ["Bonnethead", "Sixgill Shark", "Sevengill Shark", "Lantern Shark", "Sleeper Shark", "Silky Shark", "Dusky Shark", "Spinner Shark", "Bramble Shark", "Epaulette Shark", "Port Jackson Shark", "Horn Shark", "Swell Shark", "Guitarfish", "Torpedo Ray", "Cownose Ray", "Mobula", "Helicoprion"]
+      },
+      "aliases": {
+        "Great White": ["Great White Shark", "White Shark"],
+        "Hammerhead": ["Hammerhead Shark"],
+        "Mako": ["Mako Shark", "Shortfin Mako"],
+        "Dogfish": ["Spiny Dogfish"],
+        "Sawfish": ["Sawfish Ray"]
+      }
+    },
+    {
+      "slug": "primate",
+      "text": "Name a primate",
+      "difficulty": 2,
+      "gem": "Aye-aye",
+      "redHerrings": ["Monkey"],
+      "tiers": {
+        "plankton": ["Gorilla", "Chimpanzee", "Orangutan", "Human", "Baboon"],
+        "shoal": ["Lemur", "Gibbon", "Bonobo", "Capuchin", "Spider Monkey", "Howler Monkey", "Mandrill", "Macaque", "Marmoset", "Tarsier"],
+        "rare_catch": ["Proboscis Monkey", "Squirrel Monkey", "Tamarin", "Snow Monkey", "Rhesus Monkey", "Colobus", "Langur", "Siamang", "Loris", "Bushbaby", "Golden Snub-nosed Monkey", "Uakari", "Vervet", "Gelada", "Drill", "Night Monkey", "Ring-tailed Lemur", "Golden Lion Tamarin"],
+        "deep_cut": ["Sifaka", "Indri", "Potto", "Saki", "Titi", "Muriqui", "Douc", "Mangabey", "Talapoin", "Guenon", "Patas Monkey", "Barbary Macaque", "Hamadryas Baboon", "Pygmy Marmoset", "Mouse Lemur", "Slow Loris", "Gigantopithecus", "Bornean Orangutan"]
+      },
+      "aliases": {
+        "Chimpanzee": ["Chimp"],
+        "Snow Monkey": ["Japanese Macaque"],
+        "Bushbaby": ["Galago"],
+        "Night Monkey": ["Owl Monkey"],
+        "Human": ["Humans", "People"]
+      }
+    },
+    {
+      "slug": "african-animal",
+      "text": "Name an animal native to Africa",
+      "difficulty": 1,
+      "gem": "Shoebill",
+      "redHerrings": ["Lion"],
+      "tiers": {
+        "plankton": ["Elephant", "Giraffe", "Zebra", "Hippo", "Rhino"],
+        "shoal": ["Cheetah", "Gorilla", "Leopard", "Hyena", "Crocodile", "Chimpanzee", "Ostrich", "Wildebeest", "Gazelle", "Meerkat", "Lemur", "Warthog"],
+        "rare_catch": ["Buffalo", "Antelope", "Baboon", "Flamingo", "Impala", "Jackal", "Mongoose", "Okapi", "Aardvark", "Wild Dog", "Kudu", "Springbok", "Mandrill", "Vulture", "Black Mamba", "Chameleon", "Fennec Fox", "Bonobo"],
+        "deep_cut": ["Pangolin", "Serval", "Caracal", "Aardwolf", "Dik-dik", "Gerenuk", "Bongo", "Sable Antelope", "Oryx", "Eland", "Klipspringer", "Hartebeest", "Secretary Bird", "Marabou Stork", "Honey Badger", "Bat-eared Fox", "Naked Mole-rat", "Fossa", "Hyrax", "Galago"]
+      },
+      "aliases": {
+        "Hippo": ["Hippopotamus"],
+        "Rhino": ["Rhinoceros"],
+        "Wildebeest": ["Gnu"],
+        "Wild Dog": ["African Wild Dog", "Painted Dog"],
+        "Buffalo": ["Cape Buffalo"],
+        "Honey Badger": ["Ratel"]
+      }
+    },
+    {
+      "slug": "australian-animal",
+      "text": "Name an animal native to Australia",
+      "difficulty": 2,
+      "gem": "Thorny Devil",
+      "redHerrings": ["Kangaroo"],
+      "tiers": {
+        "plankton": ["Koala", "Platypus", "Emu", "Wombat", "Kookaburra"],
+        "shoal": ["Tasmanian Devil", "Wallaby", "Dingo", "Echidna", "Quokka", "Saltwater Crocodile", "Cassowary", "Funnel-web Spider", "Box Jellyfish", "Cockatoo", "Possum"],
+        "rare_catch": ["Sugar Glider", "Bilby", "Numbat", "Quoll", "Galah", "Lyrebird", "Frill-necked Lizard", "Bearded Dragon", "Redback Spider", "Taipan", "Tree Kangaroo", "Blue-tongued Skink", "Budgerigar", "Rainbow Lorikeet", "Huntsman Spider", "Dugong", "Flying Fox", "Thylacine"],
+        "deep_cut": ["Bandicoot", "Potoroo", "Bettong", "Pademelon", "Greater Glider", "Kowari", "Dunnart", "Antechinus", "Cuscus", "Bowerbird", "Malleefowl", "Brolga", "Tawny Frogmouth", "Goanna", "Perentie", "Blue-ringed Octopus", "Stonefish", "Gastric-brooding Frog"]
+      },
+      "aliases": {
+        "Tasmanian Devil": ["Taz"],
+        "Thylacine": ["Tasmanian Tiger"],
+        "Saltwater Crocodile": ["Saltie", "Croc"],
+        "Budgerigar": ["Budgie"],
+        "Frill-necked Lizard": ["Frilled Lizard"],
+        "Flying Fox": ["Fruit Bat"]
+      }
+    },
+    {
+      "slug": "farm-animal",
+      "text": "Name a farm animal",
+      "difficulty": 1,
+      "gem": "Guinea Fowl",
+      "redHerrings": ["Cow"],
+      "tiers": {
+        "plankton": ["Pig", "Chicken", "Horse", "Sheep", "Goat"],
+        "shoal": ["Duck", "Donkey", "Turkey", "Rooster", "Goose", "Llama", "Alpaca", "Bull", "Rabbit", "Dog", "Cat"],
+        "rare_catch": ["Mule", "Ox", "Lamb", "Piglet", "Calf", "Hen", "Pony", "Bee", "Sheepdog", "Barn Cat", "Water Buffalo", "Yak", "Camel", "Emu", "Ostrich", "Quail", "Pigeon", "Heifer"],
+        "deep_cut": ["Peacock", "Pheasant", "Partridge", "Bison", "Reindeer", "Mink", "Chinchilla", "Snail", "Catfish", "Tilapia", "Silkworm", "Cricket", "Zebu", "Highland Cow", "Jersey Cow", "Angus", "Barn Owl", "Mouse"]
+      },
+      "aliases": {
+        "Cow": ["Cattle", "Cows"],
+        "Pig": ["Hog", "Swine"],
+        "Chicken": ["Chickens"],
+        "Highland Cow": ["Hairy Coo"]
+      }
+    },
+    {
+      "slug": "branch-of-science",
+      "text": "Name a branch of science",
+      "difficulty": 2,
+      "gem": "Ichthyology",
+      "redHerrings": ["Biology"],
+      "tiers": {
+        "plankton": ["Chemistry", "Physics", "Astronomy", "Geology", "Psychology"],
+        "shoal": ["Botany", "Zoology", "Ecology", "Genetics", "Anatomy", "Neuroscience", "Microbiology", "Meteorology", "Biochemistry", "Astrophysics", "Oceanography", "Paleontology"],
+        "rare_catch": ["Entomology", "Ornithology", "Herpetology", "Mycology", "Virology", "Immunology", "Seismology", "Volcanology", "Quantum Mechanics", "Thermodynamics", "Organic Chemistry", "Cosmology", "Archaeology", "Anthropology", "Sociology", "Pharmacology", "Epidemiology", "Physiology"],
+        "deep_cut": ["Glaciology", "Limnology", "Speleology", "Petrology", "Mineralogy", "Crystallography", "Hydrology", "Pedology", "Dendrology", "Phycology", "Malacology", "Mammalogy", "Primatology", "Ethology", "Histology", "Cytology", "Endocrinology", "Selenology"]
+      },
+      "aliases": {
+        "Quantum Mechanics": ["Quantum Physics"],
+        "Neuroscience": ["Neurology"]
+      }
+    },
+    {
+      "slug": "medical-specialty",
+      "text": "Name a type of doctor or medical specialty",
+      "difficulty": 2,
+      "gem": "Podiatrist",
+      "redHerrings": ["Surgeon"],
+      "tiers": {
+        "plankton": ["Dentist", "Pediatrician", "Dermatologist", "Cardiologist", "Psychiatrist"],
+        "shoal": ["Neurologist", "Orthopedist", "Oncologist", "Optometrist", "Gynecologist", "Anesthesiologist", "Radiologist", "Orthodontist", "General Practitioner", "Obstetrician", "Veterinarian"],
+        "rare_catch": ["Ophthalmologist", "Endocrinologist", "Gastroenterologist", "Urologist", "Nephrologist", "Pulmonologist", "Rheumatologist", "Allergist", "Neurosurgeon", "Plastic Surgeon", "Pathologist", "ENT", "Hematologist", "Chiropractor", "Emergency Physician", "Geriatrician", "Psychologist", "Physical Therapist"],
+        "deep_cut": ["Bariatric Surgeon", "Neonatologist", "Proctologist", "Periodontist", "Endodontist", "Infectious Disease Specialist", "Hepatologist", "Intensivist", "Hospitalist", "Medical Examiner", "Coroner", "Sports Medicine", "Toxicologist", "Audiologist", "Osteopath", "Andrologist", "Phlebotomist", "Epidemiologist"]
+      },
+      "aliases": {
+        "Pediatrician": ["Paediatrician"],
+        "Orthopedist": ["Orthopedic Surgeon", "Orthopaedic surgeon"],
+        "Gynecologist": ["Gynaecologist", "OB-GYN"],
+        "General Practitioner": ["GP", "Family Doctor"],
+        "Veterinarian": ["Vet"],
+        "ENT": ["Otolaryngologist", "Ear nose and throat"],
+        "Anesthesiologist": ["Anaesthetist", "Anesthetist"]
+      }
+    },
+    {
+      "slug": "space-mission",
+      "text": "Name a space mission, probe or rover",
+      "difficulty": 3,
+      "gem": "Sputnik",
+      "redHerrings": ["Apollo 11"],
+      "tiers": {
+        "plankton": ["Voyager", "Hubble", "James Webb", "Curiosity", "Perseverance"],
+        "shoal": ["Apollo 13", "Artemis", "Challenger", "Columbia", "Cassini", "New Horizons", "Mars Pathfinder", "Opportunity", "Spirit", "Juno", "Gemini", "Mercury"],
+        "rare_catch": ["Kepler", "Galileo", "Pioneer", "Viking", "Rosetta", "Philae", "Chandrayaan", "Mangalyaan", "Chang'e", "Tianwen-1", "Ingenuity", "Parker Solar Probe", "OSIRIS-REx", "Hayabusa", "Dawn", "Skylab", "Mir", "Vostok 1"],
+        "deep_cut": ["Luna 2", "Venera", "Mariner 4", "Magellan", "Messenger", "Ulysses", "Giotto", "Stardust", "Deep Impact", "DART", "Lucy", "Psyche", "Europa Clipper", "JUICE", "BepiColombo", "Spitzer", "Gaia", "Explorer 1"]
+      },
+      "aliases": {
+        "James Webb": ["JWST", "James Webb Space Telescope", "Webb"],
+        "Hubble": ["Hubble Space Telescope"],
+        "Artemis": ["Artemis I", "Artemis II"],
+        "Mars Pathfinder": ["Pathfinder", "Sojourner"],
+        "Mangalyaan": ["Mars Orbiter Mission"]
+      }
+    },
+    {
+      "slug": "astronaut",
+      "text": "Name an astronaut or cosmonaut",
+      "difficulty": 2,
+      "gem": "Valentina Tereshkova",
+      "redHerrings": ["Neil Armstrong"],
+      "tiers": {
+        "plankton": ["Buzz Aldrin", "Yuri Gagarin", "Sally Ride", "John Glenn", "Chris Hadfield"],
+        "shoal": ["Alan Shepard", "Michael Collins", "Jim Lovell", "Mae Jemison", "Scott Kelly", "Christa McAuliffe", "Gus Grissom", "Tim Peake", "Kalpana Chawla"],
+        "rare_catch": ["Mark Kelly", "Peggy Whitson", "Christina Koch", "Jessica Meir", "Gene Cernan", "Alexei Leonov", "Ed White", "Roger Chaffee", "Pete Conrad", "Alan Bean", "Fred Haise", "Jack Swigert", "Eileen Collins", "Ellison Onizuka", "Ron McNair", "Judith Resnik", "Rakesh Sharma", "Victor Glover"],
+        "deep_cut": ["Harrison Schmitt", "Edgar Mitchell", "Charlie Duke", "John Young", "David Scott", "James Irwin", "Scott Carpenter", "Wally Schirra", "Gordon Cooper", "Deke Slayton", "Guion Bluford", "Helen Sharman", "Yang Liwei", "Sunita Williams", "Samantha Cristoforetti", "Thomas Pesquet", "Gherman Titov", "Sergei Krikalev"]
+      },
+      "aliases": {
+        "Buzz Aldrin": ["Buzz"],
+        "Gene Cernan": ["Eugene Cernan"],
+        "Pete Conrad": ["Charles Conrad"],
+        "Gus Grissom": ["Virgil Grissom"]
+      }
+    }
+  ]
+}

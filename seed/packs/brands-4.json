@@ -1,0 +1,127 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "watch-brand",
+      "text": "Name a watch brand",
+      "difficulty": 2,
+      "gem": "A. Lange & Söhne",
+      "redHerrings": ["Rolex"],
+      "tiers": {
+        "plankton": ["Omega", "Casio", "Apple Watch", "Fossil", "Timex"],
+        "shoal": ["Seiko", "Tag Heuer", "Cartier", "Patek Philippe", "Swatch", "Citizen", "Audemars Piguet", "Breitling", "G-Shock"],
+        "rare_catch": ["Tissot", "Longines", "Hublot", "Tudor", "IWC", "Panerai", "Garmin", "Michael Kors", "Bulova", "Movado", "Richard Mille", "Vacheron Constantin", "Jaeger-LeCoultre", "Zenith", "Hamilton", "Rado", "Daniel Wellington", "Invicta"],
+        "deep_cut": ["Breguet", "Blancpain", "Grand Seiko", "Nomos", "Oris", "Sinn", "Glashütte Original", "Ulysse Nardin", "Girard-Perregaux", "F.P. Journe", "MB&F", "Chopard", "Piaget", "Baume & Mercier", "Raymond Weil", "Frederique Constant", "Orient", "Shinola"]
+      },
+      "aliases": {
+        "IWC": ["IWC Schaffhausen"],
+        "A. Lange & Söhne": ["Lange"],
+        "Apple Watch": ["Apple"]
+      }
+    },
+    {
+      "slug": "makeup-brand",
+      "text": "Name a makeup or cosmetics brand",
+      "difficulty": 2,
+      "gem": "Pat McGrath Labs",
+      "redHerrings": ["Fenty Beauty"],
+      "tiers": {
+        "plankton": ["MAC", "Maybelline", "L'Oréal", "Revlon", "Clinique"],
+        "shoal": ["Estée Lauder", "NARS", "Urban Decay", "CoverGirl", "Rare Beauty", "e.l.f.", "Benefit", "Too Faced", "Charlotte Tilbury", "Lancôme"],
+        "rare_catch": ["Dior", "Chanel", "NYX", "Smashbox", "Bobbi Brown", "Huda Beauty", "Anastasia Beverly Hills", "Kylie Cosmetics", "Glossier", "Tarte", "Milani", "Rimmel", "Max Factor", "Bourjois", "Sephora Collection", "Morphe", "Laura Mercier", "Shiseido"],
+        "deep_cut": ["Hourglass", "Tom Ford Beauty", "Natasha Denona", "Sisley", "La Mer", "Guerlain", "Givenchy", "Kosas", "Ilia", "Westman Atelier", "Danessa Myricks", "Makeup Forever", "Stila", "Bare Minerals", "Physicians Formula", "Wet n Wild", "Essence", "Catrice"]
+      },
+      "aliases": {
+        "e.l.f.": ["ELF Cosmetics"]
+      }
+    },
+    {
+      "slug": "coffee-chain",
+      "text": "Name a coffee shop chain",
+      "difficulty": 2,
+      "gem": "Peet's Coffee",
+      "redHerrings": ["Starbucks"],
+      "tiers": {
+        "plankton": ["Dunkin'", "Tim Hortons", "Costa Coffee", "Dutch Bros", "Caribou Coffee"],
+        "shoal": ["Pret a Manger", "Caffè Nero", "The Coffee Bean & Tea Leaf", "Blue Bottle", "Tully's", "McCafé", "Krispy Kreme", "Biggby Coffee", "Panera Bread"],
+        "rare_catch": ["Philz Coffee", "Intelligentsia", "Stumptown", "La Colombe", "Gloria Jean's", "Second Cup", "Coffee Republic", "Scooter's Coffee", "Black Rifle Coffee", "Luckin Coffee", "Joe & the Juice", "Blank Street", "Gregorys Coffee", "Seattle's Best", "PJ's Coffee", "Greggs", "Café Coffee Day", "Caffè Ritazza"],
+        "deep_cut": ["Juan Valdez Café", "Tostino", "Cafe Amazon", "% Arabica", "Doutor", "Komeda Coffee", "Ediya Coffee", "Twosome Place", "Paik's Coffee", "Kopi Kenangan", "Gong Cha", "Barista Coffee", "Chock full o'Nuts", "Coffee Beanery", "Ritual Coffee", "Counter Culture", "Verve Coffee", "Joe Coffee"]
+      },
+      "aliases": {
+        "Dunkin'": ["Dunkin' Donuts"],
+        "Tim Hortons": ["Timmies"],
+        "Costa Coffee": ["Costa"],
+        "Dutch Bros": ["Dutch Bros Coffee"],
+        "The Coffee Bean & Tea Leaf": ["Coffee Bean"],
+        "Blue Bottle": ["Blue Bottle Coffee"]
+      }
+    },
+    {
+      "slug": "car-model",
+      "text": "Name a car model (not just the brand)",
+      "difficulty": 2,
+      "gem": "DeLorean DMC-12",
+      "redHerrings": ["Ford Model T"],
+      "tiers": {
+        "plankton": ["Toyota Camry", "Honda Civic", "Ford Mustang", "Toyota Corolla", "Tesla Model 3"],
+        "shoal": ["Ford F-150", "Volkswagen Beetle", "Honda Accord", "Jeep Wrangler", "Chevrolet Corvette", "Toyota Prius", "Chevrolet Camaro", "Dodge Charger", "Tesla Model S", "Mini Cooper"],
+        "rare_catch": ["Porsche 911", "Toyota RAV4", "Honda CR-V", "Subaru Outback", "Nissan Altima", "Hyundai Elantra", "Ford Explorer", "Chevrolet Silverado", "Dodge Challenger", "Volkswagen Golf", "Mazda Miata", "BMW 3 Series", "Ford Focus", "Range Rover", "Toyota Tacoma", "Kia Soul", "Lamborghini Countach", "Ferrari F40"],
+        "deep_cut": ["Citroën 2CV", "Fiat 500", "Volkswagen Type 2", "Pontiac Aztek", "AMC Gremlin", "Ford Pinto", "Chevrolet Bel Air", "Plymouth Barracuda", "Shelby Cobra", "Aston Martin DB5", "Lancia Stratos", "Bugatti Veyron", "McLaren F1", "Nissan Skyline GT-R", "Toyota Supra", "Honda NSX", "Saab 900", "Trabant"]
+      },
+      "aliases": {
+        "Ford Model T": ["Model T"],
+        "Volkswagen Beetle": ["VW Beetle", "Beetle", "Bug"],
+        "Ford F-150": ["F-150"],
+        "Tesla Model 3": ["Model 3"],
+        "Tesla Model S": ["Model S"],
+        "Mazda Miata": ["MX-5", "Mazda MX-5"],
+        "Volkswagen Type 2": ["VW Bus", "Microbus", "Kombi"],
+        "Volkswagen Golf": ["VW Golf", "Golf GTI"],
+        "DeLorean DMC-12": ["DeLorean"],
+        "Citroën 2CV": ["2CV"],
+        "Nissan Skyline GT-R": ["Skyline", "GT-R"],
+        "Porsche 911": ["911"],
+        "Chevrolet Corvette": ["Corvette", "Vette"],
+        "Jeep Wrangler": ["Wrangler"]
+      }
+    },
+    {
+      "slug": "hotel-chain",
+      "text": "Name a hotel chain",
+      "difficulty": 2,
+      "gem": "Raffles",
+      "redHerrings": ["Hilton"],
+      "tiers": {
+        "plankton": ["Marriott", "Holiday Inn", "Hyatt", "Best Western", "Sheraton"],
+        "shoal": ["Motel 6", "Four Seasons", "Ritz-Carlton", "Westin", "Hampton Inn", "Radisson", "Wyndham", "Days Inn", "Comfort Inn"],
+        "rare_catch": ["Premier Inn", "Travelodge", "La Quinta", "Super 8", "Red Roof Inn", "Embassy Suites", "DoubleTree", "Courtyard", "Fairfield Inn", "Waldorf Astoria", "St. Regis", "W Hotels", "InterContinental", "Crowne Plaza", "Mandarin Oriental", "Peninsula", "Shangri-La", "Accor"],
+        "deep_cut": ["Aman", "Rosewood", "Six Senses", "Belmond", "Oberoi", "Taj Hotels", "Kempinski", "Sofitel", "Novotel", "Ibis", "Mercure", "Pullman", "Kimpton", "Ace Hotel", "citizenM", "Moxy", "Hoxton", "Extended Stay America"]
+      },
+      "aliases": {
+        "Ritz-Carlton": ["Ritz"],
+        "Courtyard": ["Courtyard by Marriott"],
+        "DoubleTree": ["Doubletree by Hilton"],
+        "Taj Hotels": ["Taj"]
+      }
+    },
+    {
+      "slug": "pizza-chain",
+      "text": "Name a pizza chain",
+      "difficulty": 1,
+      "gem": "Ledo Pizza",
+      "redHerrings": ["Domino's"],
+      "tiers": {
+        "plankton": ["Pizza Hut", "Papa John's", "Little Caesars", "Papa Murphy's", "Sbarro"],
+        "shoal": ["Marco's Pizza", "Round Table", "Chuck E. Cheese", "California Pizza Kitchen", "Blaze Pizza", "MOD Pizza", "Pizza Express", "Godfather's Pizza", "Hungry Howie's", "Jet's Pizza"],
+        "rare_catch": ["Cicis", "Mountain Mike's", "Uno Pizzeria", "Giordano's", "Lou Malnati's", "Pieology", "Donatos", "Mellow Mushroom", "Bertucci's", "Pizza Inn", "Rosati's", "Casey's", "Toppers", "Old Chicago", "&pizza", "Pizza Pizza", "Pizza Nova", "Franco Manca"],
+        "deep_cut": ["Happy Joe's", "Fox's Pizza Den", "Rocky Rococo", "Imo's", "Aurelio's", "Shakey's", "Straw Hat Pizza", "Pizza Ranch", "Vocelli", "Pizzeria Regina", "Sal's Pizza", "Pizza Patrón", "Telepizza", "Pizza My Heart", "Zizzi", "Prezzo", "Nancy's Pizza", "Snappy Tomato"]
+      },
+      "aliases": {
+        "Cicis": ["Cici's Pizza"],
+        "Uno Pizzeria": ["Uno", "Pizzeria Uno"],
+        "Chuck E. Cheese": ["Chuck E Cheese's"]
+      }
+    }
+  ]
+}

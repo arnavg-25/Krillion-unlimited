@@ -1,0 +1,120 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "unesco-site",
+      "text": "Name a UNESCO World Heritage Site",
+      "difficulty": 3,
+      "gem": "Sigiriya",
+      "redHerrings": ["Eiffel Tower"],
+      "tiers": {
+        "plankton": ["Great Wall of China", "Machu Picchu", "Taj Mahal", "Pyramids of Giza", "Grand Canyon"],
+        "shoal": ["Stonehenge", "Petra", "Angkor Wat", "Acropolis", "Great Barrier Reef", "Colosseum", "Chichen Itza", "Galápagos Islands", "Statue of Liberty", "Yellowstone"],
+        "rare_catch": ["Venice", "Vatican City", "Kremlin", "Alhambra", "Sagrada Família", "Versailles", "Uluru", "Serengeti", "Mount Kilimanjaro", "Easter Island", "Borobudur", "Ha Long Bay", "Forbidden City", "Terracotta Army", "Old City of Jerusalem", "Mont-Saint-Michel", "Kyoto", "Iguazu Falls"],
+        "deep_cut": ["Göbekli Tepe", "Lalibela", "Great Zimbabwe", "Timbuktu", "Mesa Verde", "Chaco Canyon", "Cahokia", "L'Anse aux Meadows", "Skellig Michael", "Giant's Causeway", "Hadrian's Wall", "Persepolis", "Bagan", "Ellora Caves", "Ajanta Caves", "Socotra", "Rapa Nui", "Head-Smashed-In Buffalo Jump"]
+      },
+      "aliases": {
+        "Pyramids of Giza": ["Great Pyramid", "Giza pyramids"],
+        "Galápagos Islands": ["Galapagos"],
+        "Terracotta Army": ["Terracotta Warriors"],
+        "Easter Island": ["Rapa Nui National Park"]
+      }
+    },
+    {
+      "slug": "former-country",
+      "text": "Name a country that no longer exists",
+      "difficulty": 3,
+      "gem": "Tannu Tuva",
+      "redHerrings": ["Soviet Union"],
+      "tiers": {
+        "plankton": ["Yugoslavia", "Prussia", "East Germany", "Czechoslovakia", "Austria-Hungary"],
+        "shoal": ["Ottoman Empire", "Roman Empire", "Persia", "West Germany", "Rhodesia", "Zaire", "Burma", "Siam"],
+        "rare_catch": ["Ceylon", "Byzantine Empire", "Holy Roman Empire", "Confederate States", "Republic of Texas", "Kingdom of Hawaii", "South Vietnam", "Gran Colombia", "Bohemia", "Mesopotamia", "Babylon", "Carthage", "Sparta", "Abyssinia", "Kingdom of Sardinia", "Venetian Republic", "Bavaria", "Serbia and Montenegro"],
+        "deep_cut": ["Biafra", "Tanganyika", "Zanzibar", "United Arab Republic", "Upper Volta", "Dahomey", "Bechuanaland", "Basutoland", "Nyasaland", "Dutch East Indies", "Manchukuo", "Ryukyu Kingdom", "Free State of Fiume", "Kingdom of Kongo", "Khwarazm", "Moresnet", "Sikkim", "Newfoundland"]
+      },
+      "aliases": {
+        "Soviet Union": ["USSR"],
+        "East Germany": ["GDR", "DDR"],
+        "Confederate States": ["Confederacy", "Confederate States of America"],
+        "Republic of Texas": ["Texas Republic"],
+        "Persia": ["Persian Empire"],
+        "Abyssinia": ["Ethiopian Empire"],
+        "Moresnet": ["Neutral Moresnet"],
+        "Newfoundland": ["Dominion of Newfoundland"]
+      }
+    },
+    {
+      "slug": "valley-canyon",
+      "text": "Name a famous valley, canyon or gorge",
+      "difficulty": 3,
+      "gem": "Fish River Canyon",
+      "redHerrings": ["Grand Canyon"],
+      "tiers": {
+        "plankton": ["Death Valley", "Silicon Valley", "Napa Valley", "Yosemite Valley", "Bryce Canyon"],
+        "shoal": ["Rift Valley", "Antelope Canyon", "Zion Canyon", "Monument Valley", "Valley of the Kings", "Sonoma Valley", "Copper Canyon", "Glen Canyon", "Shenandoah Valley"],
+        "rare_catch": ["Colca Canyon", "Cheddar Gorge", "Verdon Gorge", "Samaria Gorge", "Tiger Leaping Gorge", "Three Gorges", "Hudson Valley", "Loire Valley", "Rhine Valley", "Indus Valley", "Jordan Valley", "Kathmandu Valley", "Black Canyon of the Gunnison", "Hells Canyon", "Columbia River Gorge", "Waimea Canyon", "Blyde River Canyon"],
+        "deep_cut": ["Yarlung Tsangpo Grand Canyon", "Kali Gandaki Gorge", "Cotahuasi Canyon", "Sumidero Canyon", "Taroko Gorge", "Vikos Gorge", "Tara River Canyon", "Charyn Canyon", "Sulak Canyon", "Gandikota", "Kings Canyon", "Palo Duro Canyon", "Canyon de Chelly", "Ausable Chasm", "Valley of Ten Peaks", "Glencoe", "Lauterbrunnen Valley", "Valle de la Luna"]
+      },
+      "aliases": {
+        "Rift Valley": ["Great Rift Valley"],
+        "Yarlung Tsangpo Grand Canyon": ["Yarlung Tsangpo"],
+        "Columbia River Gorge": ["Columbia Gorge"]
+      }
+    },
+    {
+      "slug": "california-city",
+      "text": "Name a city in California",
+      "difficulty": 1,
+      "gem": "Eureka",
+      "redHerrings": ["Los Angeles"],
+      "tiers": {
+        "plankton": ["San Francisco", "San Diego", "Sacramento", "San Jose", "Oakland"],
+        "shoal": ["Fresno", "Long Beach", "Santa Barbara", "Palm Springs", "Malibu", "Anaheim", "Berkeley", "Santa Monica"],
+        "rare_catch": ["Irvine", "Pasadena", "Bakersfield", "Riverside", "Santa Cruz", "Monterey", "Carmel", "Napa", "Burbank", "Palo Alto", "Beverly Hills", "Huntington Beach", "Stockton", "Modesto", "San Bernardino", "Redding", "Chico", "Davis"],
+        "deep_cut": ["Arcata", "Crescent City", "Ukiah", "Mendocino", "Bodega Bay", "Half Moon Bay", "Pismo Beach", "San Luis Obispo", "Paso Robles", "Ojai", "Barstow", "Needles", "Bishop", "Lone Pine", "Truckee", "South Lake Tahoe", "Calexico", "Delano"]
+      },
+      "aliases": {
+        "Los Angeles": ["LA"],
+        "San Francisco": ["SF", "San Fran"],
+        "Carmel": ["Carmel-by-the-Sea"]
+      }
+    },
+    {
+      "slug": "geographic-feature",
+      "text": "Name a type of landform or geographic feature (like a fjord)",
+      "difficulty": 2,
+      "gem": "Tombolo",
+      "redHerrings": ["Fjord"],
+      "tiers": {
+        "plankton": ["Mountain", "Valley", "Island", "Peninsula", "Desert"],
+        "shoal": ["Canyon", "Plateau", "Delta", "Glacier", "Volcano", "Cliff", "Bay", "Lagoon", "Waterfall"],
+        "rare_catch": ["Archipelago", "Isthmus", "Atoll", "Butte", "Mesa", "Estuary", "Gorge", "Strait", "Cape", "Gulf", "Dune", "Oasis", "Tundra", "Savanna", "Marsh", "Cove", "Reef", "Ridge"],
+        "deep_cut": ["Moraine", "Drumlin", "Esker", "Cirque", "Arête", "Col", "Hoodoo", "Sinkhole", "Karst", "Spit", "Sea stack", "Inselberg", "Escarpment", "Caldera", "Oxbow lake", "Alluvial fan", "Ria", "Cuesta"]
+      },
+      "aliases": {
+        "Sinkhole": ["Doline"],
+        "Inselberg": ["Monadnock"]
+      }
+    },
+    {
+      "slug": "german-city",
+      "text": "Name a city in Germany",
+      "difficulty": 2,
+      "gem": "Rothenburg ob der Tauber",
+      "redHerrings": ["Berlin"],
+      "tiers": {
+        "plankton": ["Munich", "Hamburg", "Frankfurt", "Cologne", "Stuttgart"],
+        "shoal": ["Düsseldorf", "Dresden", "Leipzig", "Dortmund", "Heidelberg", "Bremen", "Hanover", "Nuremberg", "Bonn"],
+        "rare_catch": ["Essen", "Freiburg", "Mainz", "Wiesbaden", "Aachen", "Münster", "Augsburg", "Karlsruhe", "Mannheim", "Kiel", "Lübeck", "Rostock", "Potsdam", "Regensburg", "Würzburg", "Trier", "Bielefeld", "Wolfsburg"],
+        "deep_cut": ["Bamberg", "Erfurt", "Weimar", "Jena", "Magdeburg", "Halle", "Kassel", "Göttingen", "Marburg", "Tübingen", "Konstanz", "Passau", "Garmisch-Partenkirchen", "Baden-Baden", "Flensburg", "Schwerin", "Görlitz", "Quedlinburg"]
+      },
+      "aliases": {
+        "Munich": ["München"],
+        "Cologne": ["Köln"],
+        "Nuremberg": ["Nürnberg"],
+        "Hanover": ["Hannover"]
+      }
+    }
+  ]
+}

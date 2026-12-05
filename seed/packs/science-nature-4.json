@@ -1,0 +1,205 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "cat-breed",
+      "text": "Name a cat breed",
+      "difficulty": 2,
+      "gem": "Turkish Van",
+      "redHerrings": ["Persian"],
+      "tiers": {
+        "plankton": ["Siamese", "Maine Coon", "Sphynx", "Bengal", "Ragdoll"],
+        "shoal": ["Scottish Fold", "British Shorthair", "Russian Blue", "Abyssinian", "Himalayan", "Tabby", "Calico", "Burmese", "Savannah", "Norwegian Forest Cat"],
+        "rare_catch": ["Exotic Shorthair", "Devon Rex", "Cornish Rex", "Munchkin", "Birman", "Manx", "Tonkinese", "Oriental Shorthair", "Siberian", "American Shorthair", "Bombay", "Egyptian Mau", "Turkish Angora", "Ocicat", "Chartreux", "Japanese Bobtail", "Somali", "Balinese"],
+        "deep_cut": ["Korat", "Singapura", "LaPerm", "Selkirk Rex", "Havana Brown", "Pixie-bob", "Toyger", "Lykoi", "Nebelung", "Peterbald", "Donskoy", "Kurilian Bobtail", "American Curl", "Snowshoe", "Ragamuffin", "Chausie", "Sokoke", "Khao Manee"]
+      },
+      "aliases": {
+        "Sphynx": ["Sphinx", "Hairless cat"],
+        "Tabby": ["Tabby cat"],
+        "Norwegian Forest Cat": ["Wegie"]
+      }
+    },
+    {
+      "slug": "mammal",
+      "text": "Name a mammal",
+      "difficulty": 1,
+      "gem": "Pangolin",
+      "redHerrings": ["Whale"],
+      "tiers": {
+        "plankton": ["Dog", "Cat", "Lion", "Elephant", "Human"],
+        "shoal": ["Horse", "Cow", "Bear", "Tiger", "Monkey", "Dolphin", "Giraffe", "Bat", "Mouse", "Rabbit", "Kangaroo", "Pig", "Wolf"],
+        "rare_catch": ["Platypus", "Zebra", "Hippo", "Rhino", "Gorilla", "Koala", "Sloth", "Otter", "Beaver", "Deer", "Moose", "Fox", "Squirrel", "Raccoon", "Hedgehog", "Seal", "Walrus", "Camel", "Panda", "Cheetah", "Llama"],
+        "deep_cut": ["Echidna", "Aardvark", "Okapi", "Tapir", "Manatee", "Dugong", "Narwhal", "Wombat", "Tasmanian Devil", "Quokka", "Capybara", "Armadillo", "Anteater", "Lemur", "Tarsier", "Fossa", "Binturong", "Hyrax", "Shrew", "Mole", "Pika", "Wolverine", "Ocelot", "Saiga"]
+      },
+      "aliases": {
+        "Hippo": ["Hippopotamus"],
+        "Rhino": ["Rhinoceros"],
+        "Panda": ["Giant Panda"],
+        "Human": ["People", "Humans"]
+      }
+    },
+    {
+      "slug": "planet-moon",
+      "text": "Name a planet, dwarf planet or moon in our solar system",
+      "difficulty": 2,
+      "gem": "Enceladus",
+      "redHerrings": ["Pluto"],
+      "tiers": {
+        "plankton": ["Mars", "Jupiter", "Saturn", "Earth", "Venus"],
+        "shoal": ["Mercury", "Neptune", "Uranus", "The Moon", "Titan", "Europa", "Io"],
+        "rare_catch": ["Ganymede", "Callisto", "Phobos", "Deimos", "Ceres", "Eris", "Triton", "Charon", "Makemake", "Haumea", "Oberon", "Titania", "Miranda"],
+        "deep_cut": ["Mimas", "Iapetus", "Rhea", "Dione", "Tethys", "Hyperion", "Phoebe", "Ariel", "Umbriel", "Nereid", "Proteus", "Amalthea", "Himalia", "Sedna", "Quaoar", "Orcus", "Gonggong", "Nix", "Hydra", "Kerberos", "Styx", "Pan", "Dysnomia"]
+      },
+      "aliases": {
+        "The Moon": ["Luna"]
+      }
+    },
+    {
+      "slug": "disease",
+      "text": "Name a disease or illness",
+      "difficulty": 1,
+      "gem": "Scurvy",
+      "redHerrings": ["COVID-19"],
+      "tiers": {
+        "plankton": ["Cancer", "Flu", "Diabetes", "Cold", "Chickenpox"],
+        "shoal": ["Measles", "Malaria", "Tuberculosis", "HIV", "Pneumonia", "Polio", "Mumps", "Alzheimer's", "Asthma", "Ebola", "Strep Throat", "Bubonic Plague"],
+        "rare_catch": ["Smallpox", "Cholera", "Leprosy", "Rabies", "Tetanus", "Dengue", "Zika", "Lyme Disease", "Hepatitis", "Parkinson's", "Lupus", "Shingles", "Whooping Cough", "Mononucleosis", "Bronchitis", "Typhoid", "Yellow Fever", "Rubella"],
+        "deep_cut": ["Rickets", "Beriberi", "Pellagra", "Diphtheria", "Anthrax", "Gout", "Kuru", "Huntington's", "Cystic Fibrosis", "Crohn's", "Celiac", "Sickle Cell", "Hemophilia", "Leishmaniasis", "Chagas", "Legionnaires'", "Scarlet Fever", "Encephalitis"]
+      },
+      "aliases": {
+        "COVID-19": ["COVID", "Coronavirus"],
+        "Flu": ["Influenza"],
+        "Cold": ["Common cold"],
+        "Tuberculosis": ["TB"],
+        "HIV": ["AIDS"],
+        "Bubonic Plague": ["Plague", "Black Death"],
+        "Mononucleosis": ["Mono"],
+        "Whooping Cough": ["Pertussis"],
+        "Hepatitis": ["Hepatitis B", "Hepatitis C"],
+        "Leprosy": ["Hansen's disease"]
+      }
+    },
+    {
+      "slug": "rock-type",
+      "text": "Name a type of rock",
+      "difficulty": 3,
+      "gem": "Pumice",
+      "redHerrings": ["Granite"],
+      "tiers": {
+        "plankton": ["Marble", "Limestone", "Sandstone", "Obsidian", "Basalt"],
+        "shoal": ["Slate", "Shale", "Quartzite", "Lava rock", "Chalk", "Flint", "Coal", "Igneous", "Sedimentary", "Metamorphic"],
+        "rare_catch": ["Gneiss", "Schist", "Conglomerate", "Breccia", "Dolomite", "Travertine", "Andesite", "Rhyolite", "Gabbro", "Diorite", "Tuff", "Soapstone", "Mudstone", "Siltstone", "Scoria", "Chert", "Jasper", "Coquina"],
+        "deep_cut": ["Peridotite", "Komatiite", "Dunite", "Pegmatite", "Porphyry", "Phyllite", "Hornfels", "Eclogite", "Amphibolite", "Migmatite", "Greywacke", "Arkose", "Marl", "Tillite", "Kimberlite", "Serpentinite", "Dacite", "Anorthosite"]
+      },
+      "aliases": {
+        "Lava rock": ["Lava stone"],
+        "Soapstone": ["Steatite"]
+      }
+    },
+    {
+      "slug": "weather-phenomenon",
+      "text": "Name a type of weather",
+      "difficulty": 1,
+      "gem": "Haboob",
+      "redHerrings": ["Rain"],
+      "tiers": {
+        "plankton": ["Snow", "Thunderstorm", "Tornado", "Hurricane", "Sunny"],
+        "shoal": ["Hail", "Fog", "Sleet", "Lightning", "Blizzard", "Drizzle", "Wind", "Cloudy", "Heatwave", "Monsoon"],
+        "rare_catch": ["Typhoon", "Cyclone", "Freezing Rain", "Frost", "Mist", "Dust Storm", "Sandstorm", "Drought", "Rainbow", "Ice Storm", "Waterspout", "Squall", "Gale", "Overcast", "Humid", "Smog", "Dew", "Derecho"],
+        "deep_cut": ["Graupel", "Virga", "Microburst", "Downburst", "Polar Vortex", "Nor'easter", "Chinook", "Mistral", "Sirocco", "Föhn", "Whiteout", "Thundersnow", "Haar", "Bomb Cyclone", "Atmospheric River", "Lake-effect Snow", "Diamond Dust", "Sun Shower"]
+      },
+      "aliases": {
+        "Thunderstorm": ["Storm"],
+        "Sunny": ["Sunshine", "Sun"],
+        "Cloudy": ["Clouds"],
+        "Föhn": ["Foehn"]
+      }
+    },
+    {
+      "slug": "unit-of-measurement",
+      "text": "Name a unit of measurement",
+      "difficulty": 2,
+      "gem": "Furlong",
+      "redHerrings": ["Inch"],
+      "tiers": {
+        "plankton": ["Meter", "Foot", "Mile", "Kilogram", "Pound"],
+        "shoal": ["Centimeter", "Gallon", "Liter", "Ounce", "Yard", "Kilometer", "Second", "Gram", "Celsius", "Fahrenheit", "Cup"],
+        "rare_catch": ["Ton", "Pint", "Quart", "Teaspoon", "Tablespoon", "Acre", "Hectare", "Volt", "Watt", "Amp", "Newton", "Joule", "Kelvin", "Calorie", "Byte", "Hertz", "Knot", "Light-year"],
+        "deep_cut": ["Ohm", "Pascal", "Tesla", "Coulomb", "Farad", "Henry", "Weber", "Candela", "Mole", "Becquerel", "Sievert", "Lumen", "Parsec", "Fathom", "Cubit", "Stone", "Hand", "Angstrom", "Decibel", "Rod", "League", "Chain", "Bushel", "Carat"]
+      },
+      "aliases": {
+        "Meter": ["Metre"],
+        "Centimeter": ["Centimetre", "cm"],
+        "Kilometer": ["Kilometre", "km"],
+        "Liter": ["Litre"],
+        "Amp": ["Ampere"],
+        "Carat": ["Karat"]
+      }
+    },
+    {
+      "slug": "mushroom-fungus",
+      "text": "Name a mushroom or fungus",
+      "difficulty": 3,
+      "gem": "Lion's Mane",
+      "redHerrings": ["Toadstool"],
+      "tiers": {
+        "plankton": ["Portobello", "Shiitake", "Button Mushroom", "Truffle", "Morel"],
+        "shoal": ["Chanterelle", "Oyster Mushroom", "Cremini", "Enoki", "Porcini", "Fly Agaric", "Death Cap", "Yeast", "Mold", "Psilocybin"],
+        "rare_catch": ["Maitake", "Reishi", "Chaga", "Cordyceps", "King Oyster", "Puffball", "Destroying Angel", "Shaggy Ink Cap", "Chicken of the Woods", "Cauliflower Mushroom", "Penicillium", "Candida", "Athlete's Foot", "Ringworm", "Bread Mold", "Black Trumpet", "Wood Ear", "Honey Fungus"],
+        "deep_cut": ["Hedgehog Mushroom", "Matsutake", "Beefsteak Fungus", "Turkey Tail", "Stinkhorn", "Earthstar", "Jelly Fungus", "Bird's Nest Fungus", "Witches' Butter", "Amanita", "Galerina", "Lobster Mushroom", "Blewit", "Saffron Milk Cap", "Slippery Jack", "Nameko", "Huitlacoche", "Ergot"]
+      },
+      "aliases": {
+        "Button Mushroom": ["White Mushroom", "Champignon"],
+        "Porcini": ["Cep", "Penny Bun"],
+        "Fly Agaric": ["Amanita muscaria"],
+        "Psilocybin": ["Magic Mushroom", "Shrooms"],
+        "Maitake": ["Hen of the Woods"],
+        "Huitlacoche": ["Corn Smut"],
+        "Shaggy Ink Cap": ["Shaggy Mane"]
+      }
+    },
+    {
+      "slug": "houseplant",
+      "text": "Name a houseplant",
+      "difficulty": 2,
+      "gem": "Fiddle-leaf Fig",
+      "redHerrings": ["Cactus"],
+      "tiers": {
+        "plankton": ["Aloe Vera", "Snake Plant", "Monstera", "Pothos", "Succulent"],
+        "shoal": ["Spider Plant", "Peace Lily", "Orchid", "Fern", "Jade Plant", "Rubber Plant", "ZZ Plant", "Bamboo", "Philodendron", "Money Tree"],
+        "rare_catch": ["Ficus", "Calathea", "Bird of Paradise", "Croton", "Dracaena", "String of Pearls", "Venus Flytrap", "African Violet", "Air Plant", "Bromeliad", "Begonia", "Anthurium", "Boston Fern", "English Ivy", "Parlor Palm", "Prayer Plant", "Yucca", "Christmas Cactus"],
+        "deep_cut": ["Alocasia", "Peperomia", "Hoya", "Pilea", "Tradescantia", "Aglaonema", "Dieffenbachia", "Schefflera", "Maranta", "Ponytail Palm", "Kentia Palm", "Sago Palm", "Staghorn Fern", "Nerve Plant", "Polka Dot Plant", "String of Hearts", "Haworthia", "Echeveria"]
+      },
+      "aliases": {
+        "Snake Plant": ["Mother-in-law's tongue", "Sansevieria"],
+        "Monstera": ["Swiss Cheese Plant"],
+        "Pothos": ["Devil's Ivy"],
+        "Bamboo": ["Lucky Bamboo"],
+        "Money Tree": ["Pachira"],
+        "Air Plant": ["Tillandsia"],
+        "Pilea": ["Chinese Money Plant"],
+        "Nerve Plant": ["Fittonia"]
+      }
+    },
+    {
+      "slug": "horse-breed",
+      "text": "Name a horse breed",
+      "difficulty": 3,
+      "gem": "Akhal-Teke",
+      "redHerrings": ["Mustang"],
+      "tiers": {
+        "plankton": ["Arabian", "Thoroughbred", "Clydesdale", "Shetland Pony", "Quarter Horse"],
+        "shoal": ["Appaloosa", "Draft Horse", "Pinto", "Friesian", "Palomino", "Paint Horse", "Shire", "Pony", "Morgan", "Percheron"],
+        "rare_catch": ["Andalusian", "Lipizzaner", "Tennessee Walker", "Belgian", "Hanoverian", "Icelandic Horse", "Standardbred", "Welsh Pony", "Connemara", "Haflinger", "Mule", "Przewalski's Horse", "Fjord", "Lusitano", "Trakehner", "Warmblood", "Miniature Horse", "Missouri Fox Trotter"],
+        "deep_cut": ["Marwari", "Paso Fino", "Peruvian Paso", "Criollo", "Gypsy Vanner", "Suffolk Punch", "Exmoor Pony", "Dartmoor Pony", "Falabella", "Knabstrupper", "Holsteiner", "Oldenburg", "Camargue", "Brumby", "Boulonnais", "Ardennes", "Barb", "Kladruber"]
+      },
+      "aliases": {
+        "Tennessee Walker": ["Tennessee Walking Horse"],
+        "Fjord": ["Norwegian Fjord"],
+        "Paint Horse": ["American Paint Horse"],
+        "Gypsy Vanner": ["Gypsy Cob", "Irish Cob"]
+      }
+    }
+  ]
+}

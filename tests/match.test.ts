@@ -96,6 +96,20 @@ describe("matchKey", () => {
     expect(matchKey("Spider-Man")).toBe(matchKey("spiderman"));
     expect(matchKey("spider man")).toBe("spiderman");
   });
+
+  it("keeps C, C# and C++ apart by spelling out a # or + after a letter", () => {
+    expect(matchKey("C")).toBe("c");
+    expect(matchKey("C#")).toBe("csharp");
+    expect(matchKey("c sharp")).toBe("csharp");
+    expect(matchKey("C++")).toBe("cplusplus");
+    expect(matchKey("Disney+")).toBe(matchKey("Disney Plus"));
+    expect(matchKey("F#")).not.toBe(matchKey("F"));
+  });
+
+  it("leaves a # or + that does not follow a letter as punctuation", () => {
+    expect(matchKey("#1 Hit")).toBe("1hit");
+    expect(matchKey("1+1")).toBe("11");
+  });
 });
 
 describe("damerauLevenshtein", () => {

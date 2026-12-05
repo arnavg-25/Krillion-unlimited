@@ -1,0 +1,200 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "canadian-city",
+      "text": "Name a city in Canada",
+      "difficulty": 2,
+      "gem": "Yellowknife",
+      "redHerrings": ["Toronto"],
+      "tiers": {
+        "plankton": ["Vancouver", "Montreal", "Ottawa", "Calgary", "Quebec City"],
+        "shoal": ["Edmonton", "Winnipeg", "Halifax", "Victoria", "Niagara Falls", "Mississauga", "Hamilton", "Saskatoon", "Regina"],
+        "rare_catch": ["Kelowna", "London", "Kingston", "Windsor", "St. John's", "Banff", "Whistler", "Moncton", "Fredericton", "Charlottetown", "Thunder Bay", "Sudbury", "Kitchener", "Waterloo", "Brampton", "Laval", "Gatineau", "Surrey"],
+        "deep_cut": ["Whitehorse", "Iqaluit", "Moose Jaw", "Medicine Hat", "Lethbridge", "Red Deer", "Kamloops", "Nanaimo", "Prince George", "Sault Ste. Marie", "Trois-Rivières", "Sherbrooke", "Saguenay", "Corner Brook", "Sydney", "Brandon", "Churchill", "Dawson City"]
+      },
+      "aliases": {
+        "Quebec City": ["Quebec"],
+        "St. John's": ["Saint John's"]
+      }
+    },
+    {
+      "slug": "african-city",
+      "text": "Name a city in Africa",
+      "difficulty": 2,
+      "gem": "Timbuktu",
+      "redHerrings": ["Cairo"],
+      "tiers": {
+        "plankton": ["Cape Town", "Johannesburg", "Lagos", "Nairobi", "Marrakech"],
+        "shoal": ["Casablanca", "Durban", "Addis Ababa", "Accra", "Kinshasa", "Alexandria", "Tunis", "Dakar", "Pretoria", "Abuja"],
+        "rare_catch": ["Luxor", "Mombasa", "Zanzibar City", "Dar es Salaam", "Kampala", "Kigali", "Fez", "Tangier", "Algiers", "Tripoli", "Khartoum", "Harare", "Lusaka", "Luanda", "Maputo", "Windhoek", "Mogadishu", "Abidjan"],
+        "deep_cut": ["Ouagadougou", "Bamako", "Niamey", "N'Djamena", "Nouakchott", "Freetown", "Monrovia", "Conakry", "Lomé", "Cotonou", "Porto-Novo", "Libreville", "Brazzaville", "Bangui", "Juba", "Asmara", "Djibouti", "Antananarivo"]
+      },
+      "aliases": {
+        "Marrakech": ["Marrakesh"],
+        "Fez": ["Fès"],
+        "Zanzibar City": ["Zanzibar", "Stone Town"]
+      }
+    },
+    {
+      "slug": "latin-american-city",
+      "text": "Name a city in Central or South America",
+      "difficulty": 2,
+      "gem": "Ushuaia",
+      "redHerrings": ["Rio de Janeiro"],
+      "tiers": {
+        "plankton": ["Buenos Aires", "São Paulo", "Lima", "Bogotá", "Santiago"],
+        "shoal": ["Medellín", "Quito", "Caracas", "Montevideo", "Cartagena", "Cusco", "Brasília", "La Paz", "Panama City", "San José"],
+        "rare_catch": ["Salvador", "Recife", "Fortaleza", "Manaus", "Belo Horizonte", "Porto Alegre", "Curitiba", "Florianópolis", "Valparaíso", "Mendoza", "Córdoba", "Rosario", "Guayaquil", "Cali", "Asunción", "Guatemala City", "Tegucigalpa", "Managua"],
+        "deep_cut": ["Sucre", "Potosí", "Arequipa", "Iquitos", "Cuenca", "Barranquilla", "Maracaibo", "Paramaribo", "Georgetown", "Cayenne", "Punta Arenas", "Bariloche", "Salta", "Antigua Guatemala", "San Salvador", "Belmopan", "Colón", "Santa Cruz de la Sierra"]
+      },
+      "aliases": {
+        "Santiago": ["Santiago de Chile"],
+        "Bariloche": ["San Carlos de Bariloche"]
+      }
+    },
+    {
+      "slug": "desert",
+      "text": "Name a desert",
+      "difficulty": 2,
+      "gem": "Atacama",
+      "redHerrings": ["Antarctica"],
+      "tiers": {
+        "plankton": ["Sahara", "Gobi", "Mojave", "Kalahari", "Arabian Desert"],
+        "shoal": ["Sonoran", "Death Valley", "Namib", "Great Victoria Desert", "Chihuahuan", "Thar", "Great Basin", "Painted Desert", "Simpson Desert"],
+        "rare_catch": ["Taklamakan", "Negev", "Sinai", "Rub' al Khali", "Syrian Desert", "Great Sandy Desert", "Tanami", "Gibson Desert", "Patagonian Desert", "Karakum", "Kyzylkum", "Danakil", "Libyan Desert", "Nubian Desert", "Colorado Desert", "Black Rock Desert", "White Sands"],
+        "deep_cut": ["Dasht-e Kavir", "Dasht-e Lut", "Cholistan", "Ordos", "Badain Jaran", "Mu Us Desert", "Wadi Rum", "Strzelecki Desert", "Sturt Stony Desert", "Little Sandy Desert", "Sechura", "Monte Desert", "La Guajira", "Ténéré", "Chalbi", "Owyhee Desert", "Red Desert", "Accona Desert"]
+      },
+      "aliases": {
+        "Sahara": ["Sahara Desert"],
+        "Gobi": ["Gobi Desert"],
+        "Mojave": ["Mojave Desert"],
+        "Kalahari": ["Kalahari Desert"],
+        "Sonoran": ["Sonoran Desert"],
+        "Namib": ["Namib Desert"],
+        "Chihuahuan": ["Chihuahuan Desert"],
+        "Thar": ["Thar Desert", "Great Indian Desert"],
+        "Taklamakan": ["Taklimakan"],
+        "Rub' al Khali": ["Empty Quarter"],
+        "Atacama": ["Atacama Desert"]
+      }
+    },
+    {
+      "slug": "lake",
+      "text": "Name a lake",
+      "difficulty": 2,
+      "gem": "Lake Baikal",
+      "redHerrings": ["Loch Ness"],
+      "tiers": {
+        "plankton": ["Lake Superior", "Lake Michigan", "Lake Erie", "Lake Tahoe", "Lake Victoria"],
+        "shoal": ["Lake Huron", "Lake Ontario", "Lake Titicaca", "Lake Geneva", "Lake Como", "Great Salt Lake", "Dead Sea", "Caspian Sea", "Crater Lake"],
+        "rare_catch": ["Lake Tanganyika", "Lake Malawi", "Lake Chad", "Lake Garda", "Lake Lucerne", "Lake Louise", "Lake Placid", "Lake Okeechobee", "Lake Mead", "Lake Powell", "Lake Champlain", "Windermere", "Lake Winnipeg", "Great Bear Lake", "Great Slave Lake", "Lake Bled", "Lake Constance", "Aral Sea"],
+        "deep_cut": ["Lake Ladoga", "Lake Onega", "Lake Balkhash", "Issyk-Kul", "Lake Toba", "Lake Taupō", "Lake Eyre", "Lake Maracaibo", "Lake Nicaragua", "Lake Turkana", "Lake Volta", "Lake Kivu", "Lough Neagh", "Loch Lomond", "Lake Hallstatt", "Lake Inari", "Lake Vänern", "Lake Hillier"]
+      },
+      "aliases": {
+        "Lake Geneva": ["Lac Léman"],
+        "Lake Constance": ["Bodensee"],
+        "Lake Eyre": ["Kati Thanda"]
+      }
+    },
+    {
+      "slug": "volcano",
+      "text": "Name a volcano",
+      "difficulty": 2,
+      "gem": "Eyjafjallajökull",
+      "redHerrings": ["Mount Vesuvius"],
+      "tiers": {
+        "plankton": ["Mount St. Helens", "Mount Etna", "Mount Fuji", "Kilauea", "Krakatoa"],
+        "shoal": ["Mauna Loa", "Mount Kilimanjaro", "Yellowstone", "Mount Rainier", "Mauna Kea", "Pompeii", "Mount Pinatubo", "Stromboli", "Popocatépetl"],
+        "rare_catch": ["Mount Tambora", "Mount Pelée", "Mount Hood", "Mount Shasta", "Cotopaxi", "Mount Erebus", "Hekla", "Mount Ararat", "Mount Kenya", "Nyiragongo", "Mount Merapi", "Taal", "Mount Teide", "Mount Agung", "Mount Ruapehu", "Paricutín", "Chimborazo", "Villarrica"],
+        "deep_cut": ["Mount Mazama", "Lassen Peak", "Novarupta", "Mount Katmai", "Laki", "Surtsey", "Ojos del Salado", "Llullaillaco", "Mount Unzen", "Sakurajima", "Mount Aso", "Mount Ontake", "Hunga Tonga", "Whakaari", "Ol Doinyo Lengai", "Erta Ale", "Toba", "La Soufrière"]
+      },
+      "aliases": {
+        "Mount St. Helens": ["Mount Saint Helens", "St Helens"],
+        "Mount Etna": ["Etna"],
+        "Mount Fuji": ["Fuji", "Fujiyama"],
+        "Mount Vesuvius": ["Vesuvius"],
+        "Mount Kilimanjaro": ["Kilimanjaro"],
+        "Popocatépetl": ["Popo"],
+        "Whakaari": ["White Island"],
+        "Hunga Tonga": ["Hunga Tonga-Hunga Ha'apai"]
+      }
+    },
+    {
+      "slug": "waterfall",
+      "text": "Name a famous waterfall",
+      "difficulty": 3,
+      "gem": "Kaieteur Falls",
+      "redHerrings": ["Niagara Falls"],
+      "tiers": {
+        "plankton": ["Victoria Falls", "Angel Falls", "Iguazu Falls", "Yosemite Falls", "Multnomah Falls"],
+        "shoal": ["Horseshoe Falls", "Gullfoss", "Seljalandsfoss", "Skógafoss", "Bridalveil Fall", "Havasu Falls", "Plitvice Lakes", "Rhine Falls", "Dettifoss"],
+        "rare_catch": ["Kaaterskill Falls", "Shoshone Falls", "Snoqualmie Falls", "Lower Falls", "Akaka Falls", "Wailua Falls", "Sutherland Falls", "Huka Falls", "Jog Falls", "Dudhsagar Falls", "Ban Gioc Falls", "Erawan Falls", "Krimml Waterfalls", "Gocta Falls", "Blue Nile Falls", "Murchison Falls", "Tugela Falls"],
+        "deep_cut": ["Kjeragfossen", "Vettisfossen", "Langfoss", "Seven Sisters", "Staubbach Falls", "Reichenbach Falls", "Cascata delle Marmore", "Kegon Falls", "Nachi Falls", "Detian Falls", "Huangguoshu Falls", "Hukou Waterfall", "Tad Lo", "Kuang Si Falls", "Wallaman Falls", "Wollomombi Falls", "Ruby Falls", "Burney Falls"]
+      },
+      "aliases": {
+        "Iguazu Falls": ["Iguaçu Falls", "Iguassu Falls"],
+        "Plitvice Lakes": ["Plitvice"],
+        "Lower Falls": ["Lower Falls of the Yellowstone"],
+        "Huangguoshu Falls": ["Huangguoshu"]
+      }
+    },
+    {
+      "slug": "us-state-capital",
+      "text": "Name a US state capital",
+      "difficulty": 2,
+      "gem": "Montpelier",
+      "redHerrings": ["Sacramento"],
+      "tiers": {
+        "plankton": ["Austin", "Boston", "Atlanta", "Denver", "Phoenix"],
+        "shoal": ["Nashville", "Honolulu", "Albany", "Tallahassee", "Salt Lake City", "Indianapolis", "Columbus", "Richmond", "Raleigh", "Springfield"],
+        "rare_catch": ["Baton Rouge", "Oklahoma City", "Santa Fe", "Juneau", "Olympia", "Salem", "Boise", "Carson City", "Lansing", "Madison", "Saint Paul", "Des Moines", "Little Rock", "Jackson", "Montgomery", "Annapolis", "Harrisburg", "Trenton"],
+        "deep_cut": ["Bismarck", "Pierre", "Cheyenne", "Helena", "Lincoln", "Topeka", "Jefferson City", "Frankfort", "Charleston", "Columbia", "Hartford", "Providence", "Concord", "Augusta", "Dover"]
+      },
+      "aliases": {
+        "Saint Paul": ["St. Paul"]
+      }
+    },
+    {
+      "slug": "famous-street",
+      "text": "Name a famous street or road",
+      "difficulty": 3,
+      "gem": "Abbey Road",
+      "redHerrings": ["Route 66"],
+      "tiers": {
+        "plankton": ["Broadway", "Wall Street", "Hollywood Boulevard", "Champs-Élysées", "Fifth Avenue"],
+        "shoal": ["Las Vegas Strip", "Bourbon Street", "Downing Street", "Oxford Street", "Rodeo Drive", "Sunset Boulevard", "Lombard Street", "Pennsylvania Avenue", "Beale Street", "Times Square"],
+        "rare_catch": ["Baker Street", "Carnaby Street", "Portobello Road", "Fleet Street", "Park Lane", "Regent Street", "Mulholland Drive", "Michigan Avenue", "Madison Avenue", "Park Avenue", "Haight-Ashbury", "Las Ramblas", "Via del Corso", "Unter den Linden", "Nevsky Prospect", "Shibuya Crossing", "Ocean Drive"],
+        "deep_cut": ["Royal Mile", "Grafton Street", "Princes Street", "Kurfürstendamm", "Bahnhofstrasse", "Via Appia", "Rue de Rivoli", "Avenida Paulista", "Avenida 9 de Julio", "Nanjing Road", "Orchard Road", "Khao San Road", "Chandni Chowk", "Istiklal Avenue", "Electric Avenue", "Penny Lane", "Lincoln Highway", "Pan-American Highway"]
+      },
+      "aliases": {
+        "Las Vegas Strip": ["The Strip", "Vegas Strip"],
+        "Las Ramblas": ["La Rambla"],
+        "Via Appia": ["Appian Way"],
+        "Kurfürstendamm": ["Ku'damm"],
+        "Istiklal Avenue": ["İstiklal Caddesi"]
+      }
+    },
+    {
+      "slug": "famous-bridge",
+      "text": "Name a famous bridge",
+      "difficulty": 2,
+      "gem": "Ponte Vecchio",
+      "redHerrings": ["London Bridge"],
+      "tiers": {
+        "plankton": ["Golden Gate Bridge", "Brooklyn Bridge", "Tower Bridge", "Sydney Harbour Bridge", "Rialto Bridge"],
+        "shoal": ["Bay Bridge", "Bridge of Sighs", "Charles Bridge", "Manhattan Bridge", "George Washington Bridge", "Verrazzano-Narrows Bridge", "Millennium Bridge", "Pont Neuf", "Mackinac Bridge"],
+        "rare_catch": ["Forth Bridge", "Øresund Bridge", "Akashi Kaikyō Bridge", "Millau Viaduct", "Clifton Suspension Bridge", "Chain Bridge", "Stari Most", "Pont Alexandre III", "Tsing Ma Bridge", "Hong Kong–Zhuhai–Macau Bridge", "Seven Mile Bridge", "Royal Gorge Bridge", "Lake Pontchartrain Causeway", "Rainbow Bridge", "Humber Bridge", "Severn Bridge", "Story Bridge"],
+        "deep_cut": ["Tacoma Narrows Bridge", "Quebec Bridge", "Danyang–Kunshan Grand Bridge", "Khaju Bridge", "Si-o-se-pol", "Galata Bridge", "Bosphorus Bridge", "Ponte 25 de Abril", "Vasco da Gama Bridge", "Erasmus Bridge", "Helix Bridge", "Gateshead Millennium Bridge", "Pont du Gard", "Puente Nuevo", "Iron Bridge", "Capilano Suspension Bridge", "Sunshine Skyway", "Infinity Bridge"]
+      },
+      "aliases": {
+        "Golden Gate Bridge": ["Golden Gate"],
+        "Bay Bridge": ["San Francisco–Oakland Bay Bridge"],
+        "Akashi Kaikyō Bridge": ["Pearl Bridge"],
+        "Stari Most": ["Old Bridge of Mostar"],
+        "Chain Bridge": ["Széchenyi Chain Bridge"]
+      }
+    }
+  ]
+}

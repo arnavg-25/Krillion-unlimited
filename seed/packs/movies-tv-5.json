@@ -1,0 +1,186 @@
+{
+  "$schema": "../schema.json",
+  "pack": "movies-tv",
+  "prompts": [
+    {
+      "slug": "sci-fi-tv-show",
+      "text": "Name a science fiction TV show",
+      "difficulty": 2,
+      "gem": "Farscape",
+      "redHerrings": ["Black Mirror"],
+      "tiers": {
+        "plankton": ["Star Trek", "Doctor Who", "The X-Files", "Stranger Things", "The Mandalorian"],
+        "shoal": ["Battlestar Galactica", "Westworld", "Firefly", "The Twilight Zone", "Lost", "Fringe", "Andor", "Severance", "The Expanse", "Futurama"],
+        "rare_catch": ["Babylon 5", "Stargate SG-1", "Orphan Black", "Dark", "Altered Carbon", "Heroes", "Quantum Leap", "The Outer Limits", "Lost in Space", "Red Dwarf", "Rick and Morty", "Foundation", "Fallout", "Silo", "3 Body Problem", "Sense8", "The 100", "V"],
+        "deep_cut": ["Blake's 7", "Space: 1999", "Lexx", "Andromeda", "Caprica", "Dollhouse", "Defiance", "Continuum", "Killjoys", "Dark Matter", "Utopia", "Humans", "Counterpart", "Raised by Wolves", "Devs", "Tales from the Loop", "For All Mankind", "Person of Interest"]
+      },
+      "aliases": {
+        "Star Trek": ["Star Trek: The Next Generation", "TNG"],
+        "Battlestar Galactica": ["BSG"],
+        "Stargate SG-1": ["Stargate"]
+      }
+    },
+    {
+      "slug": "anime-series",
+      "text": "Name an anime series",
+      "difficulty": 2,
+      "gem": "Cowboy Bebop",
+      "redHerrings": ["Pokémon"],
+      "tiers": {
+        "plankton": ["Naruto", "One Piece", "Dragon Ball Z", "Attack on Titan", "Death Note"],
+        "shoal": ["Demon Slayer", "My Hero Academia", "Jujutsu Kaisen", "Sailor Moon", "Fullmetal Alchemist", "Bleach", "Spy x Family", "Neon Genesis Evangelion", "Hunter x Hunter", "One Punch Man"],
+        "rare_catch": ["Chainsaw Man", "Tokyo Ghoul", "Sword Art Online", "Yu-Gi-Oh!", "Digimon", "Haikyu!!", "JoJo's Bizarre Adventure", "Code Geass", "Steins;Gate", "Mob Psycho 100", "Fruits Basket", "Black Clover", "Frieren", "Vinland Saga", "Inuyasha", "Bocchi the Rock!", "Blue Lock", "Cardcaptor Sakura"],
+        "deep_cut": ["Serial Experiments Lain", "Ghost in the Shell: Stand Alone Complex", "Monster", "Mushishi", "Samurai Champloo", "Trigun", "Berserk", "Gurren Lagann", "FLCL", "Paranoia Agent", "Ping Pong the Animation", "Legend of the Galactic Heroes", "Revolutionary Girl Utena", "Texhnolyze", "Kaiba", "Nichijou", "Planetes"]
+      },
+      "aliases": {
+        "Dragon Ball Z": ["Dragon Ball", "DBZ"],
+        "Attack on Titan": ["Shingeki no Kyojin", "AoT"],
+        "My Hero Academia": ["Boku no Hero Academia", "MHA"],
+        "Neon Genesis Evangelion": ["Evangelion"],
+        "Fullmetal Alchemist": ["Fullmetal Alchemist: Brotherhood", "FMA"],
+        "Jujutsu Kaisen": ["JJK"],
+        "JoJo's Bizarre Adventure": ["JoJo"],
+        "Frieren": ["Frieren: Beyond Journey's End"],
+        "Haikyu!!": ["Haikyuu"]
+      }
+    },
+    {
+      "slug": "stephen-king-story",
+      "text": "Name a Stephen King book or movie",
+      "difficulty": 2,
+      "gem": "The Long Walk",
+      "redHerrings": ["The Shining"],
+      "tiers": {
+        "plankton": ["It", "Carrie", "Misery", "Pet Sematary", "The Green Mile"],
+        "shoal": ["The Shawshank Redemption", "Cujo", "Stand by Me", "The Stand", "Christine", "Salem's Lot", "The Dark Tower", "Doctor Sleep", "The Mist", "1408"],
+        "rare_catch": ["Children of the Corn", "Firestarter", "The Dead Zone", "Under the Dome", "11/22/63", "Gerald's Game", "Dolores Claiborne", "Thinner", "Needful Things", "Cell", "The Running Man", "Dreamcatcher", "Apt Pupil", "Mr. Mercedes", "The Outsider", "Sleeping Beauties", "Maximum Overdrive", "Creepshow"],
+        "deep_cut": ["The Tommyknockers", "Insomnia", "Rose Madder", "Desperation", "Lisey's Story", "Duma Key", "Joyland", "Revival", "Billy Summers", "Holly", "Fairy Tale", "Later", "The Institute", "Bag of Bones", "Hearts in Atlantis", "From a Buick 8", "The Body", "Night Shift"]
+      },
+      "aliases": {
+        "The Shawshank Redemption": ["Shawshank", "Rita Hayworth and Shawshank Redemption"]
+      }
+    },
+    {
+      "slug": "movie-musical",
+      "text": "Name a movie musical",
+      "difficulty": 2,
+      "gem": "Singin' in the Rain",
+      "redHerrings": ["The Greatest Showman"],
+      "tiers": {
+        "plankton": ["Grease", "The Sound of Music", "Mamma Mia!", "Les Misérables", "La La Land"],
+        "shoal": ["The Wizard of Oz", "West Side Story", "Chicago", "Hairspray", "Moulin Rouge!", "Wicked", "Mary Poppins", "Into the Woods", "Dreamgirls", "Rocketman"],
+        "rare_catch": ["My Fair Lady", "The Rocky Horror Picture Show", "Cabaret", "Fiddler on the Roof", "Annie", "Oliver!", "Sweeney Todd", "Rent", "Little Shop of Horrors", "Willy Wonka & the Chocolate Factory", "Hamilton", "Mean Girls", "Pitch Perfect", "High School Musical", "Footloose", "Dirty Dancing", "Phantom of the Opera", "Evita"],
+        "deep_cut": ["An American in Paris", "Meet Me in St. Louis", "Gigi", "Oklahoma!", "South Pacific", "The King and I", "Guys and Dolls", "Funny Girl", "Hello, Dolly!", "Seven Brides for Seven Brothers", "Top Hat", "Gentlemen Prefer Blondes", "Jesus Christ Superstar", "Hedwig and the Angry Inch", "Dancer in the Dark", "Across the Universe", "The Umbrellas of Cherbourg", "Tommy"]
+      },
+      "aliases": {
+        "Les Misérables": ["Les Mis"],
+        "Willy Wonka & the Chocolate Factory": ["Willy Wonka"],
+        "The Rocky Horror Picture Show": ["Rocky Horror"]
+      }
+    },
+    {
+      "slug": "talk-show-host",
+      "text": "Name a TV talk show host",
+      "difficulty": 2,
+      "gem": "Dick Cavett",
+      "redHerrings": ["Oprah Winfrey"],
+      "tiers": {
+        "plankton": ["Jimmy Fallon", "Ellen DeGeneres", "Jimmy Kimmel", "Stephen Colbert", "David Letterman"],
+        "shoal": ["Conan O'Brien", "Jay Leno", "Johnny Carson", "James Corden", "Seth Meyers", "Trevor Noah", "Jon Stewart", "Graham Norton", "Kelly Clarkson", "Drew Barrymore"],
+        "rare_catch": ["Dr. Phil", "Jerry Springer", "Wendy Williams", "Craig Ferguson", "Larry King", "Arsenio Hall", "John Oliver", "Bill Maher", "Steve Harvey", "Andy Cohen", "Chelsea Handler", "Rosie O'Donnell", "Montel Williams", "Maury Povich", "Kelly Ripa", "Regis Philbin", "Jonathan Ross", "Michael Parkinson"],
+        "deep_cut": ["Merv Griffin", "Phil Donahue", "Sally Jessy Raphael", "Ricki Lake", "Jenny Jones", "Geraldo Rivera", "Tom Snyder", "Jack Paar", "Steve Allen", "Carson Daly", "Craig Kilborn", "Pete Holmes", "Lilly Singh", "Samantha Bee", "Hasan Minhaj", "Taylor Tomlinson", "Joan Rivers", "Tavis Smiley"]
+      },
+      "aliases": {
+        "Dr. Phil": ["Phil McGraw"],
+        "Maury Povich": ["Maury"]
+      }
+    },
+    {
+      "slug": "kids-tv-show",
+      "text": "Name a kids' TV show (not a cartoon)",
+      "difficulty": 2,
+      "gem": "Pee-wee's Playhouse",
+      "redHerrings": ["Sesame Street"],
+      "tiers": {
+        "plankton": ["Barney & Friends", "Mister Rogers' Neighborhood", "Teletubbies", "Bill Nye the Science Guy", "iCarly"],
+        "shoal": ["Hannah Montana", "Power Rangers", "Blue's Clues", "Wizards of Waverly Place", "The Suite Life of Zack & Cody", "Drake & Josh", "Zoey 101", "Lizzie McGuire", "Victorious", "Reading Rainbow"],
+        "rare_catch": ["Sabrina the Teenage Witch", "Goosebumps", "Are You Afraid of the Dark?", "Kenan & Kel", "All That", "That's So Raven", "Good Luck Charlie", "Boy Meets World", "The Wiggles", "Lazy Town", "Fraggle Rock", "Thomas & Friends", "Ghostwriter", "Zoom", "Shining Time Station", "Blue Peter", "Jessie", "Sam & Cat"],
+        "deep_cut": ["Square One TV", "3-2-1 Contact", "The Electric Company", "Captain Kangaroo", "Romper Room", "Lamb Chop's Play-Along", "Eureeka's Castle", "Allegra's Window", "Gullah Gullah Island", "Bear in the Big Blue House", "The Big Comfy Couch", "Wishbone", "Kratts' Creatures", "Beakman's World", "Legends of the Hidden Temple", "Double Dare", "Grange Hill", "Byker Grove"]
+      },
+      "aliases": {
+        "Barney & Friends": ["Barney"],
+        "Mister Rogers' Neighborhood": ["Mister Rogers", "Mr. Rogers"],
+        "Thomas & Friends": ["Thomas the Tank Engine"],
+        "Power Rangers": ["Mighty Morphin Power Rangers"],
+        "The Suite Life of Zack & Cody": ["Suite Life"]
+      }
+    },
+    {
+      "slug": "netflix-original",
+      "text": "Name a Netflix original series",
+      "difficulty": 2,
+      "gem": "BoJack Horseman",
+      "redHerrings": ["Squid Game"],
+      "tiers": {
+        "plankton": ["Stranger Things", "Wednesday", "The Crown", "Bridgerton", "Money Heist"],
+        "shoal": ["Orange Is the New Black", "House of Cards", "Ozark", "Narcos", "The Witcher", "Black Mirror", "Cobra Kai", "Emily in Paris", "Outer Banks", "13 Reasons Why"],
+        "rare_catch": ["Dark", "Mindhunter", "The Umbrella Academy", "Sex Education", "Lupin", "The Queen's Gambit", "Never Have I Ever", "Russian Doll", "Sweet Tooth", "Locke & Key", "You", "Tiger King", "Love Is Blind", "Arcane", "Elite", "Baby Reindeer", "One Piece", "Beef"],
+        "deep_cut": ["Hemlock Grove", "Sense8", "The OA", "Unbreakable Kimmy Schmidt", "Grace and Frankie", "Master of None", "GLOW", "Maniac", "Midnight Mass", "The Haunting of Hill House", "Kingdom", "Alice in Borderland", "Dead to Me", "Big Mouth", "Lilyhammer", "Marco Polo", "Atypical", "Godless"]
+      },
+      "aliases": {
+        "Money Heist": ["La Casa de Papel"],
+        "Orange Is the New Black": ["OITNB"]
+      }
+    },
+    {
+      "slug": "stand-up-comedian",
+      "text": "Name a stand-up comedian",
+      "difficulty": 2,
+      "gem": "Mitch Hedberg",
+      "redHerrings": ["Jerry Seinfeld"],
+      "tiers": {
+        "plankton": ["Kevin Hart", "Dave Chappelle", "Eddie Murphy", "Chris Rock", "Robin Williams"],
+        "shoal": ["George Carlin", "Richard Pryor", "John Mulaney", "Bill Burr", "Ali Wong", "Jim Gaffigan", "Sebastian Maniscalco", "Ricky Gervais", "Amy Schumer", "Louis C.K."],
+        "rare_catch": ["Hasan Minhaj", "Trevor Noah", "Tom Segura", "Joe Rogan", "Sarah Silverman", "Steve Martin", "Joan Rivers", "Bo Burnham", "Nate Bargatze", "Matt Rife", "Jo Koy", "Gabriel Iglesias", "Tiffany Haddish", "Wanda Sykes", "Iliza Shlesinger", "Russell Peters", "Taylor Tomlinson", "Shane Gillis"],
+        "deep_cut": ["Lenny Bruce", "Bill Hicks", "Sam Kinison", "Rodney Dangerfield", "Andy Kaufman", "Steven Wright", "Maria Bamford", "Tig Notaro", "Patton Oswalt", "Hannah Gadsby", "Stewart Lee", "Daniel Kitson", "Eddie Izzard", "Dylan Moran", "Norm Macdonald", "Paul Mooney", "Moms Mabley", "Phyllis Diller"]
+      },
+      "aliases": {
+        "Gabriel Iglesias": ["Fluffy"]
+      }
+    },
+    {
+      "slug": "animated-animal-character",
+      "text": "Name a famous cartoon animal character",
+      "difficulty": 1,
+      "gem": "Snagglepuss",
+      "redHerrings": ["Mickey Mouse"],
+      "tiers": {
+        "plankton": ["Bugs Bunny", "Donald Duck", "Scooby-Doo", "Garfield", "Snoopy"],
+        "shoal": ["Daffy Duck", "Tom and Jerry", "Winnie the Pooh", "Goofy", "Pluto", "Tweety", "Sylvester", "Road Runner", "Wile E. Coyote", "Porky Pig"],
+        "rare_catch": ["Pepé Le Pew", "Yogi Bear", "Woody Woodpecker", "Pink Panther", "Felix the Cat", "Simba", "Bambi", "Dumbo", "Sonic the Hedgehog", "Bluey", "Peppa Pig", "SpongeBob SquarePants", "Patrick Star", "Brian Griffin", "Odie", "Foghorn Leghorn", "Taz", "Huckleberry Hound"],
+        "deep_cut": ["Top Cat", "Quick Draw McGraw", "Mighty Mouse", "Heckle and Jeckle", "Droopy", "Tennessee Tuxedo", "Underdog", "Secret Squirrel", "Hong Kong Phooey", "Deputy Dawg", "Speedy Gonzales", "Gossamer", "Atom Ant", "Muttley", "Augie Doggie", "Snooper and Blabber", "Magilla Gorilla", "Wally Gator"]
+      },
+      "aliases": {
+        "Scooby-Doo": ["Scooby"],
+        "Winnie the Pooh": ["Pooh", "Pooh Bear"],
+        "Taz": ["Tasmanian Devil"],
+        "SpongeBob SquarePants": ["SpongeBob"],
+        "Wile E. Coyote": ["Coyote"]
+      }
+    },
+    {
+      "slug": "war-movie",
+      "text": "Name a war movie",
+      "difficulty": 2,
+      "gem": "Come and See",
+      "redHerrings": ["Saving Private Ryan"],
+      "tiers": {
+        "plankton": ["Dunkirk", "1917", "Platoon", "Full Metal Jacket", "Apocalypse Now"],
+        "shoal": ["Hacksaw Ridge", "Black Hawk Down", "Pearl Harbor", "Schindler's List", "The Hurt Locker", "American Sniper", "Inglourious Basterds", "Top Gun", "Fury", "Band of Brothers"],
+        "rare_catch": ["The Deer Hunter", "Letters from Iwo Jima", "Jarhead", "Glory", "Patton", "The Thin Red Line", "Lone Survivor", "Zero Dark Thirty", "Enemy at the Gates", "Downfall", "All Quiet on the Western Front", "The Great Escape", "The Dirty Dozen", "Bridge on the River Kwai", "Born on the Fourth of July", "We Were Soldiers", "Tora! Tora! Tora!", "Midway"],
+        "deep_cut": ["Paths of Glory", "Das Boot", "The Battle of Algiers", "Grave of the Fireflies", "Ran", "Cross of Iron", "Gallipoli", "Breaker Morant", "Three Kings", "Waltz with Bashir", "Beasts of No Nation", "The Big Red One", "A Bridge Too Far", "Where Eagles Dare", "Kelly's Heroes", "Stalingrad", "Ivan's Childhood", "The Cranes Are Flying"]
+      },
+      "aliases": {}
+    }
+  ]
+}

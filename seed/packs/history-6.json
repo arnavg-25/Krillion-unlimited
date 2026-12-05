@@ -1,0 +1,230 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "ancient-greek-roman",
+      "text": "Name a famous ancient Greek or Roman person",
+      "difficulty": 2,
+      "gem": "Archimedes",
+      "redHerrings": ["Julius Caesar"],
+      "tiers": {
+        "plankton": ["Socrates", "Plato", "Aristotle", "Alexander the Great", "Augustus"],
+        "shoal": ["Nero", "Cicero", "Homer", "Pythagoras", "Caligula", "Marcus Aurelius", "Hippocrates", "Spartacus", "Mark Antony", "Euclid"],
+        "rare_catch": ["Pericles", "Leonidas", "Herodotus", "Sophocles", "Euripides", "Aeschylus", "Aristophanes", "Hannibal", "Virgil", "Ovid", "Seneca", "Pompey", "Brutus", "Constantine", "Hadrian", "Trajan", "Diogenes", "Sappho"],
+        "deep_cut": ["Thucydides", "Xenophon", "Demosthenes", "Solon", "Cleisthenes", "Themistocles", "Alcibiades", "Epicurus", "Zeno", "Heraclitus", "Democritus", "Ptolemy", "Galen", "Pliny the Elder", "Tacitus", "Livy", "Cato the Elder", "Scipio Africanus"]
+      },
+      "aliases": {
+        "Augustus": ["Octavian", "Caesar Augustus"],
+        "Julius Caesar": ["Caesar"],
+        "Alexander the Great": ["Alexander"],
+        "Brutus": ["Marcus Brutus"],
+        "Constantine": ["Constantine the Great"]
+      }
+    },
+    {
+      "slug": "wwii-leader-general",
+      "text": "Name a World War II leader or general",
+      "difficulty": 2,
+      "gem": "Georgy Zhukov",
+      "redHerrings": ["Adolf Hitler"],
+      "tiers": {
+        "plankton": ["Winston Churchill", "Franklin D. Roosevelt", "Joseph Stalin", "Dwight D. Eisenhower", "Benito Mussolini"],
+        "shoal": ["Douglas MacArthur", "George S. Patton", "Bernard Montgomery", "Erwin Rommel", "Charles de Gaulle", "Hirohito", "Harry S. Truman", "Hideki Tojo", "Chester Nimitz"],
+        "rare_catch": ["Omar Bradley", "George C. Marshall", "Hermann Göring", "Heinrich Himmler", "Joseph Goebbels", "Isoroku Yamamoto", "Chiang Kai-shek", "Philippe Pétain", "Francisco Franco", "Neville Chamberlain", "Clement Attlee", "William Halsey", "Mark Clark", "Karl Dönitz", "Heinz Guderian", "Vyacheslav Molotov", "Rudolf Hess", "Albert Speer"],
+        "deep_cut": ["Konstantin Rokossovsky", "Ivan Konev", "Vasily Chuikov", "Gerd von Rundstedt", "Erich von Manstein", "Wilhelm Keitel", "Alfred Jodl", "Friedrich Paulus", "Arthur Harris", "Hugh Dowding", "Bill Slim", "Claude Auchinleck", "Archibald Wavell", "Tomoyuki Yamashita", "Raymond Spruance", "Curtis LeMay", "Władysław Sikorski", "Josip Broz Tito"]
+      },
+      "aliases": {
+        "Franklin D. Roosevelt": ["FDR", "Roosevelt"],
+        "Winston Churchill": ["Churchill"],
+        "Dwight D. Eisenhower": ["Eisenhower", "Ike"],
+        "George S. Patton": ["Patton"],
+        "Bernard Montgomery": ["Monty"],
+        "Erwin Rommel": ["Rommel", "Desert Fox"],
+        "Hermann Göring": ["Hermann Goering", "Göring"],
+        "Karl Dönitz": ["Karl Doenitz"],
+        "Arthur Harris": ["Bomber Harris"],
+        "Josip Broz Tito": ["Tito"]
+      }
+    },
+    {
+      "slug": "native-american-nation",
+      "text": "Name a Native American tribe or nation",
+      "difficulty": 2,
+      "gem": "Haudenosaunee",
+      "redHerrings": ["Aztec"],
+      "tiers": {
+        "plankton": ["Cherokee", "Navajo", "Apache", "Sioux", "Cheyenne"],
+        "shoal": ["Comanche", "Iroquois", "Hopi", "Mohawk", "Seminole", "Shawnee", "Lakota", "Pueblo", "Blackfoot", "Crow"],
+        "rare_catch": ["Choctaw", "Chickasaw", "Creek", "Ojibwe", "Pawnee", "Arapaho", "Shoshone", "Nez Perce", "Ute", "Kiowa", "Osage", "Zuni", "Mohican", "Wampanoag", "Lenape", "Dakota", "Cree", "Inuit"],
+        "deep_cut": ["Tlingit", "Haida", "Kwakwaka'wakw", "Salish", "Chumash", "Ohlone", "Pomo", "Yurok", "Paiute", "Tohono O'odham", "Akimel O'odham", "Powhatan", "Narragansett", "Pequot", "Oneida", "Onondaga", "Seneca", "Menominee"]
+      },
+      "aliases": {
+        "Navajo": ["Diné"],
+        "Sioux": ["Oceti Sakowin"],
+        "Ojibwe": ["Chippewa", "Anishinaabe"],
+        "Creek": ["Muscogee"],
+        "Lenape": ["Delaware"],
+        "Blackfoot": ["Blackfeet"],
+        "Haudenosaunee": ["Six Nations"]
+      }
+    },
+    {
+      "slug": "historical-disaster",
+      "text": "Name a famous historical disaster",
+      "difficulty": 2,
+      "gem": "Krakatoa eruption",
+      "redHerrings": ["Titanic"],
+      "tiers": {
+        "plankton": ["Chernobyl", "Pompeii", "Hurricane Katrina", "Great Fire of London", "Hindenburg"],
+        "shoal": ["Black Death", "San Francisco earthquake", "Fukushima", "Dust Bowl", "Spanish flu", "Great Chicago Fire", "2004 Indian Ocean tsunami", "Lusitania", "Challenger disaster", "Three Mile Island"],
+        "rare_catch": ["Irish Potato Famine", "Johnstown Flood", "Galveston hurricane", "Bhopal disaster", "Exxon Valdez", "Deepwater Horizon", "Mount St. Helens eruption", "Columbia disaster", "Haiti earthquake", "Tōhoku earthquake", "Great Kantō earthquake", "Lisbon earthquake", "Tunguska event", "Halifax Explosion", "Aberfan disaster", "Triangle Shirtwaist fire", "Great Molasses Flood", "Apollo 1"],
+        "deep_cut": ["Tambora eruption", "Laki eruption", "Shaanxi earthquake", "Tangshan earthquake", "Banqiao Dam failure", "Bhola cyclone", "Great Smog of London", "Piper Alpha", "Mont Blanc tunnel fire", "Sultana disaster", "General Slocum", "Eastland disaster", "Tenerife airport disaster", "Kyshtym disaster", "Vajont Dam", "St. Francis Dam", "Peshtigo fire", "Armero tragedy"]
+      },
+      "aliases": {
+        "Titanic": ["Sinking of the Titanic", "RMS Titanic"],
+        "Chernobyl": ["Chernobyl disaster"],
+        "Pompeii": ["Eruption of Vesuvius", "Vesuvius"],
+        "Black Death": ["The Plague", "Bubonic plague"],
+        "San Francisco earthquake": ["1906 San Francisco earthquake"],
+        "Spanish flu": ["1918 flu pandemic"],
+        "2004 Indian Ocean tsunami": ["Boxing Day tsunami"],
+        "Irish Potato Famine": ["Great Famine"],
+        "Tōhoku earthquake": ["2011 Japan tsunami"],
+        "Krakatoa eruption": ["Krakatoa"]
+      }
+    },
+    {
+      "slug": "extinct-language",
+      "text": "Name an ancient or extinct language",
+      "difficulty": 3,
+      "gem": "Linear B",
+      "redHerrings": ["Latin"],
+      "tiers": {
+        "plankton": ["Ancient Greek", "Sanskrit", "Old English", "Egyptian hieroglyphs", "Aramaic"],
+        "shoal": ["Sumerian", "Akkadian", "Old Norse", "Biblical Hebrew", "Gothic", "Etruscan", "Coptic", "Mayan", "Phoenician"],
+        "rare_catch": ["Hittite", "Middle English", "Old French", "Old High German", "Ancient Egyptian", "Pali", "Cornish", "Manx", "Babylonian", "Elamite", "Classical Chinese", "Classical Nahuatl", "Old Irish", "Prakrit", "Avestan", "Old Persian", "Tocharian", "Ugaritic"],
+        "deep_cut": ["Linear A", "Minoan", "Luwian", "Lydian", "Lycian", "Phrygian", "Oscan", "Umbrian", "Gaulish", "Pictish", "Dalmatian", "Polabian", "Old Prussian", "Norn", "Ge'ez", "Meroitic", "Sogdian", "Mozarabic"]
+      },
+      "aliases": {
+        "Old English": ["Anglo-Saxon"],
+        "Egyptian hieroglyphs": ["Hieroglyphics", "Hieroglyphs"],
+        "Mayan": ["Classic Maya"],
+        "Biblical Hebrew": ["Ancient Hebrew"],
+        "Classical Chinese": ["Literary Chinese"]
+      }
+    },
+    {
+      "slug": "us-first-lady",
+      "text": "Name a US First Lady",
+      "difficulty": 2,
+      "gem": "Dolley Madison",
+      "redHerrings": ["Jacqueline Kennedy"],
+      "tiers": {
+        "plankton": ["Michelle Obama", "Eleanor Roosevelt", "Hillary Clinton", "Melania Trump", "Jill Biden"],
+        "shoal": ["Laura Bush", "Nancy Reagan", "Barbara Bush", "Martha Washington", "Abigail Adams", "Rosalynn Carter", "Betty Ford", "Mary Todd Lincoln", "Lady Bird Johnson"],
+        "rare_catch": ["Pat Nixon", "Mamie Eisenhower", "Bess Truman", "Edith Wilson", "Lou Henry Hoover", "Grace Coolidge", "Florence Harding", "Helen Taft", "Edith Roosevelt", "Ida McKinley", "Frances Cleveland", "Julia Grant", "Lucy Hayes", "Caroline Harrison", "Ellen Wilson", "Louisa Adams", "Rachel Jackson"],
+        "deep_cut": ["Elizabeth Monroe", "Hannah Van Buren", "Anna Harrison", "Letitia Tyler", "Julia Tyler", "Sarah Polk", "Margaret Taylor", "Abigail Fillmore", "Jane Pierce", "Harriet Lane", "Eliza Johnson", "Lucretia Garfield", "Mary Arthur McElroy", "Martha Jefferson Randolph", "Emily Donelson", "Angelica Van Buren", "Priscilla Tyler", "Mary Harrison McKee"]
+      },
+      "aliases": {
+        "Jacqueline Kennedy": ["Jackie Kennedy", "Jackie O", "Jacqueline Kennedy Onassis"],
+        "Lady Bird Johnson": ["Lady Bird"],
+        "Lucy Hayes": ["Lemonade Lucy"]
+      }
+    },
+    {
+      "slug": "pre-1900-invention",
+      "text": "Name an invention from before 1900",
+      "difficulty": 2,
+      "gem": "Astrolabe",
+      "redHerrings": ["The wheel"],
+      "tiers": {
+        "plankton": ["Light bulb", "Telephone", "Printing press", "Steam engine", "Telegraph"],
+        "shoal": ["Compass", "Gunpowder", "Paper", "Telescope", "Microscope", "Camera", "Phonograph", "Sewing machine", "Bicycle", "Cotton gin"],
+        "rare_catch": ["Dynamite", "Typewriter", "Refrigerator", "Barbed wire", "Elevator", "Stethoscope", "Vaccine", "Pasteurization", "Battery", "Electric motor", "Locomotive", "Steamboat", "Hot air balloon", "Mechanical clock", "Eyeglasses", "Automobile", "Revolver", "Radio"],
+        "deep_cut": ["Spinning jenny", "Flying shuttle", "Water frame", "Seed drill", "Abacus", "Aqueduct", "Antikythera mechanism", "Archimedes' screw", "Leyden jar", "Daguerreotype", "Jacquard loom", "Difference engine", "Bessemer process", "Vulcanized rubber", "Safety pin", "Zoetrope", "Gyroscope", "Mason jar"]
+      },
+      "aliases": {
+        "Light bulb": ["Incandescent light bulb"],
+        "Steam engine": ["Steam engines"],
+        "Automobile": ["Car", "Motor car"],
+        "Locomotive": ["Steam locomotive", "Train"],
+        "Vaccine": ["Smallpox vaccine", "Vaccination"],
+        "Mechanical clock": ["Clock"],
+        "Eyeglasses": ["Glasses", "Spectacles"]
+      }
+    },
+    {
+      "slug": "archaeological-discovery",
+      "text": "Name a famous archaeological discovery or site",
+      "difficulty": 3,
+      "gem": "Sutton Hoo",
+      "redHerrings": ["Tutankhamun's tomb"],
+      "tiers": {
+        "plankton": ["Pompeii", "Terracotta Army", "Rosetta Stone", "Machu Picchu", "Dead Sea Scrolls"],
+        "shoal": ["Stonehenge", "Lascaux cave paintings", "Troy", "Ötzi the Iceman", "Lucy", "Chichen Itza", "Easter Island statues", "Angkor Wat", "Petra", "Knossos"],
+        "rare_catch": ["Göbekli Tepe", "Herculaneum", "Mohenjo-daro", "Ur", "Nineveh", "Mycenae", "Antikythera mechanism", "Nazca Lines", "Teotihuacan", "Çatalhöyük", "Skara Brae", "Valley of the Kings", "Great Zimbabwe", "Olduvai Gorge", "Mary Rose", "Vasa", "Staffordshire Hoard", "Richard III's skeleton"],
+        "deep_cut": ["Nebra sky disc", "Venus of Willendorf", "Tollund Man", "Lindow Man", "Oseberg ship", "Sanxingdui", "Mawangdui", "Ebla tablets", "Amarna letters", "Ishtar Gate", "Cyrus Cylinder", "Uluburun shipwreck", "Vindolanda tablets", "Hoxne Hoard", "L'Anse aux Meadows", "Cahokia", "Taung Child", "Chauvet Cave"]
+      },
+      "aliases": {
+        "Tutankhamun's tomb": ["King Tut's tomb", "Tutankhamun"],
+        "Ötzi the Iceman": ["Ötzi", "The Iceman"],
+        "Lascaux cave paintings": ["Lascaux"],
+        "Easter Island statues": ["Moai"],
+        "Richard III's skeleton": ["Richard III"]
+      }
+    },
+    {
+      "slug": "saint",
+      "text": "Name a saint",
+      "difficulty": 2,
+      "gem": "Saint Brendan",
+      "redHerrings": ["Saint Nicholas"],
+      "tiers": {
+        "plankton": ["Saint Patrick", "Saint Peter", "Saint Paul", "Saint Francis of Assisi", "Joan of Arc"],
+        "shoal": ["Saint George", "Saint Valentine", "Mother Teresa", "Saint Andrew", "Saint Christopher", "Saint John", "Saint Michael", "Saint Joseph", "Saint Anthony", "Saint Mary"],
+        "rare_catch": ["Saint David", "Saint Augustine", "Saint Thomas Aquinas", "Saint Jude", "Saint Matthew", "Saint Mark", "Saint Luke", "Saint Stephen", "Saint Thomas", "Saint Bernadette", "Saint Teresa of Ávila", "Saint Catherine", "Saint Benedict", "Saint Ignatius of Loyola", "Saint Sebastian", "Saint Lucy", "Saint Agnes", "Saint Jerome"],
+        "deep_cut": ["Saint Columba", "Saint Swithin", "Saint Cuthbert", "Saint Bede", "Saint Dunstan", "Saint Aidan", "Saint Kevin", "Saint Brigid", "Saint Kateri Tekakwitha", "Saint Padre Pio", "Saint Faustina", "Saint Thérèse of Lisieux", "Saint Hildegard", "Saint Isidore", "Saint Expedite", "Saint Wenceslaus", "Saint Olaf", "Saint Vitus"]
+      },
+      "aliases": {
+        "Saint Nicholas": ["St. Nicholas", "Santa Claus"],
+        "Saint Patrick": ["St. Patrick"],
+        "Saint Peter": ["St. Peter"],
+        "Saint Paul": ["St. Paul"],
+        "Saint Francis of Assisi": ["St. Francis", "Saint Francis"],
+        "Saint George": ["St. George"],
+        "Saint Valentine": ["St. Valentine"],
+        "Mother Teresa": ["Saint Teresa of Calcutta"],
+        "Saint Mary": ["Virgin Mary", "Mary"],
+        "Saint Thomas Aquinas": ["Thomas Aquinas", "Aquinas"],
+        "Saint Augustine": ["Augustine of Hippo"],
+        "Saint Padre Pio": ["Padre Pio"],
+        "Saint Bede": ["Venerable Bede"]
+      }
+    },
+    {
+      "slug": "conqueror-commander",
+      "text": "Name a famous conqueror or military commander",
+      "difficulty": 2,
+      "gem": "Sundiata Keita",
+      "redHerrings": ["Napoleon"],
+      "tiers": {
+        "plankton": ["Alexander the Great", "Julius Caesar", "Genghis Khan", "Attila the Hun", "Hannibal"],
+        "shoal": ["Charlemagne", "William the Conqueror", "Saladin", "Tamerlane", "Kublai Khan", "Cyrus the Great", "Hernán Cortés", "Francisco Pizarro", "George Washington", "Richard the Lionheart"],
+        "rare_catch": ["Duke of Wellington", "Shaka Zulu", "Simón Bolívar", "Suleiman the Magnificent", "Mehmed the Conqueror", "Ramesses II", "Xerxes", "Darius the Great", "Scipio Africanus", "Belisarius", "Frederick the Great", "Gustavus Adolphus", "Peter the Great", "Horatio Nelson", "Oda Nobunaga", "Tokugawa Ieyasu", "Robert the Bruce", "El Cid"],
+        "deep_cut": ["Sargon of Akkad", "Tiglath-Pileser III", "Ashoka", "Chandragupta Maurya", "Qin Shi Huang", "Subutai", "Babur", "Akbar", "Nader Shah", "Toyotomi Hideyoshi", "Mansa Musa", "Tecumseh", "Moctezuma", "Pachacuti", "Brian Boru", "Alfred the Great", "Cnut the Great", "Jan Žižka"]
+      },
+      "aliases": {
+        "Napoleon": ["Napoleon Bonaparte", "Bonaparte"],
+        "Tamerlane": ["Timur"],
+        "Hernán Cortés": ["Cortés"],
+        "Shaka Zulu": ["Shaka"],
+        "Simón Bolívar": ["Bolívar"],
+        "Duke of Wellington": ["Wellington"],
+        "Horatio Nelson": ["Admiral Nelson", "Lord Nelson"],
+        "Richard the Lionheart": ["Richard I"],
+        "Qin Shi Huang": ["First Emperor of China"]
+      }
+    }
+  ]
+}

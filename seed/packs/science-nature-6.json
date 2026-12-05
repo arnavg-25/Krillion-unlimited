@@ -1,0 +1,196 @@
+{
+  "$schema": "../schema.json",
+  "pack": "science-nature",
+  "prompts": [
+    {
+      "slug": "mathematician",
+      "text": "Name a famous mathematician",
+      "difficulty": 3,
+      "gem": "Srinivasa Ramanujan",
+      "redHerrings": ["Isaac Newton"],
+      "tiers": {
+        "plankton": ["Pythagoras", "Blaise Pascal", "Euclid", "Archimedes", "Alan Turing"],
+        "shoal": ["Leonhard Euler", "Carl Friedrich Gauss", "René Descartes", "Hypatia", "Fibonacci", "John Nash", "Ada Lovelace", "Gottfried Leibniz", "Pierre de Fermat", "Katherine Johnson"],
+        "rare_catch": ["Bernhard Riemann", "Kurt Gödel", "Georg Cantor", "David Hilbert", "Emmy Noether", "Évariste Galois", "Henri Poincaré", "Joseph-Louis Lagrange", "Pierre-Simon Laplace", "John von Neumann", "Terence Tao", "Andrew Wiles", "Grigori Perelman", "Paul Erdős", "Thales", "Al-Khwarizmi", "Benoit Mandelbrot", "George Boole"],
+        "deep_cut": ["Brahmagupta", "Aryabhata", "Omar Khayyam", "Niels Henrik Abel", "Augustin-Louis Cauchy", "Sophie Germain", "Sofia Kovalevskaya", "Alexander Grothendieck", "Maryam Mirzakhani", "John Conway", "Jakob Bernoulli", "Joseph Fourier", "Carl Jacobi", "Felix Klein", "Hermann Weyl", "G.H. Hardy", "Diophantus", "Eratosthenes"]
+      },
+      "aliases": {
+        "Isaac Newton": ["Newton"],
+        "Leonhard Euler": ["Euler"],
+        "Carl Friedrich Gauss": ["Gauss"],
+        "René Descartes": ["Descartes"],
+        "Alan Turing": ["Turing"],
+        "Gottfried Leibniz": ["Leibniz"],
+        "Pierre de Fermat": ["Fermat"],
+        "Paul Erdős": ["Erdos"],
+        "Al-Khwarizmi": ["Muhammad ibn Musa al-Khwarizmi"],
+        "Srinivasa Ramanujan": ["Ramanujan"]
+      }
+    },
+    {
+      "slug": "programming-language",
+      "text": "Name a programming language",
+      "difficulty": 2,
+      "gem": "COBOL",
+      "redHerrings": ["Python"],
+      "tiers": {
+        "plankton": ["JavaScript", "Java", "C++", "C", "C#"],
+        "shoal": ["Assembly", "Ruby", "PHP", "Swift", "Go", "Rust", "TypeScript", "SQL", "Kotlin", "R", "Scratch"],
+        "rare_catch": ["Perl", "Lua", "Haskell", "Scala", "MATLAB", "Fortran", "Visual Basic", "PowerShell", "Objective-C", "Dart", "Julia", "Lisp", "Pascal", "BASIC", "Bash", "Elixir", "Clojure", "Prolog"],
+        "deep_cut": ["Ada", "ALGOL", "Smalltalk", "OCaml", "F#", "Erlang", "Zig", "Nim", "Crystal", "Racket", "Scheme", "APL", "Forth", "Logo", "Delphi", "Groovy", "Brainfuck", "Elm"]
+      },
+      "aliases": {
+        "JavaScript": ["JS"],
+        "C++": ["CPP"],
+        "Go": ["Golang"],
+        "TypeScript": ["TS"],
+        "Visual Basic": ["VB", "VBA"],
+        "Bash": ["Shell"]
+      }
+    },
+    {
+      "slug": "medication",
+      "text": "Name a medicine or over-the-counter drug",
+      "difficulty": 2,
+      "gem": "Pepto-Bismol",
+      "redHerrings": ["Aspirin"],
+      "tiers": {
+        "plankton": ["Tylenol", "Advil", "Ibuprofen", "Benadryl", "NyQuil"],
+        "shoal": ["Penicillin", "Insulin", "Claritin", "Zyrtec", "Aleve", "Motrin", "Sudafed", "Tums", "Robitussin", "Xanax", "Adderall", "Prozac", "Viagra", "Ozempic"],
+        "rare_catch": ["Amoxicillin", "Zoloft", "Lexapro", "Lipitor", "Metformin", "Prednisone", "Melatonin", "Imodium", "Allegra", "Flonase", "DayQuil", "Mucinex", "Zantac", "Prilosec", "Excedrin", "Midol", "Dramamine", "Morphine"],
+        "deep_cut": ["Warfarin", "Lisinopril", "Atorvastatin", "Levothyroxine", "Gabapentin", "Albuterol", "EpiPen", "Ritalin", "Lithium", "Valium", "Ambien", "Tamiflu", "Paxlovid", "Wegovy", "Mounjaro", "Accutane", "Doxycycline", "Naloxone"]
+      },
+      "aliases": {
+        "Tylenol": ["Acetaminophen", "Paracetamol", "Panadol"],
+        "Advil": ["Nurofen"],
+        "Benadryl": ["Diphenhydramine"],
+        "Aleve": ["Naproxen"],
+        "Claritin": ["Loratadine"],
+        "Zyrtec": ["Cetirizine"],
+        "Prozac": ["Fluoxetine"],
+        "Zoloft": ["Sertraline"],
+        "Xanax": ["Alprazolam"],
+        "Viagra": ["Sildenafil"],
+        "Ozempic": ["Semaglutide"],
+        "Imodium": ["Loperamide"],
+        "Albuterol": ["Ventolin", "Salbutamol"],
+        "Naloxone": ["Narcan"],
+        "Valium": ["Diazepam"],
+        "Accutane": ["Isotretinoin"]
+      }
+    },
+    {
+      "slug": "rodent",
+      "text": "Name a rodent",
+      "difficulty": 2,
+      "gem": "Naked Mole-rat",
+      "redHerrings": ["Mouse"],
+      "tiers": {
+        "plankton": ["Rat", "Squirrel", "Hamster", "Guinea Pig", "Beaver"],
+        "shoal": ["Lemming", "Chipmunk", "Gerbil", "Porcupine", "Capybara", "Chinchilla", "Groundhog", "Prairie Dog", "Gopher"],
+        "rare_catch": ["Vole", "Cotton Rat", "Marmot", "Muskrat", "Dormouse", "Flying Squirrel", "Jerboa", "Degu", "Nutria", "Agouti", "Paca", "Mara", "Kangaroo Rat", "Pack Rat", "Kangaroo Mouse", "Hutia", "Pocket Gopher", "Spiny Mouse"],
+        "deep_cut": ["Viscacha", "Tuco-tuco", "Springhare", "Gundi", "Jird", "Hopping Mouse", "Mole Vole", "Blesmol", "Dassie Rat", "Cane Rat", "Pacarana", "Brush-tailed Porcupine", "Ground Squirrel", "Red Squirrel", "Harvest Mouse", "Deer Mouse", "Water Vole", "Bamboo Rat"]
+      },
+      "aliases": {
+        "Groundhog": ["Woodchuck"],
+        "Guinea Pig": ["Cavy"],
+        "Pack Rat": ["Woodrat"],
+        "Nutria": ["Coypu"]
+      }
+    },
+    {
+      "slug": "nutrient",
+      "text": "Name a vitamin, mineral or nutrient",
+      "difficulty": 2,
+      "gem": "Selenium",
+      "redHerrings": ["Vitamin C"],
+      "tiers": {
+        "plankton": ["Protein", "Calcium", "Iron", "Vitamin D", "Fiber"],
+        "shoal": ["Vitamin A", "Vitamin B12", "Potassium", "Magnesium", "Zinc", "Carbohydrates", "Fat", "Vitamin E", "Vitamin K", "Sodium", "Omega-3"],
+        "rare_catch": ["Folic Acid", "Biotin", "Niacin", "Riboflavin", "Thiamine", "Vitamin B6", "Iodine", "Phosphorus", "Copper", "Manganese", "Sugar", "Water", "Electrolytes", "Amino Acids", "Antioxidants", "Collagen", "Fatty Acids", "Glucose"],
+        "deep_cut": ["Pantothenic Acid", "Chromium", "Molybdenum", "Fluoride", "Chloride", "Sulfur", "Cobalt", "Choline", "Lutein", "Lycopene", "Beta-carotene", "Inositol", "Carnitine", "Creatine", "Coenzyme Q10", "Polyphenols", "Flavonoids", "Starch"]
+      },
+      "aliases": {
+        "Fiber": ["Fibre", "Dietary fiber"],
+        "Vitamin B12": ["B12", "Cobalamin"],
+        "Folic Acid": ["Folate", "Vitamin B9"],
+        "Biotin": ["Vitamin B7"],
+        "Niacin": ["Vitamin B3"],
+        "Riboflavin": ["Vitamin B2"],
+        "Thiamine": ["Vitamin B1"],
+        "Pantothenic Acid": ["Vitamin B5"],
+        "Vitamin C": ["Ascorbic Acid"],
+        "Carbohydrates": ["Carbs"],
+        "Omega-3": ["Fish oil"],
+        "Coenzyme Q10": ["CoQ10"]
+      }
+    },
+    {
+      "slug": "muscle",
+      "text": "Name a muscle in the human body",
+      "difficulty": 3,
+      "gem": "Sartorius",
+      "redHerrings": ["Heart"],
+      "tiers": {
+        "plankton": ["Biceps", "Triceps", "Abs", "Quadriceps", "Hamstrings"],
+        "shoal": ["Glutes", "Calf", "Pectorals", "Deltoids", "Lats", "Diaphragm", "Traps", "Obliques", "Gluteus Maximus"],
+        "rare_catch": ["Rectus Abdominis", "Gastrocnemius", "Soleus", "Trapezius", "Latissimus Dorsi", "Rotator Cuff", "Hip Flexors", "Forearm", "Tongue", "Masseter", "Rhomboids", "Serratus Anterior", "Erector Spinae", "Adductors", "Hip Abductors", "Tibialis Anterior", "Pectoralis Major", "Brachialis"],
+        "deep_cut": ["Sternocleidomastoid", "Platysma", "Orbicularis Oculi", "Buccinator", "Temporalis", "Supraspinatus", "Infraspinatus", "Teres Major", "Teres Minor", "Subscapularis", "Psoas", "Iliacus", "Piriformis", "Gracilis", "Vastus Lateralis", "Rectus Femoris", "Stapedius", "Coracobrachialis"]
+      },
+      "aliases": {
+        "Abs": ["Abdominals", "Six-pack"],
+        "Quadriceps": ["Quads"],
+        "Hamstrings": ["Hamstring"],
+        "Biceps": ["Bicep"],
+        "Triceps": ["Tricep"],
+        "Pectorals": ["Pecs", "Chest"],
+        "Deltoids": ["Delts", "Shoulders"],
+        "Lats": ["Latissimus"],
+        "Traps": ["Trapezius muscles"],
+        "Calf": ["Calves"],
+        "Diaphragm": ["Diaphram"],
+        "Heart": ["Cardiac muscle", "Myocardium"]
+      }
+    },
+    {
+      "slug": "endangered-animal",
+      "text": "Name an endangered animal",
+      "difficulty": 2,
+      "gem": "Vaquita",
+      "redHerrings": ["Tiger"],
+      "tiers": {
+        "plankton": ["Giant Panda", "Rhino", "Polar Bear", "Elephant", "Orangutan"],
+        "shoal": ["Gorilla", "Snow Leopard", "Sea Turtle", "Blue Whale", "Red Panda", "Cheetah", "Chimpanzee", "Sea Otter", "California Condor", "Koala"],
+        "rare_catch": ["Amur Leopard", "Javan Rhino", "Sumatran Tiger", "Pangolin", "Axolotl", "Kakapo", "Manatee", "Bonobo", "Mountain Gorilla", "Black-footed Ferret", "Whooping Crane", "Hawksbill Turtle", "Red Wolf", "Leatherback Turtle", "African Wild Dog", "Ethiopian Wolf", "Monk Seal", "Gharial"],
+        "deep_cut": ["Saola", "Kouprey", "Addax", "Hirola", "Northern White Rhino", "Iberian Lynx", "Philippine Eagle", "Spoon-billed Sandpiper", "Bornean Orangutan", "Tapanuli Orangutan", "Cross River Gorilla", "Sumatran Elephant", "Yangtze Finless Porpoise", "Chinese Giant Salamander", "Kemp's Ridley", "Hainan Gibbon", "Riverine Rabbit", "Pygmy Hippo"]
+      },
+      "aliases": {
+        "Giant Panda": ["Panda"],
+        "Rhino": ["Rhinoceros"],
+        "Kemp's Ridley": ["Kemp's Ridley Sea Turtle"]
+      }
+    },
+    {
+      "slug": "extinct-animal",
+      "text": "Name an extinct animal (not a dinosaur)",
+      "difficulty": 2,
+      "gem": "Great Auk",
+      "redHerrings": ["Woolly Mammoth"],
+      "tiers": {
+        "plankton": ["Dodo", "Mastodon", "Sabre-toothed Tiger", "Megalodon", "Passenger Pigeon"],
+        "shoal": ["Tasmanian Tiger", "Glyptodon", "Dire Wolf", "Woolly Rhinoceros", "Moa", "Pterodactyl", "Quagga", "Giant Ground Sloth", "Trilobite", "Irish Elk"],
+        "rare_catch": ["Steller's Sea Cow", "Aurochs", "Cave Bear", "Haast's Eagle", "Elephant Bird", "Thylacosmilus", "Plesiosaur", "Mosasaur", "Ichthyosaur", "Dunkleosteus", "Titanoboa", "Megatherium", "Neanderthal", "Carolina Parakeet", "Western Black Rhino", "Baiji", "Pinta Island Tortoise", "Golden Toad"],
+        "deep_cut": ["Thylacoleo", "Diprotodon", "Megalania", "Gigantopithecus", "Paraceratherium", "Andrewsarchus", "Homotherium", "Arthropleura", "Meganeura", "Anomalocaris", "Hallucigenia", "Archelon", "Heath Hen", "Labrador Duck", "Bali Tiger", "Caspian Tiger", "Barbary Lion", "Pyrenean Ibex"]
+      },
+      "aliases": {
+        "Woolly Mammoth": ["Mammoth"],
+        "Sabre-toothed Tiger": ["Saber-toothed Tiger", "Smilodon", "Sabertooth"],
+        "Tasmanian Tiger": ["Thylacine"],
+        "Irish Elk": ["Megaloceros"],
+        "Pterodactyl": ["Pterosaur", "Pteranodon"],
+        "Baiji": ["Yangtze River Dolphin"],
+        "Pinta Island Tortoise": ["Lonesome George"]
+      }
+    }
+  ]
+}

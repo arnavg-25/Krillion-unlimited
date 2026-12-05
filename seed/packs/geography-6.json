@@ -1,0 +1,204 @@
+{
+  "$schema": "../schema.json",
+  "pack": "geography",
+  "prompts": [
+    {
+      "slug": "australia-nz-city",
+      "text": "Name a city or town in Australia or New Zealand",
+      "difficulty": 2,
+      "gem": "Coober Pedy",
+      "redHerrings": ["Sydney"],
+      "tiers": {
+        "plankton": ["Melbourne", "Brisbane", "Perth", "Auckland", "Adelaide"],
+        "shoal": ["Canberra", "Wellington", "Gold Coast", "Darwin", "Hobart", "Christchurch", "Cairns", "Queenstown", "Newcastle"],
+        "rare_catch": ["Alice Springs", "Townsville", "Geelong", "Wollongong", "Byron Bay", "Sunshine Coast", "Dunedin", "Hamilton", "Rotorua", "Tauranga", "Napier", "Nelson", "Ballarat", "Bendigo", "Toowoomba", "Launceston", "Broome", "Fremantle"],
+        "deep_cut": ["Kalgoorlie", "Mount Isa", "Wagga Wagga", "Dubbo", "Mildura", "Albury", "Tamworth", "Port Hedland", "Katherine", "Tennant Creek", "Invercargill", "Whanganui", "Palmerston North", "Gisborne", "Timaru", "Kaikōura", "Hokitika", "Wanaka"]
+      },
+      "aliases": {}
+    },
+    {
+      "slug": "uk-city-town",
+      "text": "Name a city or town in the UK",
+      "difficulty": 2,
+      "gem": "Llanfairpwllgwyngyll",
+      "redHerrings": ["London"],
+      "tiers": {
+        "plankton": ["Manchester", "Birmingham", "Liverpool", "Edinburgh", "Glasgow"],
+        "shoal": ["Leeds", "Bristol", "Cardiff", "Belfast", "Oxford", "Cambridge", "Newcastle", "Sheffield", "Brighton", "Bath"],
+        "rare_catch": ["Nottingham", "York", "Aberdeen", "Dundee", "Swansea", "Leicester", "Southampton", "Portsmouth", "Plymouth", "Coventry", "Norwich", "Exeter", "Canterbury", "Inverness", "Derry", "Stoke-on-Trent", "Blackpool", "Reading"],
+        "deep_cut": ["Stornoway", "Kirkwall", "Lerwick", "Truro", "Penzance", "St Davids", "Wick", "Thurso", "Berwick-upon-Tweed", "Hay-on-Wye", "Stratford-upon-Avon", "Whitby", "Durham", "Lancaster", "Carlisle", "Armagh", "Enniskillen", "Aberystwyth"]
+      },
+      "aliases": {
+        "Derry": ["Londonderry"],
+        "Newcastle": ["Newcastle upon Tyne"],
+        "Llanfairpwllgwyngyll": ["Llanfair PG", "Llanfairpwll"]
+      }
+    },
+    {
+      "slug": "caribbean-island",
+      "text": "Name a Caribbean island or country",
+      "difficulty": 2,
+      "gem": "Montserrat",
+      "redHerrings": ["Jamaica"],
+      "tiers": {
+        "plankton": ["Cuba", "Puerto Rico", "Bahamas", "Barbados", "Dominican Republic"],
+        "shoal": ["Haiti", "Aruba", "Trinidad", "Saint Lucia", "Turks and Caicos", "Cayman Islands", "US Virgin Islands", "Antigua"],
+        "rare_catch": ["Curaçao", "Bonaire", "Grenada", "Martinique", "Guadeloupe", "St. Barts", "St. Martin", "Anguilla", "British Virgin Islands", "Dominica", "St. Kitts", "Nevis", "Tobago", "St. Thomas", "St. Croix", "St. John", "Hispaniola", "Saint Vincent"],
+        "deep_cut": ["Saba", "Sint Eustatius", "Barbuda", "Vieques", "Culebra", "Isla de la Juventud", "Bequia", "Mustique", "Carriacou", "Marie-Galante", "Les Saintes", "Tortola", "Virgin Gorda", "Jost Van Dyke", "Grand Cayman", "Cayman Brac", "Andros", "Eleuthera"]
+      },
+      "aliases": {
+        "St. Barts": ["Saint Barthélemy", "St Barths"],
+        "St. Martin": ["Sint Maarten", "Saint Martin"],
+        "Trinidad": ["Trinidad and Tobago"],
+        "St. Kitts": ["Saint Kitts"]
+      }
+    },
+    {
+      "slug": "famous-museum",
+      "text": "Name a famous museum",
+      "difficulty": 2,
+      "gem": "Hermitage Museum",
+      "redHerrings": ["The Louvre"],
+      "tiers": {
+        "plankton": ["British Museum", "Metropolitan Museum of Art", "Smithsonian", "Museum of Modern Art", "Natural History Museum"],
+        "shoal": ["Guggenheim", "Uffizi", "Prado", "Rijksmuseum", "Vatican Museums", "Tate Modern", "Musée d'Orsay", "National Gallery", "American Museum of Natural History", "Getty Center"],
+        "rare_catch": ["Van Gogh Museum", "Art Institute of Chicago", "Victoria and Albert Museum", "Science Museum", "Centre Pompidou", "Acropolis Museum", "Egyptian Museum", "Grand Egyptian Museum", "Pergamon Museum", "Anne Frank House", "Musée de l'Orangerie", "National Air and Space Museum", "Field Museum", "Louvre Abu Dhabi", "Museum of Fine Arts Boston", "Rock and Roll Hall of Fame", "Holocaust Memorial Museum", "Musée Rodin"],
+        "deep_cut": ["Kunsthistorisches Museum", "Alte Pinakothek", "Museo Reina Sofía", "Thyssen-Bornemisza", "Pitt Rivers Museum", "Ashmolean", "Fitzwilliam Museum", "Kelvingrove", "Mauritshuis", "Tokyo National Museum", "National Palace Museum", "MONA", "Te Papa", "Barnes Foundation", "Frick Collection", "Isabella Stewart Gardner Museum", "Mütter Museum", "Museo Nacional de Antropología"]
+      },
+      "aliases": {
+        "Metropolitan Museum of Art": ["The Met", "Met Museum"],
+        "Smithsonian": ["Smithsonian Institution"],
+        "Museum of Modern Art": ["MoMA"],
+        "Guggenheim": ["Guggenheim Museum"],
+        "Uffizi": ["Uffizi Gallery"],
+        "Prado": ["Museo del Prado"],
+        "Hermitage Museum": ["The Hermitage", "State Hermitage"],
+        "Musée d'Orsay": ["Orsay"],
+        "Victoria and Albert Museum": ["V&A"],
+        "Centre Pompidou": ["Pompidou"],
+        "Getty Center": ["The Getty", "Getty Museum"],
+        "Museo Reina Sofía": ["Reina Sofia"]
+      }
+    },
+    {
+      "slug": "castle-palace",
+      "text": "Name a famous castle or palace",
+      "difficulty": 2,
+      "gem": "Neuschwanstein Castle",
+      "redHerrings": ["Buckingham Palace"],
+      "tiers": {
+        "plankton": ["Windsor Castle", "Versailles", "Edinburgh Castle", "Tower of London", "Kensington Palace"],
+        "shoal": ["Alhambra", "Forbidden City", "Hampton Court", "Balmoral", "Schönbrunn Palace", "Prague Castle", "Château de Chambord", "Blarney Castle", "Topkapı Palace", "Palace of Westminster"],
+        "rare_catch": ["Bran Castle", "Himeji Castle", "Hohenzollern Castle", "Mont-Saint-Michel", "Peterhof", "Winter Palace", "Potala Palace", "Mysore Palace", "Hearst Castle", "Biltmore", "Caernarfon Castle", "Conwy Castle", "Warwick Castle", "Leeds Castle", "Eilean Donan", "Stirling Castle", "Blenheim Palace", "Alcázar of Segovia"],
+        "deep_cut": ["Malbork Castle", "Château de Chenonceau", "Château Frontenac", "Sanssouci", "Pena Palace", "Hofburg", "Wawel Castle", "Bled Castle", "Spiš Castle", "Kronborg", "Matsumoto Castle", "Osaka Castle", "Gyeongbokgung", "Amber Fort", "Mehrangarh", "Krak des Chevaliers", "Castel Sant'Angelo", "Dunnottar Castle"]
+      },
+      "aliases": {
+        "Versailles": ["Palace of Versailles", "Château de Versailles"],
+        "Schönbrunn Palace": ["Schonbrunn"],
+        "Topkapı Palace": ["Topkapi"],
+        "Neuschwanstein Castle": ["Neuschwanstein"],
+        "Hampton Court": ["Hampton Court Palace"],
+        "Balmoral": ["Balmoral Castle"],
+        "Bran Castle": ["Dracula's Castle"],
+        "Pena Palace": ["Palácio da Pena"]
+      }
+    },
+    {
+      "slug": "indian-city",
+      "text": "Name a city in India",
+      "difficulty": 2,
+      "gem": "Varanasi",
+      "redHerrings": ["Mumbai"],
+      "tiers": {
+        "plankton": ["Delhi", "Bangalore", "Kolkata", "Chennai", "Hyderabad"],
+        "shoal": ["Jaipur", "Goa", "Agra", "Pune", "Ahmedabad", "New Delhi", "Chandigarh", "Lucknow", "Udaipur"],
+        "rare_catch": ["Kochi", "Amritsar", "Surat", "Indore", "Bhopal", "Mysore", "Jodhpur", "Rishikesh", "Shimla", "Darjeeling", "Patna", "Kanpur", "Nagpur", "Visakhapatnam", "Coimbatore", "Thiruvananthapuram", "Pondicherry", "Srinagar"],
+        "deep_cut": ["Madurai", "Hampi", "Pushkar", "Jaisalmer", "Bikaner", "Gwalior", "Ujjain", "Bhubaneswar", "Puri", "Guwahati", "Shillong", "Gangtok", "Leh", "Manali", "Dharamshala", "Mangalore", "Vadodara", "Nashik"]
+      },
+      "aliases": {
+        "Bangalore": ["Bengaluru"],
+        "Kolkata": ["Calcutta"],
+        "Chennai": ["Madras"],
+        "Mumbai": ["Bombay"],
+        "Kochi": ["Cochin"],
+        "Mysore": ["Mysuru"],
+        "Thiruvananthapuram": ["Trivandrum"],
+        "Pondicherry": ["Puducherry"],
+        "Mangalore": ["Mangaluru"],
+        "Visakhapatnam": ["Vizag"]
+      }
+    },
+    {
+      "slug": "japanese-city",
+      "text": "Name a city in Japan",
+      "difficulty": 2,
+      "gem": "Kanazawa",
+      "redHerrings": ["Tokyo"],
+      "tiers": {
+        "plankton": ["Kyoto", "Osaka", "Hiroshima", "Nagasaki", "Yokohama"],
+        "shoal": ["Sapporo", "Kobe", "Nagoya", "Nara", "Fukuoka", "Okinawa", "Sendai", "Hakone", "Nikko"],
+        "rare_catch": ["Kamakura", "Kawasaki", "Chiba", "Saitama", "Naha", "Kagoshima", "Kumamoto", "Takayama", "Matsumoto", "Himeji", "Hakodate", "Niigata", "Shizuoka", "Okayama", "Kitakyushu", "Fukushima", "Kawaguchiko", "Beppu"],
+        "deep_cut": ["Matsuyama", "Takamatsu", "Kochi", "Tokushima", "Toyama", "Fukui", "Gifu", "Otaru", "Asahikawa", "Aomori", "Akita", "Morioka", "Yamagata", "Nagano", "Kofu", "Miyazaki", "Oita", "Shirakawa-go"]
+      },
+      "aliases": {
+        "Kawaguchiko": ["Fujikawaguchiko"]
+      }
+    },
+    {
+      "slug": "middle-east-city",
+      "text": "Name a city in the Middle East",
+      "difficulty": 2,
+      "gem": "Petra",
+      "redHerrings": ["Dubai"],
+      "tiers": {
+        "plankton": ["Jerusalem", "Abu Dhabi", "Tel Aviv", "Doha", "Riyadh"],
+        "shoal": ["Baghdad", "Tehran", "Beirut", "Damascus", "Amman", "Mecca", "Istanbul", "Kuwait City", "Muscat"],
+        "rare_catch": ["Medina", "Jeddah", "Manama", "Sharjah", "Haifa", "Bethlehem", "Gaza", "Aleppo", "Isfahan", "Shiraz", "Mosul", "Basra", "Ankara", "Sanaa", "Aden", "Ramallah", "Eilat", "Nazareth"],
+        "deep_cut": ["Tabriz", "Mashhad", "Qom", "Yazd", "Erbil", "Sulaymaniyah", "Homs", "Latakia", "Byblos", "Tyre", "Sidon", "Aqaba", "Salalah", "Nizwa", "Ras al-Khaimah", "Ajman", "Dammam", "Hebron"]
+      },
+      "aliases": {
+        "Mecca": ["Makkah"],
+        "Byblos": ["Jbeil"]
+      }
+    },
+    {
+      "slug": "mexican-city",
+      "text": "Name a city in Mexico",
+      "difficulty": 2,
+      "gem": "San Miguel de Allende",
+      "redHerrings": ["Cancún"],
+      "tiers": {
+        "plankton": ["Mexico City", "Tijuana", "Guadalajara", "Monterrey", "Acapulco"],
+        "shoal": ["Puerto Vallarta", "Cabo San Lucas", "Tulum", "Playa del Carmen", "Oaxaca", "Mazatlán", "Puebla", "Ciudad Juárez", "Mérida"],
+        "rare_catch": ["Veracruz", "Cozumel", "Ensenada", "Chihuahua", "Hermosillo", "León", "Querétaro", "Guanajuato", "Morelia", "Toluca", "Cuernavaca", "Taxco", "Zacatecas", "Durango", "Saltillo", "Aguascalientes", "San Luis Potosí", "Nuevo Laredo"],
+        "deep_cut": ["Campeche", "Villahermosa", "Tuxtla Gutiérrez", "San Cristóbal de las Casas", "Palenque", "Valladolid", "Chetumal", "Bacalar", "Zihuatanejo", "Manzanillo", "Colima", "Tepic", "La Paz", "Loreto", "Todos Santos", "Real de Catorce", "Tlaquepaque", "Matamoros"]
+      },
+      "aliases": {
+        "Ciudad Juárez": ["Juarez"],
+        "Cabo San Lucas": ["Cabo"],
+        "Mexico City": ["CDMX", "Ciudad de México"]
+      }
+    },
+    {
+      "slug": "famous-beach",
+      "text": "Name a famous beach",
+      "difficulty": 3,
+      "gem": "Whitehaven Beach",
+      "redHerrings": ["Bondi Beach"],
+      "tiers": {
+        "plankton": ["Copacabana", "Waikiki", "Miami Beach", "Malibu", "Venice Beach"],
+        "shoal": ["Ipanema", "Santa Monica", "South Beach", "Daytona Beach", "Myrtle Beach", "Huntington Beach", "Clearwater Beach", "Seven Mile Beach", "Omaha Beach"],
+        "rare_catch": ["Maya Bay", "Navagio Beach", "Pink Sands Beach", "Grace Bay", "Anse Source d'Argent", "Reynisfjara", "Manly Beach", "Cable Beach", "Bells Beach", "Pipeline", "Laguna Beach", "Cocoa Beach", "Coney Island", "Brighton Beach", "Juno Beach", "Sword Beach", "Gold Beach"],
+        "deep_cut": ["Baía do Sancho", "Lanikai Beach", "Hanalei Bay", "Matira Beach", "Trunk Bay", "Shoal Bay", "Playa Paraíso", "Praia da Marinha", "Playa de las Catedrales", "Cala Macarella", "Elafonissi", "Porthcurno", "Luskentyre", "Hyams Beach", "Wineglass Bay", "Radhanagar Beach", "El Nido", "Boulders Beach"]
+      },
+      "aliases": {
+        "Waikiki": ["Waikiki Beach"],
+        "Copacabana": ["Copacabana Beach"],
+        "Ipanema": ["Ipanema Beach"],
+        "Maya Bay": ["The Beach"],
+        "Navagio Beach": ["Shipwreck Beach"],
+        "Pipeline": ["Banzai Pipeline"]
+      }
+    }
+  ]
+}

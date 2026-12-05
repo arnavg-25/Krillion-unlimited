@@ -1,0 +1,65 @@
+{
+  "$schema": "../schema.json",
+  "pack": "history",
+  "prompts": [
+    {
+      "slug": "ancient-city",
+      "text": "Name an ancient city",
+      "difficulty": 2,
+      "gem": "Uruk",
+      "redHerrings": ["Troy"],
+      "tiers": {
+        "plankton": ["Rome", "Athens", "Sparta", "Babylon", "Pompeii"],
+        "shoal": ["Carthage", "Alexandria", "Jerusalem", "Constantinople", "Memphis", "Thebes", "Petra", "Byzantium"],
+        "rare_catch": ["Ur", "Nineveh", "Persepolis", "Corinth", "Delphi", "Mycenae", "Knossos", "Jericho", "Damascus", "Tyre", "Sidon", "Ephesus", "Palmyra", "Teotihuacan", "Tenochtitlan", "Cusco", "Herculaneum", "Antioch"],
+        "deep_cut": ["Mohenjo-daro", "Harappa", "Çatalhöyük", "Ugarit", "Ebla", "Mari", "Nimrud", "Hattusa", "Susa", "Pasargadae", "Pergamon", "Halicarnassus", "Miletus", "Syracuse", "Leptis Magna", "Aksum", "Meroë", "Anuradhapura"]
+      },
+      "aliases": {
+        "Constantinople": ["Istanbul"]
+      }
+    },
+    {
+      "slug": "wild-west-figure",
+      "text": "Name a figure from the Wild West",
+      "difficulty": 2,
+      "gem": "Bass Reeves",
+      "redHerrings": ["The Lone Ranger"],
+      "tiers": {
+        "plankton": ["Billy the Kid", "Wyatt Earp", "Jesse James", "Wild Bill Hickok", "Calamity Jane"],
+        "shoal": ["Doc Holliday", "Buffalo Bill", "Annie Oakley", "Butch Cassidy", "Sundance Kid", "Sitting Bull", "Geronimo", "Davy Crockett", "Kit Carson"],
+        "rare_catch": ["Pat Garrett", "Bat Masterson", "Belle Starr", "Black Bart", "Crazy Horse", "George Custer", "John Wesley Hardin", "Johnny Ringo", "Ike Clanton", "Virgil Earp", "Morgan Earp", "Judge Roy Bean", "Cole Younger", "Daniel Boone", "Jim Bowie", "Pearl Hart", "Tom Horn", "Red Cloud"],
+        "deep_cut": ["Bill Doolin", "Dallas Stoudenmire", "Ben Thompson", "Clay Allison", "Henry Plummer", "Seth Bullock", "Al Swearengen", "Charlie Bowdre", "Dave Rudabaugh", "Big Nose Kate", "Poker Alice", "Stagecoach Mary", "Nat Love", "Heck Thomas", "Bill Tilghman", "Chris Madsen", "Black Jack Ketchum", "Elfego Baca"]
+      },
+      "aliases": {
+        "Billy the Kid": ["William Bonney", "Henry McCarty"],
+        "Buffalo Bill": ["William Cody", "Buffalo Bill Cody"],
+        "Wild Bill Hickok": ["Wild Bill", "James Butler Hickok"],
+        "Sundance Kid": ["Harry Longabaugh"],
+        "Doc Holliday": ["John Henry Holliday"],
+        "Calamity Jane": ["Martha Jane Canary"],
+        "Big Nose Kate": ["Mary Katharine Horony"]
+      }
+    },
+    {
+      "slug": "famous-prison",
+      "text": "Name a famous prison",
+      "difficulty": 3,
+      "gem": "Château d'If",
+      "redHerrings": ["Azkaban"],
+      "tiers": {
+        "plankton": ["Alcatraz", "Guantanamo Bay", "Rikers Island", "Sing Sing", "San Quentin"],
+        "shoal": ["Tower of London", "Robben Island", "Folsom Prison", "Bastille", "Shawshank", "Leavenworth", "Attica", "Devil's Island", "Eastern State Penitentiary"],
+        "rare_catch": ["Angola", "ADX Florence", "Pelican Bay", "Abu Ghraib", "Spandau", "Lubyanka", "Hỏa Lò Prison", "Kilmainham Gaol", "Port Arthur", "Dartmoor", "Strangeways", "Wormwood Scrubs", "Pentonville", "Holloway", "Newgate", "Marshalsea", "Ohio State Reformatory", "Arkham Asylum"],
+        "deep_cut": ["Colditz", "Stalag Luft III", "Changi", "Fremantle Prison", "Carandiru", "Bang Kwang", "Evin Prison", "Black Dolphin", "Bagne of Cayenne", "Château de Vincennes", "Peter and Paul Fortress", "Clink", "Fleet Prison", "Bodmin Jail", "Crumlin Road Gaol", "Maze Prison", "Mountjoy Prison", "Libby Prison"]
+      },
+      "aliases": {
+        "Guantanamo Bay": ["Guantanamo", "Gitmo"],
+        "Shawshank": ["Shawshank State Prison"],
+        "ADX Florence": ["Supermax"],
+        "Hỏa Lò Prison": ["Hoa Lo", "Hanoi Hilton"],
+        "Eastern State Penitentiary": ["Eastern State"],
+        "Maze Prison": ["HMP Maze"]
+      }
+    }
+  ]
+}

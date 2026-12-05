@@ -1,0 +1,190 @@
+{
+  "$schema": "../schema.json",
+  "pack": "brands",
+  "prompts": [
+    {
+      "slug": "snack-brand",
+      "text": "Name a chip or snack brand",
+      "difficulty": 1,
+      "gem": "Utz",
+      "redHerrings": ["Pringles"],
+      "tiers": {
+        "plankton": ["Doritos", "Lay's", "Cheetos", "Ritz", "Goldfish"],
+        "shoal": ["Ruffles", "Fritos", "Tostitos", "Cheez-It", "Sun Chips", "Kettle Brand", "Takis", "Funyuns", "Wheat Thins", "Triscuit"],
+        "rare_catch": ["Cape Cod", "Herr's", "Wise", "Zapp's", "Popchips", "Smartfood", "Chex Mix", "Gardetto's", "Snyder's of Hanover", "Rold Gold", "Combos", "Bugles", "Munchies", "Walkers", "Hula Hoops", "Quavers", "Monster Munch", "Pirate's Booty"],
+        "deep_cut": ["Wotsits", "Skips", "Frazzles", "Squares", "McCoy's", "Discos", "Space Raiders", "Tayto", "Seabrook", "Tyrrell's", "Calbee", "Jack Link's", "Better Made", "Old Dutch", "Grippo's", "Middleswarth", "Route 11", "Boulder Canyon"]
+      },
+      "aliases": {
+        "Kettle Brand": ["Kettle Chips"],
+        "Smartfood": ["Smartfood popcorn"]
+      }
+    },
+    {
+      "slug": "energy-sports-drink",
+      "text": "Name an energy drink or sports drink brand",
+      "difficulty": 1,
+      "gem": "Lucozade",
+      "redHerrings": ["Red Bull"],
+      "tiers": {
+        "plankton": ["Monster", "Gatorade", "Powerade", "Rockstar", "Celsius"],
+        "shoal": ["Bang", "Prime", "BodyArmor", "5-hour Energy", "Reign", "Ghost", "Alani Nu", "NOS", "Full Throttle", "Vitaminwater"],
+        "rare_catch": ["Amp", "Xyience", "C4", "Bucked Up", "Liquid I.V.", "Propel", "Electrolit", "Pedialyte", "Zevia", "Guru", "Mountain Dew Kickstart", "Rip It", "Venom", "Starbucks Doubleshot", "Java Monster", "Sneak", "Zoa", "Ryse"],
+        "deep_cut": ["Relentless", "Boost", "Emerge", "Tenzing", "Carabao", "Krating Daeng", "Burn", "Tab Energy", "Jolt", "XS", "Mother", "V Energy", "Shark", "Battery", "Hype", "Lift Plus", "Pocari Sweat", "Aquarius"]
+      },
+      "aliases": {
+        "Monster": ["Monster Energy"],
+        "Alani Nu": ["Alani"],
+        "Prime": ["Prime Hydration"]
+      }
+    },
+    {
+      "slug": "bottled-water-brand",
+      "text": "Name a bottled water brand",
+      "difficulty": 2,
+      "gem": "Voss",
+      "redHerrings": ["Evian"],
+      "tiers": {
+        "plankton": ["Fiji", "Dasani", "Aquafina", "Smartwater", "Poland Spring"],
+        "shoal": ["Perrier", "San Pellegrino", "LaCroix", "Nestlé Pure Life", "Essentia", "Topo Chico", "Arrowhead", "Deer Park", "Ice Mountain", "Liquid Death"],
+        "rare_catch": ["Core", "Crystal Geyser", "Ozarka", "Zephyrhills", "Volvic", "Acqua Panna", "Mountain Valley", "Icelandic Glacial", "Kirkland", "Propel", "Bubly", "Spindrift", "Waiakea", "Penta", "Hint", "Glaceau", "Highland Spring", "Buxton"],
+        "deep_cut": ["Gerolsteiner", "Badoit", "Vittel", "Contrex", "Ty Nant", "Hildon", "Harrogate", "Saratoga", "Eternal", "Blk", "Path", "Boxed Water", "Just Water", "Proud Source", "Antipodes", "Svalbarði", "Bling H2O", "Ferrarelle"]
+      },
+      "aliases": {
+        "San Pellegrino": ["S.Pellegrino", "Pellegrino"],
+        "Nestlé Pure Life": ["Pure Life"]
+      }
+    },
+    {
+      "slug": "condiment-brand",
+      "text": "Name a sauce or condiment brand",
+      "difficulty": 2,
+      "gem": "Duke's",
+      "redHerrings": ["Heinz"],
+      "tiers": {
+        "plankton": ["Hellmann's", "French's", "Tabasco", "Frank's RedHot", "Kraft"],
+        "shoal": ["Sweet Baby Ray's", "Huy Fong", "Kikkoman", "Hidden Valley", "Grey Poupon", "Lea & Perrins", "A1", "Cholula", "Ragú", "Prego"],
+        "rare_catch": ["Valentina", "Tapatío", "Kinder's", "Stubb's", "Bull's-Eye", "KC Masterpiece", "Primal Kitchen", "Sir Kensington's", "Annie's", "Newman's Own", "Rao's", "Bertolli", "Lee Kum Kee", "Maggi", "HP", "Branston", "Colman's", "Encona"],
+        "deep_cut": ["Crystal", "Texas Pete", "Louisiana", "Yellowbird", "Secret Aardvark", "Truff", "El Yucateco", "Marie Sharp's", "Nando's", "Matouk's", "Kewpie", "Bulldog", "Lao Gan Ma", "Golden Mountain", "Mae Ploy", "Patak's", "Sharwood's", "Henderson's Relish"]
+      },
+      "aliases": {
+        "Hellmann's": ["Hellmans", "Best Foods"],
+        "Frank's RedHot": ["Frank's"],
+        "Huy Fong": ["Huy Fong Sriracha"],
+        "A1": ["A.1."],
+        "HP": ["HP Sauce"]
+      }
+    },
+    {
+      "slug": "computer-brand",
+      "text": "Name a computer or laptop brand",
+      "difficulty": 1,
+      "gem": "Commodore",
+      "redHerrings": ["Apple"],
+      "tiers": {
+        "plankton": ["Dell", "HP", "Lenovo", "Microsoft Surface", "Asus"],
+        "shoal": ["Acer", "Toshiba", "Samsung", "Alienware", "Razer", "MSI", "IBM", "Chromebook", "Sony Vaio", "Compaq"],
+        "rare_catch": ["Gateway", "LG", "Huawei", "Xiaomi", "Framework", "Gigabyte", "Panasonic Toughbook", "Fujitsu", "Packard Bell", "eMachines", "Sharp", "NEC", "System76", "Origin PC", "Medion", "Clevo", "ThinkPad", "Chuwi"],
+        "deep_cut": ["Atari", "Amstrad", "Sinclair", "Acorn", "Tandy", "Texas Instruments", "Kaypro", "Osborne", "Sun Microsystems", "Silicon Graphics", "NeXT", "Digital Equipment", "Wang", "Olivetti", "Zenith", "Micron", "Everex", "Dragon"]
+      },
+      "aliases": {
+        "HP": ["Hewlett-Packard"],
+        "Microsoft Surface": ["Surface", "Microsoft"],
+        "Apple": ["Mac", "MacBook"],
+        "Sony Vaio": ["Vaio"],
+        "Digital Equipment": ["DEC"],
+        "Silicon Graphics": ["SGI"]
+      }
+    },
+    {
+      "slug": "electronics-brand",
+      "text": "Name a consumer electronics brand",
+      "difficulty": 2,
+      "gem": "Bang & Olufsen",
+      "redHerrings": ["Apple"],
+      "tiers": {
+        "plankton": ["Samsung", "Sony", "LG", "Panasonic", "Bose"],
+        "shoal": ["Philips", "JBL", "Toshiba", "Sharp", "Beats", "Canon", "Nikon", "GoPro", "Vizio", "Sonos"],
+        "rare_catch": ["Pioneer", "Hitachi", "TCL", "Hisense", "Sennheiser", "Skullcandy", "Logitech", "Garmin", "Fitbit", "Roku", "Anker", "Fujifilm", "Olympus", "Kenwood", "JVC", "Onkyo", "Denon", "Marshall"],
+        "deep_cut": ["Bowers & Wilkins", "Cambridge Audio", "Grundig", "Telefunken", "Blaupunkt", "Sanyo", "Aiwa", "Akai", "Technics", "Yamaha", "Harman Kardon", "Klipsch", "Polk Audio", "Audio-Technica", "Shure", "Leica", "Hasselblad", "Nakamichi"]
+      },
+      "aliases": {
+        "Beats": ["Beats by Dre"]
+      }
+    },
+    {
+      "slug": "brand-mascot",
+      "text": "Name a brand mascot",
+      "difficulty": 2,
+      "gem": "Mr. Peanut",
+      "redHerrings": ["Ronald McDonald"],
+      "tiers": {
+        "plankton": ["Tony the Tiger", "Pillsbury Doughboy", "Colonel Sanders", "Geico Gecko", "Kool-Aid Man"],
+        "shoal": ["M&M's characters", "Energizer Bunny", "Trix Rabbit", "Michelin Man", "Wendy", "Jolly Green Giant", "Chester Cheetah", "Snap, Crackle and Pop", "Cap'n Crunch", "Lucky the Leprechaun"],
+        "rare_catch": ["Aunt Jemima", "Toucan Sam", "Burger King", "Jack Box", "Flo", "Mr. Clean", "Charmin Bears", "Keebler Elves", "Quaker Oats Man", "Frito Bandito", "Elsie the Cow", "Morris the Cat", "Smokey Bear", "McGruff", "Duracell Bunny", "Charlie the Tuna", "Sonny the Cuckoo Bird", "Mayhem"],
+        "deep_cut": ["Speedy Alka-Seltzer", "Reddy Kilowatt", "Bibendum", "Big Boy", "Chiquita Banana", "Sugar Bear", "Dig 'Em Frog", "Count Chocula", "Franken Berry", "Boo Berry", "Cornelius the Rooster", "Spuds MacKenzie", "Joe Camel", "Captain Morgan", "Mr. Bubble", "Little Debbie", "Julius Pringles", "Noid"]
+      },
+      "aliases": {
+        "Geico Gecko": ["The Gecko"],
+        "Pillsbury Doughboy": ["Doughboy", "Poppin' Fresh"],
+        "Colonel Sanders": ["The Colonel"],
+        "Snap, Crackle and Pop": ["Snap Crackle Pop"],
+        "Cap'n Crunch": ["Captain Crunch"],
+        "Jack Box": ["Jack in the Box"],
+        "Michelin Man": ["Michelin"]
+      }
+    },
+    {
+      "slug": "furniture-home-store",
+      "text": "Name a furniture or home goods store",
+      "difficulty": 2,
+      "gem": "Heal's",
+      "redHerrings": ["IKEA"],
+      "tiers": {
+        "plankton": ["Wayfair", "Pottery Barn", "Ashley Furniture", "HomeGoods", "Crate & Barrel"],
+        "shoal": ["West Elm", "Restoration Hardware", "Bed Bath & Beyond", "Pier 1", "La-Z-Boy", "Rooms To Go", "Ethan Allen", "Williams Sonoma", "Home Depot", "Lowe's"],
+        "rare_catch": ["CB2", "Article", "Bassett", "Raymour & Flanigan", "Havertys", "Bob's Discount Furniture", "Living Spaces", "Z Gallerie", "Arhaus", "Anthropologie Home", "Kirkland's", "At Home", "World Market", "Overstock", "Joss & Main", "Burrow", "Floyd", "Room & Board"],
+        "deep_cut": ["Design Within Reach", "Herman Miller", "Knoll", "Ligne Roset", "Roche Bobois", "B&B Italia", "Habitat", "John Lewis Home", "DFS", "Dunelm", "Made.com", "Loaf", "Maisons du Monde", "Jysk", "Muji", "Nitori", "Freedom", "Fantastic Furniture"]
+      },
+      "aliases": {
+        "Restoration Hardware": ["RH"],
+        "Pier 1": ["Pier 1 Imports"]
+      }
+    },
+    {
+      "slug": "sit-down-restaurant-chain",
+      "text": "Name a sit-down restaurant chain",
+      "difficulty": 1,
+      "gem": "Waffle House",
+      "redHerrings": ["Olive Garden"],
+      "tiers": {
+        "plankton": ["Applebee's", "Chili's", "Red Lobster", "TGI Fridays", "Outback Steakhouse"],
+        "shoal": ["Texas Roadhouse", "IHOP", "Denny's", "Buffalo Wild Wings", "Cheesecake Factory", "Red Robin", "Cracker Barrel", "Longhorn Steakhouse", "Hooters", "Ruby Tuesday"],
+        "rare_catch": ["P.F. Chang's", "Carrabba's", "Bonefish Grill", "Maggiano's", "BJ's Restaurant", "Chuy's", "On the Border", "Bob Evans", "Perkins", "Golden Corral", "Logan's Roadhouse", "Benihana", "Dave & Buster's", "Bahama Breeze", "Yard House", "Cheddar's", "Nando's", "Wagamama"],
+        "deep_cut": ["Bennigan's", "Ponderosa", "Bonanza", "Sizzler", "Howard Johnson's", "Shoney's", "Big Boy", "Friendly's", "Steak and Ale", "Houlihan's", "Marie Callender's", "Village Inn", "Black Angus", "Claim Jumper", "Old Spaghetti Factory", "Frankie & Benny's", "Harvester", "Beefeater"]
+      },
+      "aliases": {
+        "TGI Fridays": ["Fridays"],
+        "Outback Steakhouse": ["Outback"],
+        "IHOP": ["International House of Pancakes"],
+        "Buffalo Wild Wings": ["BWW", "B-Dubs"]
+      }
+    },
+    {
+      "slug": "liquor-brand",
+      "text": "Name a liquor brand",
+      "difficulty": 2,
+      "gem": "Pappy Van Winkle",
+      "redHerrings": ["Jack Daniel's"],
+      "tiers": {
+        "plankton": ["Smirnoff", "Bacardi", "Captain Morgan", "Jose Cuervo", "Jim Beam"],
+        "shoal": ["Absolut", "Grey Goose", "Patrón", "Johnnie Walker", "Jameson", "Crown Royal", "Tito's", "Hennessy", "Malibu", "Fireball", "Bombay Sapphire", "Tanqueray"],
+        "rare_catch": ["Maker's Mark", "Jägermeister", "Baileys", "Kahlúa", "Don Julio", "Casamigos", "Glenfiddich", "Macallan", "Woodford Reserve", "Ketel One", "Belvedere", "Hendrick's", "Gordon's", "Beefeater", "Wild Turkey", "Bulleit", "Southern Comfort", "Svedka"],
+        "deep_cut": ["Buffalo Trace", "Blanton's", "Lagavulin", "Laphroaig", "Talisker", "Glenlivet", "Bushmills", "Redbreast", "Yamazaki", "Hibiki", "Nikka", "Mount Gay", "Appleton Estate", "Diplomático", "Plantation", "Del Maguey", "Clase Azul", "Chopin"]
+      },
+      "aliases": {
+        "Jack Daniel's": ["JD"],
+        "Jägermeister": ["Jager"]
+      }
+    }
+  ]
+}

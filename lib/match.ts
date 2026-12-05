@@ -2,7 +2,8 @@
  * Answer matching (SPEC.md §2). Pure: no I/O, no globals, fully tested.
  *
  *   1. Normalize (case, Unicode NFKD, diacritics, punctuation, leading
- *      article, whitespace), then compare on a space-free key so
+ *      article, whitespace; a # or + right after a letter is spelled out),
+ *      then compare on a space-free key so
  *      "Spider-Man", "spider man" and "Spiderman" are the same answer.
  *   2. Exact match against canonical answers and aliases, with a simple
  *      plural strip/add only when that form exists in the answer set.
@@ -54,6 +55,8 @@ export function normalize(raw: string): string {
   s = s.replace(/\p{M}+/gu, "");
   s = s.replace(/[ßæœøłđðþı]/g, (ch) => SPECIAL_LETTERS[ch] ?? ch);
   s = s.replace(/&/g, " and ");
+  // "C#", "C++", "A+": a sharp or plus straight after a letter is part of the name.
+  s = s.replace(/(?<=\p{L})#/gu, " sharp").replace(/(?<=\p{L})(\+{1,2})/gu, (m) => " plus".repeat(m.length));
   // Apostrophes join words ("McDonald's" → "mcdonalds"); other punctuation separates.
   s = s.replace(/['’‘`´ʼ]/g, "");
   s = s.replace(/[^\p{L}\p{N}]+/gu, " ");
