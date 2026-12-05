@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { PartyGame } from "@/components/game/PartyGame";
+import { RoomEntry } from "@/components/rooms/RoomEntry";
+import { roomsAvailable } from "@/lib/rooms/server";
 import { PACKS } from "@/lib/seed/schema";
 
 export const metadata: Metadata = {
@@ -9,5 +10,5 @@ export const metadata: Metadata = {
 const packs = Object.entries(PACKS).map(([slug, name]) => ({ slug, name }));
 
 export default function PartyPage() {
-  return <PartyGame packs={packs} />;
+  return <RoomEntry mode="party" packs={packs} roomsOn={roomsAvailable()} />;
 }

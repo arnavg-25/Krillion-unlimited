@@ -27,7 +27,7 @@ import {
 } from "@/lib/daily-client";
 import type { Reveal } from "@/lib/reveal";
 import { play, preloadSounds, TIER_SOUND } from "@/lib/sound";
-import { TIERS, type TierKey } from "@/lib/tiers";
+import { TIERS, tierLabel, type TierKey } from "@/lib/tiers";
 import { RevealCard } from "./RevealCard";
 import {
   AnswerDock,
@@ -642,7 +642,7 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
             <span className="leading-tight">
               <span className="block text-sm">Deepest catch</span>
               <span className="font-semibold">
-                {deepest.answer}, {TIERS[deepest.tier!].name}
+                {deepest.answer}, {tierLabel(deepest.tier!)}
               </span>
             </span>
           </p>
@@ -716,6 +716,11 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
                   <span className="block font-pixel text-xs text-foam">
                     {r?.tier ? TIERS[r.tier].name : "Miss"}
                   </span>
+                  {r?.tier ? (
+                    <span className="block text-xs font-semibold text-foam">
+                      ({TIERS[r.tier].tag})
+                    </span>
+                  ) : null}
                   <span className="block text-paper">
                     <span className="font-pixel text-sm">
                       {fmt((r?.points ?? 0) * 10)}

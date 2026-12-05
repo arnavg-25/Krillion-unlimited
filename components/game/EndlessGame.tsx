@@ -20,6 +20,7 @@ import { localStore } from "@/lib/local-store";
 import type { Reveal } from "@/lib/reveal";
 import { play, preloadSounds, TIER_SOUND } from "@/lib/sound";
 import type { TierKey } from "@/lib/tiers";
+import { CategoryPicker } from "./CategoryPicker";
 import { RevealCard } from "./RevealCard";
 import {
   AnswerDock,
@@ -48,9 +49,14 @@ interface Logbook {
   } | null;
   /** Answers in a row that weren't plankton (or a miss). */
   streak: number;
-  /** Slugs seen per pack filter ("all" for no filter). */
+  /** Slugs seen per category mix ("all" for everything). */
   seen: Record<string, string[]>;
-  pack: string | null;
+  /** Categories picked; empty = everything, mixed. */
+  packs: string[];
+  /** Category of the last prompt, so the next one comes from another. */
+  lastPack: string | null;
+  /** Before categories could be mixed: one category or null. Read once, then replaced by packs. */
+  pack?: string | null;
 }
 
 const EMPTY_LOG: Logbook = {
@@ -59,7 +65,8 @@ const EMPTY_LOG: Logbook = {
   best: null,
   streak: 0,
   seen: {},
-  pack: null,
+  packs: [],
+  lastPack: null,
 };
 const logStore = localStore<Logbook>("fathom:endless", EMPTY_LOG);
 /** Depth at which the sea is fully dark. */
@@ -89,7 +96,12 @@ export function EndlessGame({
     logStore.get,
     logStore.getServer,
   );
-  const log = useMemo<Logbook>(() => ({ ...EMPTY_LOG, ...stored }), [stored]);
+  const log = useMemo<Logbook>(() => {
+    const merged = { ...EMPTY_LOG, ...stored };
+    // Logbooks from before mixing kept one category.
+    if (!stored.packs && stored.pack) merged.packs = [stored.pack];
+    return merged;
+  }, [stored]);
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
   const [input, setInput] = useState("");
   const [practice, setPractice] = useState(false);
@@ -103,7 +115,7 @@ export function EndlessGame({
 
   const saveLog = useCallback((next: Logbook) => logStore.set(next), []);
 
-  const packKey = log.pack ?? "all";
+  const packKey = log.packs.length ? [...log.packs].sort().join("+") : "all";
 
   const nextDive = useCallback(async () => {
     // Focus inside the tap (before any await) so iOS raises the keyboard.
@@ -118,7 +130,8 @@ export function EndlessGame({
         restarted: boolean;
         practice: boolean;
       }>("/api/endless/next", {
-        pack: log.pack,
+        packs: log.packs,
+        lastPack: log.lastPack,
         exclude: log.seen[packKey] ?? [],
       });
       setPractice(res.practice);
@@ -126,6 +139,7 @@ export function EndlessGame({
       saveLog({
         ...log,
         seen: { ...log.seen, [packKey]: [...seen, res.prompt.slug] },
+        lastPack: res.prompt.pack,
       });
       submitting.current = false;
       setPhase({
@@ -274,9 +288,9 @@ export function EndlessGame({
         {phase.kind === "setup" ? (
           <Setup
             packs={packs}
-            pack={log.pack}
+            selected={log.packs}
             log={log}
-            onPack={(pack) => saveLog({ ...log, pack })}
+            onPacks={(packs) => saveLog({ ...log, packs, pack: undefined })}
             onStart={() => void nextDive()}
           />
         ) : null}
@@ -326,7 +340,7 @@ export function EndlessGame({
                       className="underline decoration-2 underline-offset-4 hover:text-paper"
                       onClick={() => setPhase({ kind: "setup" })}
                     >
-                      change waters
+                      change categories
                     </button>
                   </>
                 ) : null}
@@ -365,21 +379,17 @@ export function EndlessGame({
 
 function Setup({
   packs,
-  pack,
+  selected,
   log,
-  onPack,
+  onPacks,
   onStart,
 }: {
   packs: { slug: string; name: string }[];
-  pack: string | null;
+  selected: string[];
   log: Logbook;
-  onPack: (pack: string | null) => void;
+  onPacks: (packs: string[]) => void;
   onStart: () => void;
 }) {
-  const options = [
-    { slug: null as string | null, name: "All waters" },
-    ...packs,
-  ];
   return (
     <section
       aria-labelledby="endless-title"
@@ -396,25 +406,9 @@ function Setup({
         sinking.
       </p>
 
-      <fieldset className="mt-8">
-        <legend className="font-pixel text-sm text-paper">Waters</legend>
-        <div className="mt-3 flex flex-wrap gap-2">
-          {options.map((o) => {
-            const on = pack === o.slug;
-            return (
-              <button
-                key={o.slug ?? "all"}
-                type="button"
-                aria-pressed={on}
-                onClick={() => onPack(o.slug)}
-                className={`chip ${on ? "chip-on" : ""}`}
-              >
-                {o.name}
-              </button>
-            );
-          })}
-        </div>
-      </fieldset>
+      <div className="mt-8">
+        <CategoryPicker packs={packs} selected={selected} onChange={onPacks} />
+      </div>
 
       {log.dives > 0 ? (
         <section aria-labelledby="logbook" className="mt-8">

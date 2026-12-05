@@ -5,8 +5,9 @@
  *   - A "daily date" is the calendar date in America/Chicago.
  *   - Each date gets 7 daily-eligible prompts, picked by a PRNG seeded
  *     from the date, skipping anything used in the previous 60 days,
- *     spread across packs where possible, ordered easy → hard.
+ *     spread across packs where possible, in random order.
  */
+import { spreadPacks } from "@/lib/mix";
 import type { TierKey } from "@/lib/tiers";
 
 export const DAILY_SIZE = 7;
@@ -145,7 +146,7 @@ function shuffle<T>(items: readonly T[], random: () => number): T[] {
  *   1. Fresh = not used in the previous NO_REPEAT_DAYS days.
  *   2. Shuffle fresh with the date's seed; take one per pack first, then fill.
  *   3. Pool too small? Top up with the least recently used.
- *   4. Order the set easy → hard (pick order breaks ties).
+ *   4. Keep the shuffled order, spreading categories so none comes twice in a row.
  */
 export function pickDailySet(
   date: string,
@@ -196,10 +197,7 @@ export function pickDailySet(
     }
   }
 
-  return picked
-    .map((c, i) => ({ c, i }))
-    .sort((a, b) => a.c.difficulty - b.c.difficulty || a.i - b.i)
-    .map(({ c }) => c.slug);
+  return spreadPacks(picked).map((c) => c.slug);
 }
 
 /**

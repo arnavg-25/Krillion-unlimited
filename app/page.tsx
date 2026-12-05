@@ -7,14 +7,10 @@ import { TIERS, TIER_KEYS, depthMeters } from "@/lib/tiers";
 
 /*
  * Home is the game menu (SPEC.md §6): today's Daily Dive is the big buoy,
- * Endless and Puffer Party sit under it, and the modes still to come wait further down the
+ * Endless, Puffer Party and Versus sit under it, and the modes still to come wait further down the
  * sounding line, marked uncharted until their phase lands (SPEC.md §8).
  */
 const MODES: { name: string; line: string }[] = [
-  {
-    name: "Versus",
-    line: "Same prompt, friends on their own phones. Who dives deeper?",
-  },
   { name: "Archive", line: "Every past Daily Dive." },
   { name: "Friends", line: "See how deep your crew went today." },
 ];
@@ -91,7 +87,18 @@ export default function Home() {
         >
           <span className="whitespace-nowrap">Puffer Party</span>
           <span className="flex items-center gap-2 whitespace-nowrap font-sans text-base font-semibold tracking-normal">
-            Pass the phone
+            Private room
+            <ArrowRight size={16} />
+          </span>
+        </Link>
+
+        <Link
+          href="/versus"
+          className="btn btn-paper mt-4 w-full justify-between text-lg"
+        >
+          Versus
+          <span className="flex items-center gap-2 whitespace-nowrap font-sans text-base font-semibold tracking-normal">
+            Same prompt, all at once
             <ArrowRight size={16} />
           </span>
         </Link>
@@ -135,6 +142,7 @@ export default function Home() {
                 </span>
                 <span className="leading-tight">
                   <span className="block font-semibold">{TIERS[key].name}</span>
+                  <span className="block text-sm">({TIERS[key].tag})</span>
                   <span className="text-sm">
                     <span className="font-pixel text-xs">
                       {depthMeters(TIERS[key].points).toLocaleString("en-US")}

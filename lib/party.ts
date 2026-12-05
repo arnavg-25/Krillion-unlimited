@@ -28,6 +28,8 @@ export interface RarestAnswer {
 }
 
 export interface PartyPlayer {
+  /** Room player id (online rooms). */
+  id?: string;
   name: string;
   lives: number;
   meter: number;

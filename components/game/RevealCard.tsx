@@ -111,6 +111,9 @@ export function RevealCard({
             <h2 id="reveal-title" className="font-pixel text-2xl leading-none">
               {tier ? TIERS[tier].name : "No catch"}
             </h2>
+            {tier ? (
+              <p className="mt-1 text-lg leading-tight font-bold">({TIERS[tier].tag})</p>
+            ) : null}
             <p className="mt-2 leading-none text-kelp">
               <span className="font-pixel text-3xl">
                 +<CountUp to={reveal.depth} />

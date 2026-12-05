@@ -92,10 +92,16 @@ describe("pickDailySet", () => {
     expect(pickDailySet("2026-12-06", pool, new Map())).not.toEqual(a);
   });
 
-  it("orders the set easy to hard", () => {
-    const set = pickDailySet("2026-12-09", pool, new Map());
-    const diffs = set.map((slug) => pool.find((p) => p.slug === slug)!.difficulty);
-    expect(diffs).toEqual([...diffs].sort((x, y) => x - y));
+  it("comes in a random order: not easy to hard every day, never a category twice in a row", () => {
+    let sorted = 0;
+    for (let d = 0; d < 20; d++) {
+      const set = pickDailySet(addDays("2026-12-09", d), pool, new Map());
+      const items = set.map((slug) => pool.find((p) => p.slug === slug)!);
+      const diffs = items.map((p) => p.difficulty);
+      if (diffs.every((x, i) => i === 0 || diffs[i - 1] <= x)) sorted++;
+      expect(items.some((p, i) => i > 0 && items[i - 1].pack === p.pack)).toBe(false);
+    }
+    expect(sorted).toBeLessThan(5);
   });
 
   it("skips prompts used within the last 60 days and allows them after", () => {
