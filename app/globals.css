@@ -64,12 +64,17 @@ body {
 }
 
 :where(input, textarea) {
-  caret-color: var(--coral);
+  caret-color: var(--ink);
 }
 
 :focus-visible {
   outline: 3px solid var(--buoy);
   outline-offset: 3px;
+}
+
+/* On paper the buoy ring vanishes (1.3:1); ink reads at 14:1. */
+.paper :focus-visible {
+  outline-color: var(--ink);
 }
 
 * {
@@ -100,4 +105,244 @@ body {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ---------------------------------------------------------------- ocean */
+
+.ocean {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Sunlight netting on the surface; fades out as the run goes deep. */
+.caustics {
+  position: absolute;
+  inset: -20% -20% auto -20%;
+  height: 55%;
+  opacity: calc(0.16 * (1 - var(--depth)));
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='120'><path d='M0 30 Q30 10 60 34 T120 28 T180 36 M0 80 Q40 60 75 86 T150 74 T180 84 M20 0 Q34 40 18 70 T30 120 M110 0 Q96 44 120 76 T104 120' fill='none' stroke='%23B8E3D6' stroke-width='3'/></svg>");
+  background-size: 180px 120px;
+  mask-image: linear-gradient(to bottom, black, transparent);
+  animation: caustic-drift 22s linear infinite;
+  transition: opacity 1200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes caustic-drift {
+  to {
+    transform: translate3d(180px, 40px, 0);
+  }
+}
+
+.bubble {
+  position: absolute;
+  bottom: -12px;
+  border: 2px solid var(--foam);
+  opacity: 0.35;
+  animation: bubble-rise linear infinite;
+}
+
+@keyframes bubble-rise {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(6px, -55vh, 0);
+  }
+  100% {
+    transform: translate3d(-4px, -112vh, 0);
+  }
+}
+
+.drifter {
+  position: absolute;
+  opacity: 0.18;
+  filter: brightness(0);
+  animation: drift linear infinite;
+}
+
+.drifter-a {
+  top: 62%;
+  left: 0;
+  animation-duration: 46s;
+  animation-delay: -12s;
+}
+
+.drifter-b {
+  top: 28%;
+  left: 0;
+  animation-duration: 64s;
+  animation-delay: -40s;
+  animation-direction: reverse;
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-120px, 0, 0);
+  }
+  to {
+    transform: translate3d(calc(100vw + 120px), 24px, 0);
+  }
+}
+
+/* ---------------------------------------------------------------- gauge */
+
+.gauge {
+  position: fixed;
+  /* Hug the 520px game column on wide screens instead of the viewport edge. */
+  left: max(0px, calc(50vw - 260px));
+  top: calc(env(safe-area-inset-top) + 72px);
+  bottom: calc(env(safe-area-inset-bottom) + 96px);
+  width: 34px;
+  z-index: 1;
+}
+
+.gauge-line {
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  border-left: 2px dashed color-mix(in oklab, var(--foam), transparent 45%);
+}
+
+.gauge-tick {
+  position: absolute;
+  left: 8px;
+  width: 10px;
+  border-top: 2px solid color-mix(in oklab, var(--foam), transparent 45%);
+}
+
+.gauge-tick[data-major="true"] {
+  width: 14px;
+  border-color: var(--foam);
+}
+
+.gauge-tick span {
+  position: absolute;
+  left: 2px;
+  top: 3px;
+  font-size: 11px;
+  color: var(--foam);
+}
+
+.gauge-sub {
+  position: absolute;
+  left: 0;
+}
+
+/* The anglerfish lure breathes. */
+.lure {
+  animation: lure-glow 2.4s ease-in-out infinite;
+}
+
+@keyframes lure-glow {
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .caustics,
+  .bubble,
+  .drifter,
+  .lure {
+    animation: none !important;
+  }
+  .bubble,
+  .drifter {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------- controls */
+
+.btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0 1.25rem;
+  border: var(--border-px) solid var(--ink);
+  box-shadow: var(--shadow-hard);
+  font-family: var(--font-silkscreen);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  transition:
+    transform 90ms ease-out,
+    box-shadow 90ms ease-out;
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.btn:active:not(:disabled) {
+  transform: translate(4px, 4px);
+  box-shadow: 0 0 0 var(--ink);
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  box-shadow: var(--shadow-hard-sm);
+}
+
+/* Waiting, not broken: the read countdown sits on sea-foam, then the button flips to coral. */
+.btn-wait {
+  background: var(--foam);
+}
+
+.btn-coral {
+  background: var(--coral);
+}
+
+.btn-buoy {
+  background: var(--buoy);
+}
+
+.field {
+  min-height: 48px;
+  padding: 0 0.875rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: var(--border-px) solid var(--ink);
+  box-shadow: inset 2px 2px 0 color-mix(in oklab, var(--ink), transparent 85%);
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.field::placeholder {
+  color: color-mix(in oklab, var(--ink), transparent 30%);
+  font-weight: 500;
+}
+
+.field[aria-disabled="true"] {
+  background: color-mix(in oklab, var(--paper), var(--ink) 10%);
+}
+
+.chip {
+  min-height: 40px;
+  padding: 0 0.75rem;
+  border: var(--border-px) solid var(--foam);
+  color: var(--foam);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: var(--paper);
+  color: var(--paper);
+}
+
+.chip-on,
+.chip-on:hover {
+  background: var(--paper);
+  border-color: var(--ink);
+  color: var(--ink);
+  box-shadow: var(--shadow-hard-sm);
 }

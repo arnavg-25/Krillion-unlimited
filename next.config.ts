@@ -11,6 +11,10 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   allowedDevOrigins: lanHosts,
+  // The practice bank (no Supabase keys) reads seed files at runtime.
+  outputFileTracingIncludes: {
+    "/api/**": ["./seed/packs/*.json"],
+  },
   turbopack: {
     rules: {
       "*.css": {

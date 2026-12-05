@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "title": "Design System: Fathom",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "Ink Navy", "canonical": "#0e1b2c", "tonalRamp": ["#060c14", "#0e1b2c", "#1b2c42", "#2e425c", "#4a5e78", "#6e8098", "#9aa8ba", "#d3dae3"] },
+      "deep": { "role": "neutral", "displayName": "Deep Water", "canonical": "#13304a", "tonalRamp": ["#08172a", "#13304a", "#1f4363", "#30597e", "#4b7398", "#7193b3", "#a1bccf", "#d6e3ec"] },
+      "kelp": { "role": "tertiary", "displayName": "Kelp Teal", "canonical": "#2f7f7a", "tonalRamp": ["#0e2e2c", "#1a4a47", "#256662", "#2f7f7a", "#4f9a95", "#78b6b1", "#a8d3cf", "#dcefed"] },
+      "foam": { "role": "neutral", "displayName": "Sea-Foam", "canonical": "#b8e3d6", "tonalRamp": ["#1f3d35", "#33604f", "#4d8573", "#6ea996", "#93c8b7", "#b8e3d6", "#d4efe6", "#eef9f5"] },
+      "paper": { "role": "neutral", "displayName": "Sand Paper", "canonical": "#f3e9d2", "tonalRamp": ["#3d3420", "#615438", "#887a58", "#ad9f7e", "#cfc3a5", "#e6dcc2", "#f3e9d2", "#fbf7ec"] },
+      "coral": { "role": "secondary", "displayName": "Signal Coral", "canonical": "#ff6b4a", "tonalRamp": ["#4a1408", "#7a2512", "#b03b20", "#e0532f", "#ff6b4a", "#ff9478", "#ffbfab", "#ffe6dd"] },
+      "buoy": { "role": "primary", "displayName": "Buoy Yellow", "canonical": "#ffc84a", "tonalRamp": ["#4a3204", "#7a560d", "#a87a16", "#d9a226", "#ffc84a", "#ffd878", "#ffe8ab", "#fff6dd"] },
+      "sea": { "role": "neutral", "displayName": "The Sea", "canonical": "color-mix(in oklab, var(--kelp), var(--ink) calc(30% + var(--depth) * 70%))", "tonalRamp": ["#0e1b2c", "#122635", "#16323e", "#1a3e47", "#1e4a50", "#225659", "#265f62", "#2a696b"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The Fathom wordmark; mode titles at 2.25rem." },
+      "headline": { "displayName": "Prompt", "purpose": "The round's prompt, paper on the sea, balanced wrap." },
+      "title": { "displayName": "Tier Title", "purpose": "Tier names on the reveal card." },
+      "numeral": { "displayName": "Numeral", "purpose": "Depth gains, timer readouts, scores; tabular." },
+      "body": { "displayName": "Body", "purpose": "Taglines, descriptions, verdict lines, answers." },
+      "body-strong": { "displayName": "Body Strong", "purpose": "Mode names on the home sounding line." },
+      "label": { "displayName": "Label", "purpose": "Section heads, button text, status words." },
+      "label-sm": { "displayName": "Label Small", "purpose": "Open/Uncharted tags, ladder captions, 'you' markers." }
+    },
+    "shadows": [
+      { "name": "hard", "value": "4px 4px 0 var(--ink)", "purpose": "Paper panels and buttons at rest." },
+      { "name": "hard-lifted", "value": "5px 5px 0 var(--ink)", "purpose": "Button hover, with translate(-1px,-1px)." },
+      { "name": "pressed", "value": "0 0 0 var(--ink)", "purpose": "Button active, with translate(4px,4px)." },
+      { "name": "hard-sm", "value": "2px 2px 0 var(--ink)", "purpose": "Selected chips, disabled buttons." },
+      { "name": "tier-active", "value": "3px 3px 0 var(--ink)", "purpose": "Landed tier cell in the ladder." },
+      { "name": "inset-well", "value": "inset 2px 2px 0 color-mix(in oklab, var(--ink), transparent 85%)", "purpose": "Input fields." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Depth tint (1200ms), count-up (900ms), late fades (400ms)." },
+      { "name": "press", "value": "90ms ease-out", "purpose": "Button transform and shadow." },
+      { "name": "card-drop", "value": "spring stiffness 520, damping 18, mass 0.9", "purpose": "Reveal card drop and bounce." },
+      { "name": "fish-swim", "value": "spring stiffness 260, damping 16, delay 120ms", "purpose": "Tier fish entering the reveal card." },
+      { "name": "sub-sink", "value": "spring stiffness 90, damping 14, mass 1.1", "purpose": "Depth gauge sub when points land." },
+      { "name": "ambient", "value": "caustics 22s, drifters 46-64s, bubbles 11-18s, lure 2.4s", "purpose": "Ambient sea; disabled under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "base", "value": "375px" },
+      { "name": "sm", "value": "640px" },
+      { "name": "column", "value": "520px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Buoy Button",
+      "kind": "button",
+      "refersTo": "button-buoy",
+      "description": "Primary go-forward action, full width in the bottom dock.",
+      "html": "<button class=\"ds-btn ds-btn-buoy\">Next dive</button>",
+      "css": ".ds-btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 0 20px; border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: 4px 4px 0 var(--ink, #0e1b2c); font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1.125rem; letter-spacing: 0.02em; color: var(--ink, #0e1b2c); cursor: pointer; transition: transform 90ms ease-out, box-shadow 90ms ease-out; } .ds-btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #0e1b2c); } .ds-btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink, #0e1b2c); } .ds-btn:focus-visible { outline: 3px solid var(--buoy, #ffc84a); outline-offset: 3px; } .ds-btn-buoy { background: var(--buoy, #ffc84a); }"
+    },
+    {
+      "name": "Coral Button",
+      "kind": "button",
+      "refersTo": "button-coral",
+      "description": "Commit: submits an answer (Drop / Pass) or retries.",
+      "html": "<button class=\"ds-btn-coral\">Drop</button>",
+      "css": ".ds-btn-coral { display: inline-flex; min-height: 48px; min-width: 6.5rem; align-items: center; justify-content: center; padding: 0 20px; background: var(--coral, #ff6b4a); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: 4px 4px 0 var(--ink, #0e1b2c); font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1rem; letter-spacing: 0.02em; color: var(--ink, #0e1b2c); cursor: pointer; transition: transform 90ms ease-out, box-shadow 90ms ease-out; } .ds-btn-coral:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--ink, #0e1b2c); } .ds-btn-coral:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink, #0e1b2c); } .ds-btn-coral:focus-visible { outline: 3px solid var(--buoy, #ffc84a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Wait Button",
+      "kind": "button",
+      "refersTo": "button-wait",
+      "description": "Read-window countdown on foam; flips to coral when answering opens. Not a faded disabled state.",
+      "html": "<button class=\"ds-btn-wait\" disabled>3…</button>",
+      "css": ".ds-btn-wait { display: inline-flex; min-height: 48px; min-width: 6.5rem; align-items: center; justify-content: center; padding: 0 20px; background: var(--foam, #b8e3d6); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: 2px 2px 0 var(--ink, #0e1b2c); font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1rem; letter-spacing: 0.02em; color: var(--ink, #0e1b2c); cursor: not-allowed; }"
+    },
+    {
+      "name": "Answer Field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Paper field with an inset well; aria-disabled while reading so iOS keeps the keyboard.",
+      "html": "<input class=\"ds-field\" placeholder=\"Your answer\" />",
+      "css": ".ds-field { min-height: 48px; padding: 0 14px; background: var(--paper, #f3e9d2); color: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: inset 2px 2px 0 rgba(14, 27, 44, 0.15); font-family: var(--font-bricolage, 'Bricolage Grotesque', sans-serif); font-size: 1.0625rem; font-weight: 600; caret-color: var(--ink, #0e1b2c); } .ds-field::placeholder { color: rgba(14, 27, 44, 0.7); font-weight: 500; } .ds-field:focus-visible { outline: 3px solid var(--buoy, #ffc84a); outline-offset: 3px; }"
+    },
+    {
+      "name": "Waters Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Single-select picker on the sea; selected state is a stamped paper chip.",
+      "html": "<div style=\"display:flex;gap:8px;background:#1a3e47;padding:12px\"><button class=\"ds-chip ds-chip-on\">All waters</button><button class=\"ds-chip\">Food</button></div>",
+      "css": ".ds-chip { min-height: 40px; padding: 0 12px; background: transparent; border: 2px solid var(--foam, #b8e3d6); border-radius: 0; color: var(--foam, #b8e3d6); font-family: var(--font-bricolage, 'Bricolage Grotesque', sans-serif); font-weight: 600; cursor: pointer; } .ds-chip:hover { border-color: var(--paper, #f3e9d2); color: var(--paper, #f3e9d2); } .ds-chip:focus-visible { outline: 3px solid var(--buoy, #ffc84a); outline-offset: 3px; } .ds-chip-on, .ds-chip-on:hover { background: var(--paper, #f3e9d2); border-color: var(--ink, #0e1b2c); color: var(--ink, #0e1b2c); box-shadow: 2px 2px 0 var(--ink, #0e1b2c); }"
+    },
+    {
+      "name": "Paper Panel",
+      "kind": "card",
+      "refersTo": "paper-panel",
+      "description": "Stamped sand panel for reveals, notices, and the chart legend. Focus ring turns ink inside.",
+      "html": "<section class=\"ds-paper\"><h2 class=\"ds-paper-title\">Rare Catch</h2><p class=\"ds-paper-depth\"><span class=\"ds-px\">+600</span> <b>m</b></p><p>A rare catch. Nicely done.</p></section>",
+      "css": ".ds-paper { padding: 20px; background: var(--paper, #f3e9d2); color: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: 4px 4px 0 var(--ink, #0e1b2c); font-family: var(--font-bricolage, 'Bricolage Grotesque', sans-serif); font-size: 1.125rem; font-weight: 600; } .ds-paper-title { margin: 0; font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1.5rem; font-weight: 400; line-height: 1; } .ds-paper-depth { margin: 8px 0 0; color: var(--kelp, #2f7f7a); line-height: 1; } .ds-px { font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1.875rem; font-variant-numeric: tabular-nums; } .ds-paper-depth b { font-size: 1.25rem; } .ds-paper :focus-visible { outline: 3px solid var(--ink, #0e1b2c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Timer Bar",
+      "kind": "custom",
+      "refersTo": "timer-chip",
+      "description": "25 pixel cells in one ink frame, coral in the last five; readout on its own ink chip.",
+      "html": "<div class=\"ds-timer\"><div class=\"ds-cells\"><span></span><span></span><span></span><span class=\"ds-urgent\"></span><span class=\"ds-urgent\"></span><span class=\"ds-empty\"></span><span class=\"ds-empty\"></span></div><span class=\"ds-readout\">5</span></div>",
+      "css": ".ds-timer { display: flex; align-items: center; gap: 12px; } .ds-cells { display: flex; flex: 1; gap: 1px; height: 20px; padding: 1px; background: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); } .ds-cells span { flex: 1; background: var(--buoy, #ffc84a); } .ds-cells .ds-urgent { background: var(--coral, #ff6b4a); } .ds-cells .ds-empty { background: color-mix(in oklab, var(--deep, #13304a), var(--ink, #0e1b2c) 30%); } .ds-readout { min-width: 3.5rem; padding: 2px 6px; text-align: center; background: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); color: var(--coral, #ff6b4a); font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1.25rem; line-height: 1; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Thumb Dock",
+      "kind": "nav",
+      "refersTo": "thumb-dock",
+      "description": "Sticky ink bar at the bottom holding the screen's primary action.",
+      "html": "<form class=\"ds-dock\"><input class=\"ds-dock-field\" placeholder=\"Your answer\" /><button class=\"ds-dock-btn\" type=\"button\">Drop</button></form>",
+      "css": ".ds-dock { display: flex; gap: 8px; padding: 12px 16px; background: rgba(14, 27, 44, 0.85); border-top: 2px solid var(--ink, #0e1b2c); } .ds-dock-field { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; background: var(--paper, #f3e9d2); color: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; font-size: 1.0625rem; font-weight: 600; } .ds-dock-btn { min-height: 48px; min-width: 6.5rem; background: var(--coral, #ff6b4a); color: var(--ink, #0e1b2c); border: 2px solid var(--ink, #0e1b2c); border-radius: 0; box-shadow: 4px 4px 0 var(--ink, #0e1b2c); font-family: var(--font-silkscreen, Silkscreen, monospace); font-size: 1rem; } .ds-dock-btn:focus-visible, .ds-dock-field:focus-visible { outline: 3px solid var(--buoy, #ffc84a); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sounding Chart",
+    "overview": "A 16-bit fishing minigame printed on an old sounding chart. The screen is the sea: a single tinted water column that darkens from kelp-teal toward ink as a run goes deeper, with caustic light near the surface, square pixel bubbles, and silhouette fish drifting past. Everything the player touches floats on that water as chart furniture: sand-paper panels with a faint grain, buoy-coloured buttons, a dashed sounding line with ticks. Nothing is soft. Edges are square, borders are 2px ink, shadows are hard offsets that the button physically presses into.\n\nDensity is low and thumb-first. One 520px column, prompt big at the top, the input and its button docked in an ink bar at the bottom of the screen. Two voices carry every screen: Silkscreen for anything you count (depth, timers, tiers, scores, short labels) and Bricolage Grotesque for anything you read (prompts, copy, answers). The art is hand-drawn 16x16 pixel sprites in the seven palette colours only; there is no icon library, no emoji, no photography.\n\nMotion is springy and physical (card drops, fish swim in, the sub sinks on a spring) and sound is procedural (synthesised plop, bubble, sonar ping, whale moan per tier). Both are optional: reduced motion freezes the ambient sea and drops entrance animation; mute persists.",
+    "keyCharacteristics": [
+      "Seven fixed palette colours plus one computed depth tint; no other hues.",
+      "Zero radius everywhere; 2px ink borders; 4px hard offset shadows.",
+      "Pixel numerals, grotesque prose; units sit in the body face beside pixel digits.",
+      "Tier is always fish + name, never colour alone.",
+      "Primary actions live in an ink dock at the bottom of the screen, 48px tall.",
+      "Ambient life is CSS-only, compositor-friendly, and off under reduced motion."
+    ],
+    "rules": [
+      { "name": "The Seven Colours Rule", "body": "The palette is closed. New screens mix only these tokens (via color-mix toward ink or transparent for lines); never introduce a new hue, gradient wash, or tint.", "section": "colors" },
+      { "name": "The Coral-on-Ink Rule", "body": "Coral text appears only on an ink ground (6:1). On the sea or on paper, coral is a fill (button, timer cell, sprite pixel), never a text colour. The timer numeral sits on its own ink chip for exactly this reason.", "section": "colors" },
+      { "name": "The Solid Text Rule", "body": "Text on the sea is foam, paper, or buoy at full strength. Never fade text below ~0.9 opacity to make it secondary; use foam instead of paper, or a smaller size. Fading is allowed only on lines, dividers, and decorative sprites (dashed gauge at 55%, divider rules at 20-50%). On paper, secondary text is ink at 75%, which still clears 4.5:1.", "section": "colors" },
+      { "name": "The Count-It-In-Pixels Rule", "body": "Numbers, tiers, timers, and short status labels are Silkscreen. Sentences, prompts, answers, and anything longer than a few words are Bricolage. Never set a paragraph in pixel type.", "section": "typography" },
+      { "name": "The Units-In-Body Rule", "body": "A unit beside a pixel numeral is set in the body face, bold, one step smaller or equal: 850 in Silkscreen, m in Bricolage. Screen readers get \"metres\" via sr-only. Thousands use en-US separators; ladders and gauges abbreviate to 1k.", "section": "typography" },
+      { "name": "The Thumb Dock Rule", "body": "The screen's primary action lives at the bottom in a sticky ink dock (ink at 85%, 2px ink top border, 12px top padding, safe-area bottom). It bleeds to the column edges, including the gauge gutter. Input plus button, or one full-width button. The home menu is the exception: its Dive in button follows the wordmark, because the menu itself is the content.", "section": "layout" },
+      { "name": "The 44 Minimum Rule", "body": "Every tap target is at least 44px; buttons and fields are 48px; chips are 40px tall with generous width. Text links that act (back, \"Think this should count?\") get min-height: 44px.", "section": "layout" },
+      { "name": "The Stamped Not Floating Rule", "body": "Shadows are solid ink, offset down-right, zero blur. If something needs to feel raised, give it a border and a hard offset; never a soft shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do start every new screen (Daily Dive, Puffer Party, Versus) on the sea with OceanBackdrop, a 520px column, and its primary action in the bottom ink dock.",
+      "Do use .btn + .btn-buoy for go-forward, .btn-coral for commit, .btn-wait for timed waits; .paper for stamped panels; .field and .chip for inputs and pickers.",
+      "Do set numbers, tiers, timers, and short labels in Silkscreen, and units (\"m\") in Bricolage beside them.",
+      "Do show tier as fish sprite + tier name every time; colour is a third signal, never the only one.",
+      "Do keep coral text on ink only; put timer and score readouts that may turn coral on an ink chip.",
+      "Do keep the focus ring visible: buoy on the sea and on ink, ink on paper.",
+      "Do draw new art as hand-made pixel grids in the seven palette characters (k f p c b t d), 16x16 for creatures, 8x8 for icons, crisp edges.",
+      "Do give entrances a spring and respect useReducedMotion (skip the initial state when reduced)."
+    ],
+    "donts": [
+      "Don't round corners, blur shadows, use glass or frosted panels, or fill surfaces with gradients (the depth tint and the caustics' fade mask are the only blends).",
+      "Don't fade text on the sea below ~0.9 opacity to make it secondary; switch to foam or a smaller size.",
+      "Don't grey out a timed waiting state; use the foam wait button with a countdown.",
+      "Don't use emoji, icon fonts, or an icon library as UI; draw pixel icons.",
+      "Don't set prompts or paragraphs in the pixel face, or use a system/Inter-style face anywhere.",
+      "Don't place a game or results screen's primary action anywhere but the bottom dock, or make any tap target smaller than 44px.",
+      "Don't introduce colours outside the seven tokens and the sea mix."
+    ]
+  }
+}
