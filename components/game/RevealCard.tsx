@@ -105,10 +105,12 @@ export function RevealCard({
             </h1>
             <p className="mt-2 leading-none text-kelp">
               <span className="font-pixel text-3xl">
-                +<CountUp to={reveal.depth} />
+                +<CountUp to={reveal.points} />
               </span>{" "}
-              <span className="text-xl font-bold">m</span>
-              <span className="sr-only">etres</span>
+              <span className="text-xl font-bold">pts</span>
+            </p>
+            <p className="mt-1.5 text-sm text-ink/75">
+              {fmt(reveal.depth)} m down
             </p>
           </div>
         </div>

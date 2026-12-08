@@ -582,6 +582,7 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
   const text = shareText({
     number: info.number ?? 0,
     depth,
+    max: info.size * 100,
     tiers,
     url: shareUrl,
   });
@@ -660,6 +661,10 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
           <span className="text-2xl font-bold">m</span>
           <span className="ml-2 text-foam">down today</span>
         </p>
+        <p className="mt-2 text-paper">
+          <span className="font-pixel text-xl">{fmt(depth / 10)}</span>
+          <span className="text-foam"> / {fmt(info.size * 100)} pts</span>
+        </p>
         {deepest ? (
           <p className="mt-4 inline-flex items-center gap-3 border-2 border-ink bg-paper py-1.5 pr-4 pl-1.5 text-ink shadow-[var(--shadow-hard-sm)]">
             <span className="border-2 border-ink bg-deep p-0.5">
@@ -681,7 +686,10 @@ function Results({ info, results }: { info: Info; results: DailyResult[] }) {
           <div className="mt-3 border-2 border-dashed border-ink/40 p-3">
             <p className="font-semibold">
               Krill #{info.number ?? "?"} ·{" "}
-              <span className="font-pixel text-sm">{fmt(depth)}</span> m
+              <span className="font-pixel text-sm">
+                {fmt(depth / 10)}/{fmt(info.size * 100)}
+              </span>{" "}
+              pts · <span className="font-pixel text-sm">{fmt(depth)}</span> m
             </p>
             <div
               className="mt-2 flex flex-wrap gap-1.5"

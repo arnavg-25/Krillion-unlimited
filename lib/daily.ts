@@ -235,12 +235,16 @@ export function shareSquares(tiers: readonly (TierKey | null)[]): string {
   return tiers.map((t) => SHARE_SQUARES[t ?? "miss"]).join("");
 }
 
-/** "Krill #4 · 3,150 m", the squares, then the link. Never the words. */
+/** "Krill #4 · 315/700 pts · 3,150 m", the squares, then the link. Never the words. */
 export function shareText(opts: {
   number: number;
   depth: number;
+  /** Most points the day allows (7 prompts × 100). */
+  max?: number;
   tiers: readonly (TierKey | null)[];
   url: string;
 }): string {
-  return `Krill #${opts.number} · ${opts.depth.toLocaleString("en-US")} m\n${shareSquares(opts.tiers)}\n${opts.url}`;
+  const fmt = (n: number) => n.toLocaleString("en-US");
+  const max = opts.max ?? opts.tiers.length * 100;
+  return `Krill #${opts.number} · ${fmt(opts.depth / 10)}/${fmt(max)} pts · ${fmt(opts.depth)} m\n${shareSquares(opts.tiers)}\n${opts.url}`;
 }

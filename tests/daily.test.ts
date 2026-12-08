@@ -171,6 +171,6 @@ describe("share card", () => {
       tiers: ["plankton", "shoal", "rare_catch", "red_herring", "deep_cut", null, "leviathan"],
       url: "https://fathom.example/daily",
     });
-    expect(text).toBe("Krill #4 · 3,150 m\n⬜🟩🟦🟥🟪⬛🟨\nhttps://fathom.example/daily");
+    expect(text).toBe("Krill #4 · 315/700 pts · 3,150 m\n⬜🟩🟦🟥🟪⬛🟨\nhttps://fathom.example/daily");
   });
 });

@@ -3,7 +3,7 @@ import { TierFish } from "@/components/fish/TierFish";
 import { DailyBuoy } from "@/components/home/DailyBuoy";
 import { OceanBackdrop } from "@/components/ocean/OceanBackdrop";
 import { ArrowRight } from "@/components/ui/icons";
-import { TIERS, TIER_KEYS, depthMeters } from "@/lib/tiers";
+import { TIERS, TIER_KEYS } from "@/lib/tiers";
 
 /*
  * Home is the game menu (SPEC.md §6): today's Daily Dive is the big buoy,
@@ -135,7 +135,8 @@ export default function Home() {
             Chart legend
           </h2>
           <p className="mt-1 text-sm">
-            Every valid answer has a tier. Rarer tiers sink you further.
+            Every valid answer has a tier. Rarer answers score more: 10 m down
+            per point.
           </p>
           <ul className="mt-4 grid gap-y-3">
             {TIER_KEYS.map((key) => (
@@ -148,9 +149,9 @@ export default function Home() {
                     <span className="font-semibold">{TIERS[key].name}</span>
                     <span className="shrink-0 text-sm">
                       <span className="font-pixel text-xs">
-                        {depthMeters(TIERS[key].points).toLocaleString("en-US")}
+                        {TIERS[key].points}
                       </span>{" "}
-                      m
+                      pts
                     </span>
                   </span>
                   <span className="block text-sm">{TIERS[key].tag}</span>
